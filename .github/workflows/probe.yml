@@ -1,0 +1,9 @@
+name: probe
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -s -L -m 60 -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36' -o c.pdf -w 'carrefour %{http_code} %{size_download}\n' https://cdnprod.mafretailproxy.com/assets/files/FF_30_Nov_2_Dec_HR_Done_ee0033e311.pdf; head -c 8 c.pdf; echo
+          curl -s -L -m 60 -A 'Mozilla/5.0' -e https://eg.ilofo.com/ -o s.webp -w 'spinneys %{http_code} %{size_download}\n' https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88476/c8ab021f9a5c46d91795579780.jpg
