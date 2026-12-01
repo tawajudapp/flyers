@@ -100,16 +100,6 @@
    "source": "ilofo.com (مجلة سبينس)",
    "color": "#2e7d32",
    "pdf": "pdf/spinneys.pdf"
-  },
-  {
-   "id": "teststore",
-   "name": "متجر تجريبي",
-   "title": "اختبار",
-   "valid_from": "2026-11-01",
-   "valid_to": "2026-11-30",
-   "source": "test",
-   "color": "#333333",
-   "pdf": "pdf/oscar.pdf"
   }
  ]
 }
