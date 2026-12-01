@@ -36,10 +36,11 @@ pdfjs.GlobalWorkerOptions.workerSrc="https://cdn.jsdelivr.net/npm/pdfjs-dist@4.4
 const $=id=>document.getElementById(id);
 const today=new Date().toLocaleDateString("en-CA",{timeZone:"Africa/Cairo"});
 const fmt=d=>new Date(d+"T00:00:00").toLocaleDateString("ar-EG",{day:"numeric",month:"long"});
-let list=[];
+let list=[],all=[];
 async function load(){
   const r=await fetch("flyers.json?t="+Date.now());const j=await r.json();
-  list=j.flyers.filter(f=>f.valid_to>=today&&f.valid_from<=today);
+  all=j.flyers;
+  list=all.filter(f=>f.valid_to>=today&&f.valid_from<=today);
   const g=$("grid");g.innerHTML="";
   list.forEach(f=>{const a=document.createElement("a");a.className="tile";a.style.background=f.color;a.href="#"+f.id;
     a.innerHTML=`<b>${f.name}</b><span>${f.title||""}</span><small>صالحة حتى ${fmt(f.valid_to)}<br>المصدر: ${f.source}</small>`;g.appendChild(a);});
@@ -49,12 +50,13 @@ async function load(){
 let token=0;
 async function open(f){
   const my=++token;
-  $("home").style.display="none";$("viewer").style.display="block";$("back").style.display="inline-block";$("ttl").textContent=f.name+" - "+(f.title||"");
+  $("home").style.display="none";$("viewer").style.display="block";$("bar").style.display="flex";$("back").style.display="inline-block";$("ttl").textContent=f.name+" - "+(f.title||"");
   const url=new URL(f.pdf,location.href).href+"?v="+f.valid_to;
   $("dl").href=url;$("dl").setAttribute("download",f.id+".pdf");
-  const msg=`مجلة عروض ${f.name} (حتى ${fmt(f.valid_to)}): ${new URL(f.pdf,location.href).href}`;
+  const pageUrl=location.origin+location.pathname+"#"+f.id;
+  const msg=`مجلة عروض ${f.name} (حتى ${fmt(f.valid_to)}): ${pageUrl}`;
   $("wa").href="https://wa.me/?text="+encodeURIComponent(msg);
-  if(navigator.share){$("sh").style.display="inline-block";$("sh").onclick=()=>navigator.share({title:"مجلة عروض "+f.name,text:msg,url:new URL(f.pdf,location.href).href}).catch(()=>{});}
+  if(navigator.share){$("sh").style.display="inline-block";$("sh").onclick=()=>navigator.share({title:"مجلة عروض "+f.name,text:msg,url:pageUrl}).catch(()=>{});}
   $("meta").textContent=`من ${fmt(f.valid_from)} حتى ${fmt(f.valid_to)} | المصدر: ${f.source}`;
   const box=$("pages");box.innerHTML='<div class="empty">جاري التحميل...</div>';
   const pdf=await pdfjs.getDocument(url).promise;if(my!==token)return;
@@ -71,9 +73,18 @@ async function open(f){
   }),{rootMargin:"800px"});
   holders.forEach(h=>io.observe(h));
 }
+function gone(f){
+  token++;
+  $("home").style.display="none";$("viewer").style.display="block";$("bar").style.display="none";
+  $("back").style.display="inline-block";$("ttl").textContent=f.name;
+  $("pages").innerHTML='<div class="empty"><b style="font-size:20px">'+f.name+'</b><br><br>مفيش مجلة عروض سارية للمتجر ده دلوقتي.<br>هتظهر هنا أول ما تنزل مجلة جديدة.</div>';
+}
 function route(){
   const id=location.hash.slice(1);const f=list.find(x=>x.id===id);
-  if(f){open(f);}else{token++;$("viewer").style.display="none";$("home").style.display="block";$("back").style.display="none";$("ttl").textContent="مجلات عروض السوبر ماركت";$("pages").innerHTML="";}
+  if(f){open(f);return;}
+  const old=all.find(x=>x.id===id);
+  if(old){gone(old);return;}
+  token++;$("viewer").style.display="none";$("home").style.display="block";$("back").style.display="none";$("ttl").textContent="مجلات عروض السوبر ماركت";$("pages").innerHTML="";
 }
 $("back").onclick=()=>{location.hash="";};
 addEventListener("hashchange",route);
