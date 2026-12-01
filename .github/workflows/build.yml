@@ -1,0 +1,22 @@
+name: build-flyers
+on:
+  push:
+    paths: ['sources/**', 'build.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow requests
+      - run: python build.py
+      - run: |
+          git config user.name "flyers-bot"
+          git config user.email "flyers-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "Update flyers" && git push)
