@@ -82,6 +82,16 @@
    "pdf": "pdf/panda.pdf"
   },
   {
+   "id": "rayah",
+   "name": "الراية ماركت",
+   "title": "عروض الثلاثاء (ساعة الجنون)",
+   "valid_from": "2026-12-01",
+   "valid_to": "2026-12-01",
+   "source": "ilofo.com (مجلة الراية ماركت)",
+   "color": "#1565c0",
+   "pdf": "pdf/rayah.pdf"
+  },
+  {
    "id": "spinneys",
    "name": "سبينس",
    "title": "Green November, More Savings Offers",
