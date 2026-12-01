@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مجلات عروض السوبر ماركت</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:#f4f5f7;color:#1c1e21}
+header{background:#fff;padding:14px 16px;font-weight:700;font-size:18px;box-shadow:0 1px 4px #0001;position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px}
+#back{display:none;border:0;background:#eef0f3;border-radius:8px;padding:6px 12px;font-size:15px}
+#grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;padding:14px}
+@media(min-width:700px){#grid{grid-template-columns:repeat(4,1fr);max-width:900px;margin:auto}}
+.tile{border-radius:14px;color:#fff;padding:18px 12px;min-height:130px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;box-shadow:0 2px 6px #0002}
+.tile b{font-size:22px}.tile span{font-size:13px;opacity:.95}.tile small{font-size:11px;opacity:.85}
+.empty{padding:30px;text-align:center;color:#666}
+#viewer{display:none}
+#bar{display:flex;gap:8px;padding:10px 14px;background:#fff;position:sticky;top:50px;z-index:4;flex-wrap:wrap;align-items:center;box-shadow:0 1px 4px #0001}
+#bar a,#bar button{border:0;border-radius:10px;padding:10px 14px;font-size:15px;font-weight:600;text-decoration:none;color:#fff;cursor:pointer}
+#dl{background:#1565c0}#wa{background:#25d366}
+#meta{font-size:12px;color:#555;width:100%}
+#pages{padding:10px;max-width:800px;margin:auto}
+#pages canvas,.ph{display:block;width:100%;background:#fff;margin:0 0 10px;box-shadow:0 1px 4px #0002;border-radius:4px}
+.ph{aspect-ratio:3/4}
+</style>
+</head>
+<body>
+<header><button id="back">رجوع</button><span id="ttl">مجلات عروض السوبر ماركت</span></header>
+<div id="home"><div id="grid"></div><div id="note" class="empty"></div></div>
+<div id="viewer">
+  <div id="bar"><a id="dl" download>تحميل PDF</a><a id="wa" target="_blank" rel="noopener">مشاركة واتساب</a><button id="sh" style="background:#555;display:none">مشاركة</button><div id="meta"></div></div>
+  <div id="pages"></div>
+</div>
+<script type="module">
+import * as pdfjs from "https://cdn.jsdelivr.net/npm/pdfjs-dist@4.4.168/build/pdf.min.mjs";
+pdfjs.GlobalWorkerOptions.workerSrc="https://cdn.jsdelivr.net/npm/pdfjs-dist@4.4.168/build/pdf.worker.min.mjs";
+const $=id=>document.getElementById(id);
+const today=new Date().toLocaleDateString("en-CA",{timeZone:"Africa/Cairo"});
+const fmt=d=>new Date(d+"T00:00:00").toLocaleDateString("ar-EG",{day:"numeric",month:"long"});
+let list=[];
+async function load(){
+  const r=await fetch("flyers.json?t="+Date.now());const j=await r.json();
+  list=j.flyers.filter(f=>f.valid_to>=today&&f.valid_from<=today);
+  const g=$("grid");g.innerHTML="";
+  list.forEach(f=>{const a=document.createElement("a");a.className="tile";a.style.background=f.color;a.href="#"+f.id;
+    a.innerHTML=`<b>${f.name}</b><span>${f.title||""}</span><small>صالحة حتى ${fmt(f.valid_to)}<br>المصدر: ${f.source}</small>`;g.appendChild(a);});
+  $("note").textContent=list.length?"":"مفيش مجلات سارية دلوقتي. هتظهر أول ما تنزل مجلة جديدة.";
+  route();
+}
+let token=0;
+async function open(f){
+  const my=++token;
+  $("home").style.display="none";$("viewer").style.display="block";$("back").style.display="inline-block";$("ttl").textContent=f.name+" - "+(f.title||"");
+  const url=new URL(f.pdf,location.href).href+"?v="+f.valid_to;
+  $("dl").href=url;$("dl").setAttribute("download",f.id+".pdf");
+  const msg=`مجلة عروض ${f.name} (حتى ${fmt(f.valid_to)}): ${new URL(f.pdf,location.href).href}`;
+  $("wa").href="https://wa.me/?text="+encodeURIComponent(msg);
+  if(navigator.share){$("sh").style.display="inline-block";$("sh").onclick=()=>navigator.share({title:"مجلة عروض "+f.name,text:msg,url:new URL(f.pdf,location.href).href}).catch(()=>{});}
+  $("meta").textContent=`من ${fmt(f.valid_from)} حتى ${fmt(f.valid_to)} | المصدر: ${f.source}`;
+  const box=$("pages");box.innerHTML='<div class="empty">جاري التحميل...</div>';
+  const pdf=await pdfjs.getDocument(url).promise;if(my!==token)return;
+  box.innerHTML="";
+  const holders=[];
+  for(let i=1;i<=pdf.numPages;i++){const d=document.createElement("div");d.className="ph";d.dataset.p=i;box.appendChild(d);holders.push(d);}
+  const io=new IntersectionObserver(es=>es.forEach(async e=>{
+    if(!e.isIntersecting)return;const d=e.target;io.unobserve(d);
+    const p=await pdf.getPage(+d.dataset.p);const w=Math.min(box.clientWidth,800)*(window.devicePixelRatio||1);
+    const v0=p.getViewport({scale:1});const vp=p.getViewport({scale:w/v0.width});
+    const c=document.createElement("canvas");c.width=vp.width;c.height=vp.height;
+    await p.render({canvasContext:c.getContext("2d"),viewport:vp}).promise;
+    if(my===token)d.replaceWith(c);
+  }),{rootMargin:"800px"});
+  holders.forEach(h=>io.observe(h));
+}
+function route(){
+  const id=location.hash.slice(1);const f=list.find(x=>x.id===id);
+  if(f){open(f);}else{token++;$("viewer").style.display="none";$("home").style.display="block";$("back").style.display="none";$("ttl").textContent="مجلات عروض السوبر ماركت";$("pages").innerHTML="";}
+}
+$("back").onclick=()=>{location.hash="";};
+addEventListener("hashchange",route);
+load();
+</script>
+</body>
+</html>
