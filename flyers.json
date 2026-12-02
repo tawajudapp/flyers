@@ -2,6 +2,26 @@
  "updated": "2026-12-02",
  "flyers": [
   {
+   "id": "arafa-market",
+   "name": "عرفة ماركت",
+   "title": "عروض نوفمبر",
+   "valid_from": "2026-11-28",
+   "valid_to": "2026-12-03",
+   "source": "ilofo.com (مجلة عرفة ماركت)",
+   "color": "#ad1457",
+   "pdf": "pdf/arafa-market.pdf"
+  },
+  {
+   "id": "awlad-ragab",
+   "name": "أولاد رجب",
+   "title": "عروض الشتاء",
+   "valid_from": "2026-11-26",
+   "valid_to": "2026-12-09",
+   "source": "ilofo.com (مجلة أولاد رجب)",
+   "color": "#2e7d32",
+   "pdf": "pdf/awlad-ragab.pdf"
+  },
+  {
    "id": "bim",
    "name": "بيم",
    "title": "عروض الأسبوع",
@@ -50,6 +70,16 @@
    "source": "ilofo.com (مجلة كازيون)",
    "color": "#6a1b9a",
    "pdf": "pdf/kazyon.pdf"
+  },
+  {
+   "id": "kheir-zaman",
+   "name": "خير زمان",
+   "title": "عروض آخر السنة",
+   "valid_from": "2026-12-01",
+   "valid_to": "2026-12-15",
+   "source": "ilofo.com (مجلة خير زمان)",
+   "color": "#00843d",
+   "pdf": "pdf/kheir-zaman.pdf"
   },
   {
    "id": "lulu",
@@ -110,6 +140,16 @@
    "source": "ilofo.com (مجلة سبينس)",
    "color": "#2e7d32",
    "pdf": "pdf/spinneys.pdf"
+  },
+  {
+   "id": "supeco",
+   "name": "سوبيكو",
+   "title": "توفيرات آخر السنة",
+   "valid_from": "2026-12-01",
+   "valid_to": "2026-12-15",
+   "source": "ilofo.com (مجلة سوبيكو)",
+   "color": "#00695c",
+   "pdf": "pdf/supeco.pdf"
   }
  ]
 }
