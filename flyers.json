@@ -62,6 +62,16 @@
    "pdf": "pdf/carrefour.pdf"
   },
   {
+   "id": "dream-market",
+   "name": "دريم ماركت",
+   "title": "Saving Deals",
+   "valid_from": "2026-12-01",
+   "valid_to": "2026-12-16",
+   "source": "ilofo.com (مجلة دريم ماركت)",
+   "color": "#5e35b1",
+   "pdf": "pdf/dream-market.pdf"
+  },
+  {
    "id": "gomla",
    "name": "جملة ماركت",
    "title": "Electrical appliances offers",
