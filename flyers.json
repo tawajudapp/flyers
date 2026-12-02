@@ -132,6 +132,16 @@
    "pdf": "pdf/rayah.pdf"
   },
   {
+   "id": "seoudi",
+   "name": "سعودي",
+   "title": "Daily Home Care Deals",
+   "valid_from": "2026-11-30",
+   "valid_to": "2026-12-08",
+   "source": "ilofo.com (مجلة سعودي)",
+   "color": "#bf360c",
+   "pdf": "pdf/seoudi.pdf"
+  },
+  {
    "id": "spinneys",
    "name": "سبينس",
    "title": "Green November, More Savings Offers",
