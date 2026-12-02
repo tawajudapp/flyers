@@ -114,9 +114,9 @@
   {
    "id": "panda",
    "name": "بندا",
-   "title": "Super Friday Deals",
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
+   "title": "Saving Deals",
+   "valid_from": "2026-12-02",
+   "valid_to": "2026-12-15",
    "source": "ilofo.com (مجلة بندا)",
    "color": "#ad1457",
    "pdf": "pdf/panda.pdf"
