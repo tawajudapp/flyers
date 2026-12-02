@@ -2,6 +2,16 @@
  "updated": "2026-12-02",
  "flyers": [
   {
+   "id": "al-hussiny",
+   "name": "الحسيني سوبر ماركت",
+   "title": "Super Sale",
+   "valid_from": "2026-12-02",
+   "valid_to": "2026-12-07",
+   "source": "ilofo.com (مجلة الحسيني)",
+   "color": "#4527a0",
+   "pdf": "pdf/al-hussiny.pdf"
+  },
+  {
    "id": "arafa-market",
    "name": "عرفة ماركت",
    "title": "عروض نوفمبر",
