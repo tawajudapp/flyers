@@ -12,6 +12,16 @@
    "pdf": "pdf/al-hussiny.pdf"
   },
   {
+   "id": "al-morshedy",
+   "name": "المرشدي",
+   "title": "Household Deals",
+   "valid_from": "2026-12-02",
+   "valid_to": "2026-12-08",
+   "source": "ilofo.com (مجلة المرشدي)",
+   "color": "#33691e",
+   "pdf": "pdf/al-morshedy.pdf"
+  },
+  {
    "id": "arafa-market",
    "name": "عرفة ماركت",
    "title": "عروض نوفمبر",
