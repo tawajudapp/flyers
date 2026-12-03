@@ -82,6 +82,16 @@
    "pdf": "pdf/el-abed.pdf"
   },
   {
+   "id": "el-mahlawy",
+   "name": "المحلاوي ستورز",
+   "title": "White Friday Deals",
+   "valid_from": "2026-12-03",
+   "valid_to": "2026-12-09",
+   "source": "ilofo.com (مجلة المحلاوي)",
+   "color": "#c2185b",
+   "pdf": "pdf/el-mahlawy.pdf"
+  },
+  {
    "id": "exception-market",
    "name": "إكسبشن ماركت",
    "title": "Weekend Deals",
