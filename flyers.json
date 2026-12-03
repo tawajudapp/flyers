@@ -112,6 +112,16 @@
    "pdf": "pdf/galhom-market.pdf"
   },
   {
+   "id": "gomla-house",
+   "name": "جملة هاوس",
+   "title": "Big Deals",
+   "valid_from": "2026-12-03",
+   "valid_to": "2026-12-12",
+   "source": "ilofo.com (مجلة جملة هاوس)",
+   "color": "#795548",
+   "pdf": "pdf/gomla-house.pdf"
+  },
+  {
    "id": "gomla",
    "name": "جملة ماركت",
    "title": "Electrical appliances offers",
