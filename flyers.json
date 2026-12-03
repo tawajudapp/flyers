@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "flyers": [
   {
    "id": "al-hussiny",
@@ -70,6 +70,16 @@
    "source": "ilofo.com (مجلة دريم ماركت)",
    "color": "#5e35b1",
    "pdf": "pdf/dream-market.pdf"
+  },
+  {
+   "id": "exception-market",
+   "name": "إكسبشن ماركت",
+   "title": "Weekend Deals",
+   "valid_from": "2026-12-03",
+   "valid_to": "2026-12-05",
+   "source": "ilofo.com (مجلة إكسبشن ماركت)",
+   "color": "#01579b",
+   "pdf": "pdf/exception-market.pdf"
   },
   {
    "id": "gomla",
