@@ -72,6 +72,16 @@
    "pdf": "pdf/dream-market.pdf"
   },
   {
+   "id": "el-abed",
+   "name": "العبد هايبر ماركت",
+   "title": "Last Month Deals",
+   "valid_from": "2026-12-03",
+   "valid_to": "2026-12-05",
+   "source": "ilofo.com (مجلة العبد)",
+   "color": "#827717",
+   "pdf": "pdf/el-abed.pdf"
+  },
+  {
    "id": "exception-market",
    "name": "إكسبشن ماركت",
    "title": "Weekend Deals",
