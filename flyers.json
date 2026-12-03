@@ -102,6 +102,16 @@
    "pdf": "pdf/fathalla.pdf"
   },
   {
+   "id": "galhom-market",
+   "name": "جلهوم ماركت",
+   "title": "Weekend Deals",
+   "valid_from": "2026-12-03",
+   "valid_to": "2026-12-05",
+   "source": "ilofo.com (مجلة جلهوم ماركت)",
+   "color": "#00695c",
+   "pdf": "pdf/galhom-market.pdf"
+  },
+  {
    "id": "gomla",
    "name": "جملة ماركت",
    "title": "Electrical appliances offers",
