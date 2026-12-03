@@ -154,9 +154,9 @@
   {
    "id": "oscar",
    "name": "أوسكار",
-   "title": "خزّن ووفّر",
-   "valid_from": "2026-12-01",
-   "valid_to": "2026-12-15",
+   "title": "Christmas Offers",
+   "valid_from": "2026-12-03",
+   "valid_to": "2026-12-10",
    "source": "ilofo.com (مجلة أوسكار)",
    "color": "#c62828",
    "pdf": "pdf/oscar.pdf"
