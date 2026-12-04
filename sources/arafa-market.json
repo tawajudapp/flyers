@@ -1,1 +1,24 @@
-{"id": "arafa-market", "name": "عرفة ماركت", "title": "عروض نوفمبر", "valid_from": "2026-11-28", "valid_to": "2026-12-03", "source": "ilofo.com (مجلة عرفة ماركت)", "color": "#ad1457", "ilofo_catalog": "88913", "images": ["https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88913/279292a0770eedf31796017715.jpg", "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88913/d9d13bfbc9a82fda1796017716.jpg", "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88913/316c105f3a26c2771796017717.jpg", "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88913/6c7235db80a8c97a1796017718.jpg", "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88913/2d49bb3819ec2ea71796017719.jpg", "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88913/69060215f52610601796017720.jpg", "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88913/73d5201e5b23ffa41796017721.jpg", "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88913/547df1d2ba6dbc691796017722.jpg", "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88913/3c1bb940d78b22b01796017723.jpg", "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88913/e8ee2e5b67b1dccb1796017724.jpg", "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88913/cfe2accb6b83b5aa1796017725.jpg", "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88913/a59e60e3be8036121796017726.jpg", "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88913/c1f4d3cdedbc623e1796017727.jpg", "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88913/25d684ffcc6ff5231796017729.jpg"]}
+{
+  "id": "arafa-market",
+  "name": "عرفة ماركت",
+  "title": "عروض آخر السنة",
+  "valid_from": "2026-11-26",
+  "valid_to": "2026-12-19",
+  "source": "ilofo.com (مجلة عرفة ماركت)",
+  "color": "#ad1457",
+  "ilofo_catalog": "88595",
+  "images": [
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88595/f680addd7d2d8e0e1795666623.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88595/dc567528a74607f11795666624.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88595/ee6e77fc183824b41795666625.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88595/4b1d8765e532c6351795666626.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88595/95995ac1953415bc1795666627.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88595/a6c145b6565ef93b1795666628.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88595/d622df8d0106255d1795666630.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88595/a1c4e83dd72c5dad1795666631.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88595/faa17ad43590c1ae1795666632.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88595/410bb14f6aeca0e91795666633.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88595/f29f1af6548f61731795666634.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88595/aed4d0de661e30891795666635.jpg"
+  ]
+}
