@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "flyers": [
   {
    "id": "al-hussiny",
@@ -24,9 +24,9 @@
   {
    "id": "arafa-market",
    "name": "عرفة ماركت",
-   "title": "عروض نوفمبر",
-   "valid_from": "2026-11-28",
-   "valid_to": "2026-12-03",
+   "title": "عروض آخر السنة",
+   "valid_from": "2026-11-26",
+   "valid_to": "2026-12-19",
    "source": "ilofo.com (مجلة عرفة ماركت)",
    "color": "#ad1457",
    "pdf": "pdf/arafa-market.pdf"
