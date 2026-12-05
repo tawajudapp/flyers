@@ -202,16 +202,6 @@
    "pdf": "pdf/panda.pdf"
   },
   {
-   "id": "rayah",
-   "name": "الراية ماركت",
-   "title": "Weekend Offers",
-   "valid_from": "2026-12-03",
-   "valid_to": "2026-12-05",
-   "source": "ilofo.com (مجلة الراية ماركت)",
-   "color": "#1565c0",
-   "pdf": "pdf/rayah.pdf"
-  },
-  {
    "id": "seoudi",
    "name": "سعودي",
    "title": "Daily Home Care Deals",
