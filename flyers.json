@@ -12,6 +12,16 @@
    "pdf": "pdf/al-hussiny.pdf"
   },
   {
+   "id": "al-kawas",
+   "name": "الكواس ماركت",
+   "title": "عروض نهاية الأسبوع",
+   "valid_from": "2026-12-03",
+   "valid_to": "2026-12-05",
+   "source": "ilofo.com (مجلة الكواس ماركت)",
+   "color": "#00838f",
+   "pdf": "pdf/al-kawas.pdf"
+  },
+  {
    "id": "al-morshedy",
    "name": "المرشدي",
    "title": "Household Deals",
