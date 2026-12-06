@@ -152,16 +152,6 @@
    "pdf": "pdf/hyper-mousa.pdf"
   },
   {
-   "id": "hyperone",
-   "name": "هايبر وان",
-   "title": "Top Value product offers",
-   "valid_from": "2026-12-01",
-   "valid_to": "2026-12-05",
-   "source": "ilofo.com (مجلة هايبر وان)",
-   "color": "#00838f",
-   "pdf": "pdf/hyperone.pdf"
-  },
-  {
    "id": "kazyon",
    "name": "كازيون",
    "title": "Tuesday offer",
