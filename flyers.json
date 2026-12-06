@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "flyers": [
   {
    "id": "al-hussiny",
@@ -114,9 +114,9 @@
   {
    "id": "fathalla",
    "name": "فتح الله ماركت",
-   "title": "Weekend Deals",
-   "valid_from": "2026-12-03",
-   "valid_to": "2026-12-05",
+   "title": "مهرجان التوفير",
+   "valid_from": "2026-11-06",
+   "valid_to": "2026-12-06",
    "source": "ilofo.com (مجلة فتح الله)",
    "color": "#4e342e",
    "pdf": "pdf/fathalla.pdf"
