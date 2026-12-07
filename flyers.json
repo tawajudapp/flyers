@@ -124,9 +124,9 @@
   {
    "id": "green-tree",
    "name": "جرين تري",
-   "title": "Weekend Deals",
-   "valid_from": "2026-12-03",
-   "valid_to": "2026-12-06",
+   "title": "عروض العمل",
+   "valid_from": "2026-12-01",
+   "valid_to": "2026-12-15",
    "source": "ilofo.com (مجلة جرين تري)",
    "color": "#558b2f",
    "pdf": "pdf/green-tree.pdf"
