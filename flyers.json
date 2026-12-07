@@ -92,16 +92,6 @@
    "pdf": "pdf/exception-market.pdf"
   },
   {
-   "id": "fathalla",
-   "name": "فتح الله ماركت",
-   "title": "مهرجان التوفير",
-   "valid_from": "2026-11-06",
-   "valid_to": "2026-12-06",
-   "source": "ilofo.com (مجلة فتح الله)",
-   "color": "#4e342e",
-   "pdf": "pdf/fathalla.pdf"
-  },
-  {
    "id": "gomla-house",
    "name": "جملة هاوس",
    "title": "Big Deals",
