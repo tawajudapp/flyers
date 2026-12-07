@@ -214,9 +214,9 @@
   {
    "id": "spinneys",
    "name": "سبينس",
-   "title": "عروض مول العرب ومول مصر وإنووك مول",
-   "valid_from": "2026-12-02",
-   "valid_to": "2026-12-08",
+   "title": "عروض مرحبا بالشتاء",
+   "valid_from": "2026-12-03",
+   "valid_to": "2026-12-20",
    "source": "ilofo.com (مجلة سبينس)",
    "color": "#2e7d32",
    "pdf": "pdf/spinneys.pdf"
