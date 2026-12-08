@@ -1,24 +1,21 @@
 {
   "id": "arafa-market",
   "name": "عرفة ماركت",
-  "title": "عروض آخر السنة",
-  "valid_from": "2026-11-26",
-  "valid_to": "2026-12-19",
+  "title": "مهرجان المنظفات ومستحضرات التجميل",
+  "valid_from": "2026-12-08",
+  "valid_to": "2026-12-15",
   "source": "ilofo.com (مجلة عرفة ماركت)",
   "color": "#ad1457",
-  "ilofo_catalog": "88595",
+  "ilofo_catalog": "89635",
   "images": [
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88595/f680addd7d2d8e0e1795666623.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88595/dc567528a74607f11795666624.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88595/ee6e77fc183824b41795666625.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88595/4b1d8765e532c6351795666626.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88595/95995ac1953415bc1795666627.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88595/a6c145b6565ef93b1795666628.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88595/d622df8d0106255d1795666630.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88595/a1c4e83dd72c5dad1795666631.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88595/faa17ad43590c1ae1795666632.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88595/410bb14f6aeca0e91795666633.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88595/f29f1af6548f61731795666634.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/88595/aed4d0de661e30891795666635.jpg"
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89635/04ebd533b4d280261796719967.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89635/d5baa5eb2e4235731796719968.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89635/0276711d902098af1796719970.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89635/7a0ccfd20835d5a11796719971.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89635/868b474d1f690df01796719972.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89635/85ffe760f524fde41796719973.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89635/5ded58288ecf065d1796719974.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89635/42e691de420fca8b1796719975.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89635/69c26f518d5ba2f51796719976.jpg"
   ]
 }
