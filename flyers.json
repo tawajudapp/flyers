@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "flyers": [
   {
    "id": "al-hussiny",
@@ -134,9 +134,9 @@
   {
    "id": "kazyon",
    "name": "كازيون",
-   "title": "Tuesday offer",
-   "valid_from": "2026-12-01",
-   "valid_to": "2026-12-07",
+   "title": "عرض لفترة محدودة",
+   "valid_from": "2026-12-03",
+   "valid_to": "2026-12-14",
    "source": "ilofo.com (مجلة كازيون)",
    "color": "#6a1b9a",
    "pdf": "pdf/kazyon.pdf"
