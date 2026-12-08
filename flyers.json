@@ -112,6 +112,16 @@
    "pdf": "pdf/hyper-mousa.pdf"
   },
   {
+   "id": "hyperone",
+   "name": "هايبر وان",
+   "title": "عروض الأيام الذهبية",
+   "valid_from": "2026-12-06",
+   "valid_to": "2026-12-16",
+   "source": "ilofo.com (مجلة هايبر وان)",
+   "color": "#00838f",
+   "pdf": "pdf/hyperone.pdf"
+  },
+  {
    "id": "kazyon",
    "name": "كازيون",
    "title": "عرض لفترة محدودة",
