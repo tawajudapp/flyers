@@ -14,9 +14,9 @@
   {
    "id": "arafa-market",
    "name": "عرفة ماركت",
-   "title": "عروض آخر السنة",
-   "valid_from": "2026-11-26",
-   "valid_to": "2026-12-19",
+   "title": "مهرجان المنظفات ومستحضرات التجميل",
+   "valid_from": "2026-12-08",
+   "valid_to": "2026-12-15",
    "source": "ilofo.com (مجلة عرفة ماركت)",
    "color": "#ad1457",
    "pdf": "pdf/arafa-market.pdf"
