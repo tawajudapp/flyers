@@ -62,6 +62,16 @@
    "pdf": "pdf/exception-market.pdf"
   },
   {
+   "id": "fathalla-market",
+   "name": "فتح الله",
+   "title": "عروض نهاية الأسبوع",
+   "valid_from": "2026-12-10",
+   "valid_to": "2026-12-12",
+   "source": "ilofo.com (مجلة فتح الله)",
+   "color": "#b71c1c",
+   "pdf": "pdf/fathalla-market.pdf"
+  },
+  {
    "id": "gomla-house",
    "name": "جملة هاوس",
    "title": "عروض نهاية الأسبوع",
