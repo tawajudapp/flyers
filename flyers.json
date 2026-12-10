@@ -54,8 +54,8 @@
   {
    "id": "gomla-house",
    "name": "جملة هاوس",
-   "title": "Big Deals",
-   "valid_from": "2026-12-03",
+   "title": "عروض نهاية الأسبوع",
+   "valid_from": "2026-12-10",
    "valid_to": "2026-12-12",
    "source": "ilofo.com (مجلة جملة هاوس)",
    "color": "#795548",
