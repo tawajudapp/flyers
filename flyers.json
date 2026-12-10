@@ -134,9 +134,9 @@
   {
    "id": "panda",
    "name": "بندا",
-   "title": "Saving Deals",
-   "valid_from": "2026-12-02",
-   "valid_to": "2026-12-15",
+   "title": "Weekend Offers",
+   "valid_from": "2026-12-10",
+   "valid_to": "2026-12-12",
    "source": "ilofo.com (مجلة بندا)",
    "color": "#ad1457",
    "pdf": "pdf/panda.pdf"
@@ -154,8 +154,8 @@
   {
    "id": "supeco",
    "name": "سوبيكو",
-   "title": "توفيرات آخر السنة",
-   "valid_from": "2026-12-01",
+   "title": "Saving Deals",
+   "valid_from": "2026-12-09",
    "valid_to": "2026-12-15",
    "source": "ilofo.com (مجلة سوبيكو)",
    "color": "#00695c",
