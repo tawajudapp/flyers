@@ -1,0 +1,24 @@
+{
+  "id": "gomla-market",
+  "name": "جملة ماركت",
+  "title": "مهرجان التفاح",
+  "valid_from": "2026-12-10",
+  "valid_to": "2026-12-12",
+  "source": "ilofo.com (مجلة جملة ماركت)",
+  "color": "#827717",
+  "ilofo_catalog": "89707",
+  "images": [
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89707/fa19ace50ef0d2ad1796903920.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89707/7d7d9d32ff8d03261796903921.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89707/4e063c6fb61a391a1796903922.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89707/3ac456edf2429cbd1796903923.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89707/5b39a2ca92332e371796903924.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89707/670568e20b3591001796903925.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89707/c5f5f2f062ac7bba1796903926.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89707/1c608bd243ebb8411796903927.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89707/57007a72c8c307381796903928.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89707/9b29b231b0fc5f051796903929.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89707/49546e75a6a3c04b1796903930.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89707/57a32773ccdb8c4e1796903931.jpg"
+  ]
+}
