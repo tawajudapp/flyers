@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "flyers": [
   {
    "id": "arafa-market",
@@ -74,9 +74,9 @@
   {
    "id": "gomla-house",
    "name": "جملة هاوس",
-   "title": "عروض الأطعمة الطازجة",
-   "valid_from": "2026-12-07",
-   "valid_to": "2026-12-09",
+   "title": "Big Deals",
+   "valid_from": "2026-12-03",
+   "valid_to": "2026-12-12",
    "source": "ilofo.com (مجلة جملة هاوس)",
    "color": "#795548",
    "pdf": "pdf/gomla-house.pdf"
