@@ -82,16 +82,6 @@
    "pdf": "pdf/green-tree.pdf"
   },
   {
-   "id": "hyper-mousa",
-   "name": "هايبر موسى",
-   "title": "Weekly offer",
-   "valid_from": "2026-12-03",
-   "valid_to": "2026-12-09",
-   "source": "ilofo.com (مجلة هايبر موسى)",
-   "color": "#283593",
-   "pdf": "pdf/hyper-mousa.pdf"
-  },
-  {
    "id": "hyperone",
    "name": "هايبر وان",
    "title": "عروض الأيام الذهبية",
