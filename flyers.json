@@ -92,6 +92,16 @@
    "pdf": "pdf/gomla-house.pdf"
   },
   {
+   "id": "gomla-market",
+   "name": "جملة ماركت",
+   "title": "مهرجان التفاح",
+   "valid_from": "2026-12-10",
+   "valid_to": "2026-12-12",
+   "source": "ilofo.com (مجلة جملة ماركت)",
+   "color": "#827717",
+   "pdf": "pdf/gomla-market.pdf"
+  },
+  {
    "id": "green-tree",
    "name": "جرين تري",
    "title": "عروض العمل",
