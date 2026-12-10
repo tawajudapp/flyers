@@ -12,16 +12,6 @@
    "pdf": "pdf/arafa-market.pdf"
   },
   {
-   "id": "awlad-ragab",
-   "name": "أولاد رجب",
-   "title": "عروض الشتاء",
-   "valid_from": "2026-11-26",
-   "valid_to": "2026-12-09",
-   "source": "ilofo.com (مجلة أولاد رجب)",
-   "color": "#2e7d32",
-   "pdf": "pdf/awlad-ragab.pdf"
-  },
-  {
    "id": "bim",
    "name": "بيم",
    "title": "عروض الأسبوع",
