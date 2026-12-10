@@ -1,17 +1,18 @@
 {
   "id": "kazyon",
   "name": "كازيون",
-  "title": "عرض لفترة محدودة",
-  "valid_from": "2026-12-03",
+  "title": "Price smashing",
+  "valid_from": "2026-12-10",
   "valid_to": "2026-12-14",
   "source": "ilofo.com (مجلة كازيون)",
   "color": "#6a1b9a",
-  "ilofo_catalog": "89240",
+  "ilofo_catalog": "89675",
   "images": [
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89240/a73f893b29f9f15b1796287814.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89240/ebe127a47aa6f6371796287816.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89240/46592cbc060187061796287817.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89240/d50a590c7208c8eb1796287818.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89240/202bea5c0c51d9281796287820.jpg"
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89675/9f2a6297889966241796896423.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89675/b9978d33fabe80ad1796896424.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89675/2187b16963d158a11796896425.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89675/4074684647b795101796896426.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89675/67153cbb459897df1796896427.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89675/31d458582aa7a2231796896428.jpg"
   ]
 }
