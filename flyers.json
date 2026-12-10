@@ -24,9 +24,9 @@
   {
    "id": "carrefour",
    "name": "كارفور",
-   "title": "Buy more, save more",
-   "valid_from": "2026-12-02",
-   "valid_to": "2026-12-12",
+   "title": "Weekend Deals",
+   "valid_from": "2026-12-10",
+   "valid_to": "2026-12-13",
    "source": "ilofo.com (مجلة كارفور)",
    "color": "#0e4da1",
    "pdf": "pdf/carrefour.pdf"
