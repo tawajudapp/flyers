@@ -1,0 +1,20 @@
+{
+  "id": "al-rayah-market",
+  "name": "الراية",
+  "title": "عروض نهاية الأسبوع",
+  "valid_from": "2026-12-10",
+  "valid_to": "2026-12-12",
+  "source": "ilofo.com (مجلة الراية)",
+  "color": "#283593",
+  "ilofo_catalog": "89678",
+  "images": [
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89678/d8cd00a58497db4e1796896660.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89678/db7ef63bc3eecbbd1796896661.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89678/fef2dd0fb929ac381796896662.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89678/33c4454921b066501796896663.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89678/d1bff01673f5f6241796896664.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89678/07d933b45777d0b71796896665.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89678/71142c12558d40b51796896665.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89678/7e74998415cd3a771796896666.jpg"
+  ]
+}
