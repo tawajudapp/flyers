@@ -1,1 +1,16 @@
-{"id": "supeco", "name": "سوبيكو", "title": "توفيرات آخر السنة", "valid_from": "2026-12-01", "valid_to": "2026-12-15", "source": "ilofo.com (مجلة سوبيكو)", "color": "#00695c", "ilofo_catalog": "89027", "images": ["https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89027/3589d26d44d30a1c1796108814.jpg", "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89027/47223ae746fe53621796108815.jpg", "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89027/10532fda3eee074c1796108817.jpg", "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89027/582ac307fdb59a6c1796108818.jpg", "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89027/d0b25629c19a520f1796108819.jpg", "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89027/e30ace7731e3b4611796108821.jpg", "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89027/fbef038a36c2abac1796108822.jpg", "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89027/f405cc76bedcd4db1796108823.jpg"]}
+{
+  "id": "supeco",
+  "name": "سوبيكو",
+  "title": "Saving Deals",
+  "valid_from": "2026-12-09",
+  "valid_to": "2026-12-15",
+  "source": "ilofo.com (مجلة سوبيكو)",
+  "color": "#00695c",
+  "ilofo_catalog": "89679",
+  "images": [
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89679/716523a5ce23ad2b1796896739.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89679/e07f2b01328db5141796896740.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89679/83ad7b0dff667cd81796896741.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89679/e829b1f3049310fa1796896742.jpg"
+  ]
+}
