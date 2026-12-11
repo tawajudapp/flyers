@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "flyers": [
   {
    "id": "al-rayah-market",
@@ -164,9 +164,9 @@
   {
    "id": "oscar",
    "name": "أوسكار",
-   "title": "Christmas Offers",
-   "valid_from": "2026-12-03",
-   "valid_to": "2026-12-10",
+   "title": "عروض التوفير",
+   "valid_from": "2026-12-01",
+   "valid_to": "2026-12-15",
    "source": "ilofo.com (مجلة أوسكار)",
    "color": "#c62828",
    "pdf": "pdf/oscar.pdf"
