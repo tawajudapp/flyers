@@ -72,6 +72,16 @@
    "pdf": "pdf/el-abed.pdf"
   },
   {
+   "id": "el-mahlawy",
+   "name": "المحلاوي ستورز",
+   "title": "عروض العام الجديد",
+   "valid_from": "2026-12-10",
+   "valid_to": "2026-12-16",
+   "source": "ilofo.com (مجلة المحلاوي)",
+   "color": "#880e4f",
+   "pdf": "pdf/el-mahlawy.pdf"
+  },
+  {
    "id": "exception-market",
    "name": "إكسبشن ماركت",
    "title": "عروض نهاية الأسبوع",
