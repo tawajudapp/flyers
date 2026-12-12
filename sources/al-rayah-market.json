@@ -1,20 +1,18 @@
 {
   "id": "al-rayah-market",
   "name": "الراية",
-  "title": "عروض نهاية الأسبوع",
-  "valid_from": "2026-12-10",
-  "valid_to": "2026-12-12",
+  "title": "عروض الجملة",
+  "valid_from": "2026-12-11",
+  "valid_to": "2026-12-17",
   "source": "ilofo.com (مجلة الراية)",
   "color": "#283593",
-  "ilofo_catalog": "89678",
+  "ilofo_catalog": "89969",
   "images": [
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89678/d8cd00a58497db4e1796896660.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89678/db7ef63bc3eecbbd1796896661.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89678/fef2dd0fb929ac381796896662.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89678/33c4454921b066501796896663.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89678/d1bff01673f5f6241796896664.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89678/07d933b45777d0b71796896665.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89678/71142c12558d40b51796896665.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89678/7e74998415cd3a771796896666.jpg"
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89969/008c86369c4a7d3c1797066204.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89969/8fc7dbe51880b5a81797066205.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89969/ca1d7742368664ac1797066206.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89969/3928dd2db20ebbef1797066207.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89969/dae3cb3e4385c5311797066208.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89969/1b753be3d06441121797066209.jpg"
   ]
 }
