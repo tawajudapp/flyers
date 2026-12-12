@@ -4,9 +4,9 @@
   {
    "id": "al-rayah-market",
    "name": "الراية",
-   "title": "عروض نهاية الأسبوع",
-   "valid_from": "2026-12-10",
-   "valid_to": "2026-12-12",
+   "title": "عروض الجملة",
+   "valid_from": "2026-12-11",
+   "valid_to": "2026-12-17",
    "source": "ilofo.com (مجلة الراية)",
    "color": "#283593",
    "pdf": "pdf/al-rayah-market.pdf"
