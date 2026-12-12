@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "flyers": [
   {
    "id": "al-rayah-market",
@@ -20,6 +20,16 @@
    "source": "ilofo.com (مجلة عرفة ماركت)",
    "color": "#ad1457",
    "pdf": "pdf/arafa-market.pdf"
+  },
+  {
+   "id": "awlad-ragab",
+   "name": "أولاد رجب",
+   "title": "عروض الكريسماس",
+   "valid_from": "2026-12-10",
+   "valid_to": "2026-12-23",
+   "source": "ilofo.com (مجلة أولاد رجب)",
+   "color": "#2e7d32",
+   "pdf": "pdf/awlad-ragab.pdf"
   },
   {
    "id": "bim",
