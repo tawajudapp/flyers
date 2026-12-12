@@ -162,6 +162,16 @@
    "pdf": "pdf/kheir-zaman.pdf"
   },
   {
+   "id": "lulu",
+   "name": "لولو",
+   "title": "عروض الموسم",
+   "valid_from": "2026-12-09",
+   "valid_to": "2026-12-15",
+   "source": "ilofo.com (مجلة لولو)",
+   "color": "#455a64",
+   "pdf": "pdf/lulu.pdf"
+  },
+  {
    "id": "metro",
    "name": "مترو",
    "title": "Winter Deals",
