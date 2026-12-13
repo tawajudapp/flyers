@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "flyers": [
   {
    "id": "al-rayah-market",
@@ -44,9 +44,9 @@
   {
    "id": "carrefour",
    "name": "كارفور",
-   "title": "Weekend Deals",
-   "valid_from": "2026-12-10",
-   "valid_to": "2026-12-13",
+   "title": "عروض الكريسماس",
+   "valid_from": "2026-12-13",
+   "valid_to": "2026-12-22",
    "source": "ilofo.com (مجلة كارفور)",
    "color": "#0e4da1",
    "pdf": "pdf/carrefour.pdf"
