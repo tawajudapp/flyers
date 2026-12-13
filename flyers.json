@@ -94,9 +94,9 @@
   {
    "id": "fathalla-market",
    "name": "فتح الله",
-   "title": "عروض نهاية الأسبوع",
-   "valid_from": "2026-12-10",
-   "valid_to": "2026-12-12",
+   "title": "عروض آخر السنة",
+   "valid_from": "2026-12-09",
+   "valid_to": "2027-01-07",
    "source": "ilofo.com (مجلة فتح الله)",
    "color": "#b71c1c",
    "pdf": "pdf/fathalla-market.pdf"
