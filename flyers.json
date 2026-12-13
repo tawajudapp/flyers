@@ -62,16 +62,6 @@
    "pdf": "pdf/dream-market.pdf"
   },
   {
-   "id": "el-abed",
-   "name": "العبد",
-   "title": "مهرجان العبد",
-   "valid_from": "2026-12-10",
-   "valid_to": "2026-12-12",
-   "source": "ilofo.com (مجلة العبد)",
-   "color": "#37474f",
-   "pdf": "pdf/el-abed.pdf"
-  },
-  {
    "id": "el-mahlawy",
    "name": "المحلاوي ستورز",
    "title": "عروض العام الجديد",
