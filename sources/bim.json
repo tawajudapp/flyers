@@ -2,19 +2,15 @@
   "id": "bim",
   "name": "بيم",
   "title": "عروض الأسبوع",
-  "valid_from": "2026-12-07",
-  "valid_to": "2026-12-13",
+  "valid_from": "2026-12-10",
+  "valid_to": "2026-12-16",
   "source": "ilofo.com (مجلة بيم)",
-  "color": "#00448d",
-  "ilofo_catalog": "89518",
+  "color": "#1565c0",
+  "ilofo_catalog": "89666",
   "images": [
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89518/17ca4193d5b657fa1796592070.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89518/b6db2ad792dcef641796592071.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89518/3e0c3c75ff1fe1101796592072.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89518/dec1a700411105de1796592073.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89518/ce2848da70ee0fdb1796592074.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89518/8cf0582fdb418cb41796592075.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89518/71dc40ab02b1d8bd1796592076.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89518/ad2bdf03901984e11796592078.jpg"
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89666/7b455d621d0759f01796893706.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89666/fc1e72e53cb6ca351796893707.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89666/363eeffa5f968c2c1796893708.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/89666/10497405d84e1aed1796893709.jpg"
   ]
 }
