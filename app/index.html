@@ -1,0 +1,1343 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0f766e">
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABAUlEQVR4nM1XSxbCIAwEnns9qe70DO2uPWl7Al3xHsYkTCClzjLAzBDCLwYG1+f9zcV7sc9rpLGvwFHCmpE0WpxqpdHi1MSlZfA2LWz89nqYuSI6e0lUAmoGMkDFJXK0n8lASUoJc5sUR0wkrbEUsKxv2b+2dKIBaXYWICZYA9aCQyBxqkvQM3uUQzUwAj8GPNaeQqsFlwz01Ax0FCMC27Q0Ze30GoAywM3Ma6s2Z4Caai1a9i7w3gka3+k1AF1GPWi6jDwPoRqnmAH0OtWA1FLXg8RjzP8/ySTyGuBHaQj2f4HXs3yf19j0L/DcJSk7cWMEkTUTDYwUD4H8jjNGfs8/TACNvoFE434AAAAASUVORK5CYII=">
+<link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAHA0lEQVR4nO3bT3LbRhDF4UbKe/uk8c4+g7WzTmqdwFm4ENGgCGL+v+7+faskVZHAmfemAVLcTMznb//+Xn0NGOft5XVbfQ23ll4MYYfZ2lJM/8WEHmdml2HaLyP4KDGrCMN/CcFHi9FFGPbDCT56GlWE7j+U4GOk3kX4p+cPI/wYrXfGurSJ4GOFHtOgeQIQfqzSI3tNBSD8WK01g9UFIPxQ0ZLFqgIQfqipzWRxAQg/VNVks6gAhB/qSjN6uQCEH16UZPVSAQg/vLma2acFIPzw6kp2u/4pBODNaQE4/eHdsww/LADhRxRnWeYWCKl9WABOf0TzKNNMAKR2VwBOf0T1UbaZAEjtr2/UcPr39+vHz6b//8v3r52uBLvbb5J9WnkhkbQGvfTnUow+/m8Cp3+ZUYGvRSHK7FOACXCRWuCPjtdHIa6hACfUQ3/m9topw2ObGbc/R56Df4Yi/O3t5XVjAtyIGvzd/voowjsKYPGDf0QR3qUuQLbgH1GEpAXIHvyjzEXYMj0Arwh+a6g8XrMnaQowI0izghPptawWvgAjw6ISkgyvcZTQBRgRDPVAZHzNLcIWoGcQvAaANXguXAHY9HusyWOhCtBro0dt8tXrW/37n4lUgjDfCOuxuV++fw21uUe9Xl+kz1FCFKDHt64iB/+ox+uNUgL3BWjZiGzBP2p9/RFK4LoAreHHH5lL4LYAhL+vrCVwWYDaBc9+y/NMy/p4LYG7ArSEH9dkKoGrAhD+ebKUwE0BCP98GUrgogA1C8r9fh+16+ilBC4KUIrg9xd1TeULUHqSRN0oBaVr62EKSBfAwwLinPoeyhag9r4fY0V7HpAtQCnCP0+ktZYsAPf9+qI8D8gVgPD7EaEEcgUAZpIqAKe/P96ngFQBShB+HZ73QqYAJSeD5wWPqmRPlKaATAGAFSQKwOkfg8cpIFEAYJXlBeD0j8XbFFheAGClpQXg9I/J0xRgAiC1ZQXg9I/NyxRgAiA1+QJw+vvlYe+WFGD1gw/0rMqE/AQARpIugIcRinPqeyhdAGC06QXg/h+PrMiG7ARQH524TnkvZQsAzEABkNrUAnD/j2dmZ0RyAijfM6KO6p5KFgCYhQIgNQqA1CiAIN4smGdaAa5uqurDUqvSUEcswdW9nfnamQAT1G5oxBKooQCDtYaYEoz1afUFzOA9RL9+/Ax7a7gaEwCpUQAnvE8xVRQAqVEApEYBkBoFQGoUAKlRAKRGAZzgg7AxUnwSvCo8vHevjwkwUK/icfqPQwEGaw0v4R9rWgEU/xZ8ltoQRwu/4ndCmACTlG5qtPCrSvEQrGIP9dlJSPDnogALEHId3AIhNckCRHwQzk51T6cWgNGPZ2ZnRHICALNQAKQmWwDVe0aUU97L6QXgOQCPrMiG7AQAZpAugPLoxDXqeyhdAGC0JQXgOQBHqzIhPwHURyge87B38gUARlpWgJKR5+Ekwd9K9mzlLTETAKktLQBTICYvp78ZEwDJLS8AUyAWT6e/mUABgJUkCsAUiMHb6W8mUgBgFZkCMAV883j6mwkVoBQl0OF5L6QKUHoyeF74KEr3QOn0NxMrADCbXAGYAn54P/3NBAtgRgk8iBB+M9EC1KAE80Raa9kC1JwYkTZGVc0aq57+ZsIFMNNeOFyjvofSBTDjeUBJlPv+W/IFqEEJ+ou6ptvnb//+Xn0RV9RugIdTSFn0dXczAWoXNOrJNUP08Js5KoAZJZgpQ/jNnBXAjBLMkCX8Zo6eAY5aAu1xo2bIuKbuJsCuZcGZBvcyht/McQHMKEEvWcNv5vgW6FZrmL1vYi3WLUgBzPqc6BE29ArW6l2YApj1u62JsrlHrM+9UAUw63tvH2WjWZPHwhVgx6azBleELYDZmHd61IOQ8TW3CF0As7Fvd6oEI8NrHCV8AXYz3vefFZZIr2W1NAUwW/PhV2uQPF6zJ5uZWaYSmPEp8COZgm9m9vbyun1afREr7BtNEf7IFvxbKQuwy16EzMHfpS7ALlsRCP47CnAjehEI/r1t/4dsD8JXRCkCwb/39vK6mTEBTt0Gx1sZCP01FOCiY6DUCkHg62y3/8JtUL3ZhSDw9fbbHzMmQDePAsm3rrRtx//AFEBkt6e/mfMvxQOt7gpwbAgQxUfZZgIgtQ8LwBRANI8yzQRAag8LwBRAFGdZPp0AlADePcswt0BI7WkBmALw6kp2L00ASgBvrmb28i0QJYAXJVktegagBFBXmtHih2BKAFU12ax6F4gSQE1tJqvfBqUEUNGSxabPASgBVmvNYPMHYZQAq/TIXtfw8m0yzNDz0O36pxBMA4zWO2PDAss0QE+jDtfhJzZFQIvRdxXTblkoAkrMup2efs9OEXBm9nPk0odWygCztW+eyL1rQyliU3un8D+oVvwnnXabHQAAAABJRU5ErkJggg==">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAGZ0lEQVR4nO3dy1IbSRBG4ZSDvf2k9s5+BtjBk8ITeBZEj4Uurbp11Z+Z51vNRHhMd9VRqmhBzMkEfP/98+/qa0C/j5e30+prWHIBBJzDisCnfUEizm1W3Id+ESLGLUfGfchfTMgocUTY30b/hcSMUke0MuwVQsjoMWpaD5nQxIxeoxrqelUQMo7QM62bJzQx4yg9bTUFTcw4Wmtj1UETM2Zpaa0qaGLGbLXNFQdNzFilpr2ioIkZq5U2+DBoYoaKkhaHf/QNrLQbNNMZah41eTdoYoaqvTY5ciCUm0EznaHuXqNXQRMzvLjVKkcOhPIlaKYzvLlslgmNUJ5WX0AU78+vXf/9jz+/Bl1Jbv//ZgDHjTK94dYi9DLbb7kwoR+YHfCjr0/g+wj6htUR7zm/NuK+djLjuGGmHXEJ4v48dqSf0N5D3mz3kT3stEFHCflS9rDTBR015EtZwz5lOT9nCfmeLGGHD3pmyK3ReLhGL0IHfVQos6Lwfv0rhAx6dAgqAUS9r5HCBT1q09U3O8t91goV9IhN9rbBGe95T4igFTe15JpGfk3FNVjB/c9Dj/ixzQgbOeI+IjzadB10zwZECflS7315j9pt0K0LHzXkSz336Tlql0H3xJxNtqjdBd2y0Fmm8j2t9+8xaldBt8aMTxmidhM0MY8RPWoXQdcuaPYjxiMt6+MlavmgW2JGmYhRSwdNzMeLFrV00DWIuV2ktZMNumYSRNqQVWrWUHlKSwZNzGtEiFouaGJey3vUckEDPaSCZjpr8DylZYImZi1eo5YJuhQxz+NxrSWCVnqFo43KHkoEXcrjxPDO25ovD7r0le1tYSMpXXuFKb08aGCkpUEznf3wMqWZ0AhlWdBMZ388TGkmNEJZEjTT2S/1Kc2ERiiyQTOddSnvzfSgVz/WwTwr9lpyQitPAHxS3SPJoIFWU4PmuJHP7D2Xm9Cqb2W4prhXckEDPQgaoUwLmvNzXjP3XmpCK57JsE9tz6SCBnoRNEIhaIRC0AhlStA84cCsBmQmtNp3y63en1+LN6/mzypT2juZoCNojTNC1CoIGqE8rb6Ao3ibeu/Pr1Jv3V4xoREKQQvx9q6iiKARCkEjFIJGKASNUAhaCI/t+hE0Qgn7wcqKadfz2I3pPAYTGqHIBB3hQ4XWKet9Oivt3ZSgvW9YjR9/fhXfb82f9W7WfYY9Q6+2beCt6ZUl4hUI+mDEO5fMGRoYgaARilTQSt8to4zank0LmrNkXjP3XmpCA70IGqHIBa12JsN9ins1NWjO0fnM3nO5CQ30kAxa8a0MX6nu0fSgOXbksWKvJSe0me4EgPbeyAYNtFgSdOlbkfIkyKp0T1YdLZnQCGVZ0Expf9SnsxkTGsEsDZop7YeH6WzGhEYwy4NmSuvzMp3NBIKuQdTzeVtziaAVXtnoo7KHEkHX8DYxPPO41jJB17zCPS60NzVrrDKdzYSCNiNqFV5jNhMLGuglFzRTei3P09lMMGgzol7Fe8xmokGbEfVsEWI2Ew66FlG3i7R20kHXToJIGzNL7ZopT2cz8aDNiPpI0WI2Mzt9//3z7+qLKNESqocNWCHyWspP6E3LgjKtr0WO2cxR0GZE3St6zGaOjhznWiP1tjmjZFovVxN607rQGad1ppjNnE7oDf8r4vuyro3roM36p67nzbsl+3q4D9pszFHC+0ayBp9CBL3JuKkZ73lPqKDNxn3jp77JWe6zVrigzcY/zVDZ9Kj3NVLIoDdHPaabFYL3618hdNBmc589e3g+HjlmswRBbzJ+qHIuesibk5lZlqjN8oWdJWQzs4+Xt9PT6ouYbdvg6GFnCvlcuqA3UcPOGvImbdCbKGFnD3lz2v4h0zn6ES9xE/E/Hy9vJzMm9E3noajFTcT7CPqBy4BmB07AdU7n/8Kxo132H9tcaTtumDGhhyFIDS5/BQu450vQ56Mb8OCyWSY0QrkKmikNL261enNCEzXU3WuUIwdCuRs0Uxqq9trcndBEDTWPmuTIgVAeBs2UhoqSFosmNFFjtdIGi48cRI1VatqrOkMTNWarba76m0KixiwtrTU95SBqHK21sebHdkSNo/S0NSRKftMFI4wYkkM+WGFao9eohoaHyLRGjdHDcPhH30xrlDqilUPjY1rjliOH3rRpSty5zXrnXnI8IO4cVhw/Jc67BB6DwvdP/wF81cYFipeGLQAAAABJRU5ErkJggg==">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="تواجد">
+<meta name="application-name" content="تواجد">
+<meta name="description" content="تواجد — حضور وغياب المنسقين والمروجين بالموقع">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--p:#0f766e;--p2:#14b8a6;--pd:#064e3b;--pl:#ccfbf1;--acc:#f59e0b;--accl:#fef3c7;--bg:#eef3f2;--card:#fff;--tx:#0f172a;--mut:#64748b;--ok:#16a34a;--okl:#dcfce7;--bad:#dc2626;--badl:#fee2e2;--line:#e2e8f0;--r:18px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--tx);font-family:'Cairo',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;font-size:15px}
+body{min-height:100vh;padding-bottom:90px}
+button,input,select,textarea{font-family:inherit;font-size:15px}
+#app{max-width:560px;margin:0 auto;min-height:100vh}
+.hdr{background:linear-gradient(135deg,var(--pd),var(--p) 60%,var(--p2));color:#fff;padding:18px 16px 70px;border-radius:0 0 28px 28px}
+.hdr .row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.av{width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.22);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;flex:none}
+.av{overflow:hidden;position:relative}.av img.avp{width:100%;height:100%;object-fit:cover;display:block}.av .cam{position:absolute;bottom:0;left:0;right:0;background:rgba(0,0,0,.45);color:#fff;font-size:10px;line-height:14px;text-align:center}
+.av.s{width:40px;height:40px;background:var(--pl);color:var(--pd);font-size:16px}
+.hello{font-size:13px;opacity:.85}.nm{font-size:19px;font-weight:800}
+.pill{display:inline-flex;align-items:center;gap:4px;background:rgba(255,255,255,.2);padding:3px 10px;border-radius:99px;font-size:12px;font-weight:600}
+.page{padding:0 14px}.pull{margin-top:-52px}
+.top{background:#fff;padding:14px 16px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line)}
+.top h2{margin:0;font-size:18px;flex:1}.back{background:var(--bg);border:0;border-radius:12px;width:38px;height:38px;font-size:18px;cursor:pointer}
+.card{background:var(--card);border-radius:var(--r);padding:14px;box-shadow:0 2px 10px rgba(15,23,42,.06);margin-bottom:12px}
+.ring{display:flex;align-items:center;gap:16px}
+.ringc{width:104px;height:104px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none}
+.ringc div{width:78px;height:78px;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;font-size:22px;color:var(--pd)}
+.ringc small{font-size:11px;color:var(--mut);font-weight:600}
+.legend{flex:1;display:grid;gap:6px}.lg{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:14px}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block;margin-left:6px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;background:var(--accl);color:#92400e;border:0;border-radius:14px;padding:8px 12px;font-weight:700;font-size:13px;cursor:pointer;white-space:nowrap}
+.chip.g{background:var(--pl);color:var(--pd)}.chip.r{background:var(--badl);color:#991b1b}.chip.sel{background:var(--p);color:#fff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{background:#fff;border:0;border-radius:var(--r);padding:14px 10px;text-align:center;box-shadow:0 2px 10px rgba(15,23,42,.06);cursor:pointer;font-weight:700;color:var(--tx);position:relative}
+.tile .ic{width:46px;height:46px;border-radius:14px;margin:0 auto 6px;display:flex;align-items:center;justify-content:center;font-size:23px;background:var(--pl)}
+.tile small{display:block;color:var(--mut);font-weight:500;font-size:12px;margin-top:2px}
+.badge{position:absolute;top:8px;left:8px;background:var(--bad);color:#fff;border-radius:99px;font-size:11px;min-width:20px;height:20px;display:flex;align-items:center;justify-content:center;padding:0 5px}
+h3{margin:16px 2px 8px;font-size:16px}
+.li{display:flex;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid var(--line);cursor:pointer}.li:last-child{border:0}
+.li .m{flex:1;min-width:0}.li .t{font-weight:700}.li .s{font-size:12.5px;color:var(--mut)}
+.tag{display:inline-block;padding:2px 9px;border-radius:99px;font-size:12px;font-weight:700;background:var(--bg);color:var(--mut)}
+.tag.ok{background:var(--okl);color:#166534}.tag.bad{background:var(--badl);color:#991b1b}.tag.w{background:var(--accl);color:#92400e}.tag.p{background:var(--pl);color:var(--pd)}
+.btn{border:0;border-radius:14px;padding:12px 16px;font-weight:700;cursor:pointer;background:var(--p);color:#fff;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none}
+.btn.b{width:100%}.btn.o{background:#fff;color:var(--p);border:1.5px solid var(--p)}.btn.r{background:var(--bad)}.btn.g{background:var(--ok)}.btn.l{background:var(--bg);color:var(--tx)}.btn.sm{padding:7px 12px;font-size:13px;border-radius:11px}
+.btn:disabled{opacity:.5}
+label{display:block;font-weight:700;font-size:13px;margin:10px 2px 4px;color:#334155}
+input,select,textarea{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--tx)}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--p2)}
+.nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom);z-index:20}
+.nav .in{max-width:560px;width:100%;display:flex}
+.nav button{flex:1;background:none;border:0;padding:8px 2px 7px;font-size:11.5px;font-weight:700;color:var(--mut);display:flex;flex-direction:column;align-items:center;gap:1px;cursor:pointer}
+.nav button span{font-size:21px;line-height:1.2}.nav button.on{color:var(--p)}
+.nav .fab{flex:none;width:54px;height:54px;border-radius:50%;background:var(--acc);color:#fff;margin:-18px 4px 0;box-shadow:0 6px 14px rgba(245,158,11,.5);font-size:26px;padding:0;justify-content:center}
+.ov{position:fixed;inset:0;background:rgba(15,23,42,.5);z-index:50;display:flex;align-items:flex-end;justify-content:center}
+.sheet{background:#fff;width:100%;max-width:560px;max-height:92vh;overflow:auto;border-radius:24px 24px 0 0;padding:18px 16px 28px;animation:up .2s}
+@keyframes up{from{transform:translateY(40px);opacity:0}}
+.sheet h3{margin-top:0;font-size:18px}
+.camv{position:fixed;inset:0;background:#000;z-index:200;display:flex;flex-direction:column;color:#fff}.camtop{padding:14px;display:flex;gap:10px;align-items:center}.camx{background:#ffffff33;color:#fff;border:0;border-radius:50%;width:36px;height:36px;font-size:16px}.cmt{font-weight:800;font-size:18px;flex:1}.camvid{flex:1;display:flex;align-items:center;justify-content:center;overflow:hidden}.camvid video{max-width:100%;max-height:100%}.camfoot{padding:16px;text-align:center}.cmc{font-size:56px;font-weight:900;min-height:70px}.cms{font-size:14px;opacity:.85;margin-bottom:8px}
+.tb{border-collapse:collapse;width:100%;font-size:13px}.tb th,.tb td{padding:8px 10px;border-bottom:1px solid var(--bg);text-align:center;white-space:nowrap}.tb th{background:var(--bg);font-size:12px;color:var(--mut)}.tb .fc{position:sticky;right:0;background:#fff;text-align:right;min-width:90px;z-index:1;box-shadow:-2px 0 4px rgba(0,0,0,.04)}.tb th.fc{background:var(--bg)}.sh td.dc{min-width:30px;padding:6px 4px;font-weight:800;cursor:pointer;position:relative}.sh td.dc i{font-size:8px;position:absolute;top:0;left:1px;font-style:normal}textarea{width:100%;border:1.5px solid var(--line,#e2e8f0);border-radius:12px;padding:10px;font:inherit;box-sizing:border-box}.toast{position:fixed;bottom:100px;left:50%;transform:translateX(-50%);background:#0f172a;color:#fff;padding:11px 18px;border-radius:14px;z-index:99;max-width:90%;text-align:center;font-weight:600}
+.big{border:0;width:100%;padding:22px;border-radius:24px;font-size:22px;font-weight:800;color:#fff;cursor:pointer;box-shadow:0 8px 20px rgba(15,118,110,.3)}
+.big.in{background:linear-gradient(135deg,var(--p),var(--p2))}.big.out{background:linear-gradient(135deg,#b91c1c,#ef4444)}.big:disabled{opacity:.55}
+.gps{display:flex;gap:8px;align-items:center;padding:10px 12px;border-radius:14px;background:var(--bg);font-size:13px;font-weight:600;margin:10px 0}
+.gps.ok{background:var(--okl);color:#166534}.gps.bad{background:var(--badl);color:#991b1b}
+.alert{background:var(--badl);border:1.5px solid #fca5a5;color:#7f1d1d;padding:12px;border-radius:16px;font-weight:700;cursor:pointer;margin-bottom:12px}
+.info{background:var(--accl);color:#78350f;padding:10px 12px;border-radius:14px;font-size:13px;margin:8px 0}
+.empty{text-align:center;color:var(--mut);padding:26px 10px}
+.kv{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:14px}.kv b{text-align:left;direction:ltr}
+.login{padding:30px 18px}.login .logo{width:84px;height:84px;border-radius:26px;background:linear-gradient(135deg,var(--pd),var(--p2));display:flex;align-items:center;justify-content:center;font-size:42px;margin:20px auto 10px}
+.photo{width:100%;border-radius:14px;background:var(--bg);min-height:120px;object-fit:cover}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pgrid img{height:130px}
+.cd{font-size:44px;font-weight:800;text-align:center;color:var(--bad);direction:ltr}
+.seg{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px}
+.dt{display:flex;align-items:center;gap:8px;margin-bottom:10px}.dt button{background:#fff;border:0;border-radius:12px;width:40px;height:40px;font-size:18px}.dt input{text-align:center;font-weight:700}
+.spin{text-align:center;padding:30px;color:var(--mut)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ck{display:flex;align-items:center;gap:8px;padding:8px 10px;border:1.5px solid var(--line);border-radius:12px;margin-bottom:6px;font-weight:600}.ck input{width:auto}
+</style>
+</head>
+<body>
+<div id="app"><div class="spin">جاري التحميل…</div></div>
+<script>
+var $ = function (s, r) { return (r || document).querySelector(s); };
+var S = { user: null, token: localStorage.getItem('tk') || '', dev: localStorage.getItem('dev') || '', tab: 'home', stack: [], data: {}, boot: null };
+S.legacy = S.dev; if (localStorage.getItem('kdev')) S.dev = localStorage.getItem('kdev');
+if (!S.dev) { S.dev = (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : (Date.now().toString(36) + Math.random().toString(36).slice(2)); localStorage.setItem('dev', S.dev); S.legacy = S.dev; }
+var FLAGS = { in_far: 'تسجيل حضور خارج نطاق الفرع', hw_changed: 'مواصفات الجهاز اختلفت عن آخر حضور', pending_live: 'التحقق الحي لم يكتمل (معلق)', pending_live_out: 'انصراف بدون تحقق حي', cap_exceeded: 'تجاوز حد المعلق الشهري', back_camera: 'صورة بالكاميرا الخلفية', virtual_cam: 'كاميرا افتراضية مشتبه بها', odd_camera: 'مواصفات كاميرا غريبة', not_front: 'ليست الكاميرا الأمامية', static_frames: 'الصورتان متطابقتان تقريباً', fast_frames: 'التقاط سريع جداً', static_gps: 'GPS ثابت بشكل مريب', no_motion: 'لا توجد حركة بالجهاز', out_approval: 'انصراف خارج النطاق بانتظار موافقتك', out_approved: 'انصراف خارج النطاق تمت الموافقة عليه', speed: 'سرعة غير منطقية', low_acc: 'دقة الموقع ضعيفة', travel: 'تنقل غير منطقي بين موقعين', out_far: 'انصراف خارج نطاق الفرع', missed_challenge: 'تجاهل تحدي الصورة', fake_photo: 'صورة تحدٍّ مرفوضة', manual: 'تسجيل يدوي' };
+var ST = { in: ['حاضر الآن', 'ok'], out: ['انصرف', 'p'], absent: ['لم يحضر', 'bad'], leave: ['إجازة', 'w'] };
+var LV = { pending: ['قيد المراجعة', 'w'], approved: ['تمت الموافقة', 'ok'], rejected: ['مرفوضة', 'bad'] };
+var TS = { new: ['جديدة', 'w'], doing: ['قيد التنفيذ', 'p'], done: ['منتهية', 'ok'] };
+var DOCK = { idFront: 'بطاقة الرقم القومي (الوجه)', idBack: 'بطاقة الرقم القومي (الظهر)', photo: 'الصورة الشخصية', auth: 'خطاب التفويض', receipt: 'إيصال دفع إلكتروني' };
+var DOCS = { pending: ['قيد المراجعة', 'w'], accepted: ['مقبول', 'ok'], rejected: ['مرفوض', 'bad'] };
+
+/* ---------- أدوات ---------- */
+function esc(s) { return String(s === undefined || s === null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+var EXEC = 'https://script.google.com/macros/s/AKfycbyFUQtJuQ-RKqJXb5s5YkR_ccgjKaD9RkvpC0IbrSM6sg7T5aSo3Jg8GM0u_hjIg-eB1Q/exec';
+/* PWA: تسجيل service worker على الاستضافة الثابتة بس (مش جوّه Apps Script) */
+(function () {
+  try {
+    var gas = (window.google && google.script && google.script.run) || /(^|\.)script\.google\.com$/.test(location.hostname) || /googleusercontent\.com$/.test(location.hostname);
+    if (!gas && 'serviceWorker' in navigator && location.protocol === 'https:') {
+      navigator.serviceWorker.register('sw.js').catch(function () {});
+    }
+  } catch (e) {}
+})();
+function transport(body) {
+  if (window.google && google.script && google.script.run) {
+    return new Promise(function (res, rej) { google.script.run.withSuccessHandler(res).withFailureHandler(rej).rpc(body); });
+  }
+  return fetch(EXEC, { method: 'POST', body: body, redirect: 'follow' }).then(function (r) { return r.text(); });
+}
+function api(a, p) {
+  return new Promise(function (res, rej) {
+    transport(JSON.stringify({ a: a, t: S.token, d: S.dev, p: p || {} })).then(function (r) {
+      var o; try { o = JSON.parse(r); } catch (e) { return rej({ msg: 'رد غير مفهوم من الخادم' }); }
+      if (o.ok) return res(o.d);
+      if (o.code === 'AUTH') { logout(true); }
+      if (o.code === 'DEVICE' && S.user) { S.user = null; showDevice(); }
+      rej(o);
+    }, function () { rej({ msg: 'تعذر الاتصال بالخادم. تأكد من الإنترنت وحاول مرة أخرى' }); });
+  });
+}
+function toast(m) { var t = document.createElement('div'); t.className = 'toast'; t.textContent = m; document.body.appendChild(t); setTimeout(function () { t.remove(); }, 3200); }
+function fail(e) { toast((e && e.msg) || 'حدث خطأ'); }
+function tz() { return { timeZone: 'Africa/Cairo' }; }
+function fT(s) { if (!s) return '—'; var d = new Date(s); if (isNaN(d)) return '—'; return d.toLocaleTimeString('ar-EG', { timeZone: 'Africa/Cairo', hour: 'numeric', minute: '2-digit' }); }
+/* نافذة القراءة: آخر 3 شهور بس — الأقدم بيتشال لأرشيف درايف */
+function mNow() { return todayStr().slice(0, 7); }
+function mMin() { var s = mNow(), y = +s.slice(0, 4), m = +s.slice(5, 7) - 2; while (m < 1) { m += 12; y--; } return y + '-' + (m < 10 ? '0' + m : '' + m); }
+function mAttrs() { return ' min="' + mMin() + '" max="' + mNow() + '"'; }
+function mClamp(v) { var s = String(v || '').slice(0, 7); if (!/^\d{4}-\d{2}$/.test(s)) return mNow(); if (s < mMin()) return mMin(); if (s > mNow()) return mNow(); return s; }
+function mHint() { return '<span style="font-size:11px;color:var(--mut);margin:0 8px">آخر ٣ شهور</span>'; }
+function fD(s) { if (!s) return ''; var d = new Date(s.length === 10 ? s + 'T12:00:00' : s); return d.toLocaleDateString('ar-EG', { timeZone: 'Africa/Cairo', weekday: 'long', day: 'numeric', month: 'long' }); }
+function fDT(s) { return s ? fD(s.slice(0, 10)) + ' ' + fT(s) : '—'; }
+function todayStr() { return new Date().toLocaleDateString('en-CA', tz()); }
+function addDays(d, n) { var x = new Date(d + 'T12:00:00'); x.setDate(x.getDate() + n); return x.toLocaleDateString('en-CA'); }
+function avh(o) { return (o && o.photoId) ? '<img class="avp" data-pid="' + esc(o.photoId) + '" alt="">' : ini(o && o.name); }
+function setPhoto(id, done) {
+  pickImage('', false).then(function (d) { return api('setProfilePhoto', { id: id || '', data: d }); }).then(function (r) { toast('تم تغيير الصورة'); done(r.photoId); }, function (e) { fail(e); });
+}
+var hydT = 0;
+new MutationObserver(function () { clearTimeout(hydT); hydT = setTimeout(function () { hydrateImgs(); }, 50); }).observe(document.documentElement, { childList: true, subtree: true });
+function excuseBtn(c) { return (c.status === 'missed' || c.status === 'failed') ? '<button class="btn sm o" data-ex="' + c.id + '">📝 إعفاء بعذر</button>' : ''; }
+function excuseNote(c) { return c.status === 'excused' ? '<div class="s" style="font-size:12px;color:var(--mut);margin-top:4px">عذر: ' + esc(c.excuseNote) + ' · ' + esc(c.excusedBy) + '</div>' : ''; }
+function bindExcuse(root, done) {
+  root.querySelectorAll('[data-ex]').forEach(function (b) {
+    b.onclick = function () {
+      var id = b.getAttribute('data-ex');
+      var o = ov('<h3>إعفاء من تحدي فائت</h3><div class="s" style="color:var(--mut);margin-bottom:8px">اكتب سبب العذر. هيتسجل في سجل التدقيق باسمك، وعلامة "تجاهل تحدي الصورة" هتتشال.</div><textarea id="exn" rows="3" placeholder="مثلاً: كان في اجتماع / مشكلة في النت" style="width:100%"></textarea><br><button class="btn g b" id="exok" style="margin-top:10px">تأكيد الإعفاء</button><button class="btn l b" id="excl" style="margin-top:8px">إلغاء</button>');
+      $('#excl', o).onclick = o.close;
+      $('#exok', o).onclick = function () { var n = $('#exn', o).value.trim(); if (!n) { toast('اكتب سبب العذر'); return; } busy(this, function () { return api('challengeExcuse', { id: id, note: n }).then(function () { o.close(); toast('تم الإعفاء'); done(); }); }); };
+    };
+  });
+}
+function ini(n) { return esc((n || '?').trim().charAt(0)); }
+function tag(m, k) { return '<span class="tag ' + (k || '') + '">' + m + '</span>'; }
+function mapLink(la, lo) { return 'https://www.google.com/maps?q=' + la + ',' + lo; }
+/* ---------- مفتاح الجهاز (Web Crypto) ---------- */
+function kvOpen() { return new Promise(function (res, rej) { var q = indexedDB.open('tawajud', 1); q.onupgradeneeded = function () { q.result.createObjectStore('k'); }; q.onsuccess = function () { res(q.result); }; q.onerror = function () { rej(q.error); }; }); }
+function kvGet(k) { return kvOpen().then(function (db) { return new Promise(function (res, rej) { var r = db.transaction('k').objectStore('k').get(k); r.onsuccess = function () { res(r.result); }; r.onerror = function () { rej(r.error); }; }); }); }
+function kvSet(k, v) { return kvOpen().then(function (db) { return new Promise(function (res, rej) { var t = db.transaction('k', 'readwrite'); t.objectStore('k').put(v, k); t.oncomplete = function () { res(); }; t.onerror = function () { rej(t.error); }; }); }); }
+function hx(buf) { return Array.prototype.map.call(new Uint8Array(buf), function (b) { return ('0' + b.toString(16)).slice(-2); }).join(''); }
+var _key = null;
+function getKey() {
+  if (_key) return _key;
+  _key = Promise.resolve().then(function () {
+    if (!window.crypto || !crypto.subtle || !window.indexedDB) throw new Error('nokey');
+    return kvGet('ec').then(function (o) {
+      if (o && o.priv && o.x) return o;
+      return crypto.subtle.generateKey({ name: 'ECDSA', namedCurve: 'P-256' }, false, ['sign', 'verify']).then(function (kp) {
+        return crypto.subtle.exportKey('raw', kp.publicKey).then(function (raw) {
+          var h = hx(raw), n = { priv: kp.privateKey, x: h.slice(2, 66), y: h.slice(66, 130) };
+          return kvSet('ec', n).then(function () { return n; });
+        });
+      });
+    }).then(function (o) { return crypto.subtle.digest('SHA-256', new TextEncoder().encode(o.x + o.y)).then(function (d) { o.thumb = 'k:' + hx(d).slice(0, 32); return o; }); });
+  });
+  _key.catch(function () { _key = null; });
+  return _key;
+}
+function signNonce(k, nonce) { return crypto.subtle.sign({ name: 'ECDSA', hash: 'SHA-256' }, k.priv, new TextEncoder().encode(nonce)).then(hx); }
+function loginProof() {
+  return getKey().then(function (k) { return api('nonce').then(function (n) { return signNonce(k, n.nonce).then(function (sig) { return { pub: { x: k.x, y: k.y }, sig: sig, nonce: n.nonce }; }); }); }).catch(function (e) { if (e && e.code) throw e; return {}; });
+}
+function devInfo() { var u = navigator.userAgent, m = /\(([^)]+)\)/.exec(u); return (m ? m[1] : u).slice(0, 100); }
+function mins(ms) { var s = Math.max(0, Math.floor(ms / 1000)); return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); }
+function spin() { return '<div class="spin">جاري التحميل…</div>'; }
+function ov(html, onClose) {
+  var o = document.createElement('div'); o.className = 'ov';
+  o.innerHTML = '<div class="sheet">' + html + '</div>';
+  o.addEventListener('click', function (e) { if (e.target === o) close(); });
+  function close() { o.remove(); if (onClose) onClose(); }
+  o.close = close; document.body.appendChild(o); return o;
+}
+function busy(btn, fn) { btn.disabled = true; return Promise.resolve().then(fn).then(function (r) { btn.disabled = false; return r; }, function (e) { btn.disabled = false; fail(e); }); }
+
+/* ---------- الصور ---------- */
+function pickImage(capture, recent) {
+  return new Promise(function (res, rej) {
+    var i = document.createElement('input'); i.type = 'file'; i.accept = 'image/*'; if (capture) i.setAttribute('capture', capture);
+    i.onchange = function () {
+      var f = i.files[0]; if (!f) return rej({ msg: 'لم يتم اختيار صورة' });
+      if (recent && Date.now() - f.lastModified > 4 * 60000) return rej({ msg: 'يجب التقاط الصورة الآن بالكاميرا، لا من المعرض' });
+      var r = new FileReader();
+      r.onload = function () {
+        var im = new Image();
+        im.onload = function () {
+          var m = 1000, w = im.width, h = im.height, k = Math.min(1, m / Math.max(w, h));
+          var c = document.createElement('canvas'); c.width = Math.round(w * k); c.height = Math.round(h * k);
+          c.getContext('2d').drawImage(im, 0, 0, c.width, c.height); res(c.toDataURL('image/jpeg', 0.7));
+        };
+        im.onerror = function () { rej({ msg: 'تعذر قراءة الصورة' }); }; im.src = r.result;
+      };
+      r.readAsDataURL(f);
+    };
+    i.click();
+  });
+}
+var imgQ = [], imgBusy = 0, imgCache = {};
+function loadImg(id, el) {
+  if (imgCache[id]) { el.src = imgCache[id]; return; }
+  imgQ.push([id, el]); pump();
+}
+function pump() {
+  while (imgBusy < 2 && imgQ.length) {
+    (function (it) {
+      imgBusy++;
+      api('getPhoto', { id: it[0] }).then(function (r) { imgCache[it[0]] = r.data; it[1].src = r.data; }, function () { it[1].alt = 'تعذر التحميل'; }).then(function () { imgBusy--; pump(); });
+    })(imgQ.shift());
+  }
+}
+function hydrateImgs(root) { (root || document).querySelectorAll('img[data-pid]').forEach(function (im) { if (!im.getAttribute('src')) loadImg(im.getAttribute('data-pid'), im); }); }
+function img(id, cls) { return '<img class="photo ' + (cls || '') + '" data-pid="' + id + '" alt="">'; }
+function viewImg(id) { var o = ov('<img class="photo" data-pid="' + id + '" style="width:100%" alt=""><button class="btn l b" style="margin-top:10px" id="cl">إغلاق</button>'); $('#cl', o).onclick = o.close; hydrateImgs(o); }
+
+/* ---------- الموقع ---------- */
+function bestPos(maxMs, goodAcc) {
+  return new Promise(function (res, rej) {
+    if (!navigator.geolocation) return rej({ msg: 'المتصفح لا يدعم تحديد الموقع' });
+    var best = null, done = false, wid, to;
+    function fin() { if (done) return; done = true; navigator.geolocation.clearWatch(wid); clearTimeout(to); best ? res(best) : rej({ msg: 'تعذر تحديد موقعك. فعّل الموقع (GPS) وامنح الإذن للمتصفح' }); }
+    wid = navigator.geolocation.watchPosition(function (p) {
+      if (!best || p.coords.accuracy < best.acc) best = { lat: p.coords.latitude, lng: p.coords.longitude, acc: p.coords.accuracy };
+      if (best.acc <= (goodAcc || 25)) fin();
+    }, function (e) { if (!best && !done) { done = true; clearTimeout(to); navigator.geolocation.clearWatch(wid); rej({ msg: e.code === 1 ? 'تم رفض إذن الموقع. فعّل الموقع للمتصفح من الإعدادات' : 'تعذر تحديد موقعك. فعّل الـ GPS وحاول من مكان مفتوح' }); } }, { enableHighAccuracy: true, maximumAge: 0, timeout: 20000 });
+    to = setTimeout(fin, maxMs || 12000);
+  });
+}
+function hav(a, b, c, d) { var R = 6371000, r = Math.PI / 180, x = (c - a) * r, y = (d - b) * r, q = Math.sin(x / 2) * Math.sin(x / 2) + Math.cos(a * r) * Math.cos(c * r) * Math.sin(y / 2) * Math.sin(y / 2); return 2 * R * Math.atan2(Math.sqrt(q), Math.sqrt(1 - q)); }
+
+/* ---------- البداية ---------- */
+function start() {
+  if (!S.token) return api('boot').then(function (b) { S.boot = b; b.needsSetup ? showSetup() : showLogin(); }, function (e) { $('#app').innerHTML = '<div class="empty">' + esc(e.msg) + '<br><br><button class="btn" onclick="location.reload()">إعادة المحاولة</button></div>'; });
+  api('me').then(function (r) { S.user = r.user; enter(); }, function () { showLogin(); });
+}
+function logout(silent) { try { if (PUSH.on && S.token) api('pushToken', { token: '' }); } catch (e) {} PUSH.on = false; PUSH.tok = ''; fenceStop(); S.token = ''; S.user = null; localStorage.removeItem('tk'); stopPoll(); S.stack = []; S.tab = 'home'; api('boot').then(function (b) { S.boot = b; b.needsSetup ? showSetup() : showLogin(); }, function () { showLogin(); }); if (!silent) toast('تم تسجيل الخروج'); }
+function enter() {
+  S.tab = 'home'; S.stack = []; render(); pushInit();
+  var pt = PUSH.tok || (function () { try { return localStorage.getItem('ptk') || ''; } catch (e) { return ''; } })();
+  if (pt && S.token && S.user) api('pushToken', { token: pt }).then(function () {}, function () {});
+}
+
+function showSetup() {
+  $('#app').innerHTML = '<div class="login"><div class="logo">🏪</div><h2 style="text-align:center;margin:6px 0">إعداد نظام تواجد Tawajud</h2><p style="text-align:center;color:var(--mut)">أول مرة؟ أنشئ حساب المدير. بعد كده تقدر تضيف المشرفين والفروع.</p>' +
+    '<label>اسمك</label><input id="n" placeholder="الاسم"><label>الكود (للدخول)</label><input id="c" placeholder="مثال: admin" dir="ltr" autocapitalize="none"><label>الرمز السري (4 إلى 8 أرقام)</label><input id="p" type="password" inputmode="numeric" dir="ltr"><br><button class="btn b" id="go">إنشاء الحساب</button></div>';
+  $('#go').onclick = function () { var b = this; busy(b, function () { return api('setup', { name: $('#n').value, code: $('#c').value, pin: $('#p').value }).then(function (r) { S.token = r.token; S.user = r.user; localStorage.setItem('tk', r.token); toast('تم إنشاء حساب المدير'); enter(); }); }); };
+}
+function showLogin(msg) {
+  $('#app').innerHTML = '<div class="login"><div class="logo">🏪</div><h2 style="text-align:center;margin:6px 0">تواجد Tawajud</h2><p style="text-align:center;color:var(--mut);margin-top:0">سجّل الدخول بالكود والرمز السري</p>' + (msg ? '<div class="info">' + esc(msg) + '</div>' : '') +
+    '<label>الكود</label><input id="c" dir="ltr" autocapitalize="none" autocomplete="username"><label>الرمز السري</label><input id="p" type="password" inputmode="numeric" dir="ltr" autocomplete="current-password"><br><button class="btn b" id="go">دخول</button></div>';
+  $('#go').onclick = function () {
+    var b = this, code = $('#c').value, pin = $('#p').value;
+    busy(b, function () { return loginProof().then(function (pr) { return api('login', { code: code, pin: pin, deviceId: S.legacy, deviceInfo: devInfo(), pub: pr.pub, sig: pr.sig, nonce: pr.nonce }); }).then(function (r) { if (r.dev) { S.dev = r.dev; localStorage.setItem('kdev', r.dev); } S.token = r.token; S.user = r.user; localStorage.setItem('tk', r.token); enter(); }, function (e) { if (e.code === 'DEVICE') showDevice(code, pin); else throw e; }); });
+  };
+}
+function showDevice(code, pin) {
+  $('#app').innerHTML = '<div class="login"><div class="logo">📱</div><h2 style="text-align:center">حسابك مرتبط بجهاز آخر</h2><p style="text-align:center;color:var(--mut)">لحماية الحضور، كل حساب يشتغل من جهاز واحد فقط. لو غيّرت التليفون، ابعت طلب للمشرف ليفك الربط.</p>' +
+    '<label>الكود</label><input id="c" dir="ltr" value="' + esc(code || '') + '" autocapitalize="none"><label>الرمز السري</label><input id="p" type="password" inputmode="numeric" dir="ltr" value="' + esc(pin || '') + '"><label>سبب الطلب</label><input id="r" value="استبدال الهاتف"><br><button class="btn b" id="go">إرسال طلب فك الربط</button><br><br><button class="btn l b" id="bk">رجوع</button></div>';
+  $('#bk').onclick = function () { showLogin(); };
+  $('#go').onclick = function () { var b = this; busy(b, function () { return getKey().then(function (k) { return k.thumb; }, function () { return S.legacy; }).then(function (dv) { return api('devreq', { code: $('#c').value, pin: $('#p').value, deviceId: dv, deviceInfo: devInfo(), reason: $('#r').value }).then(function () { showLogin('تم إرسال الطلب للمشرف. بعد الموافقة سجّل الدخول من جهازك الجديد.'); }); }); }); };
+}
+
+/* ---------- الإطار ---------- */
+var pollT = null;
+function stopPoll() { if (pollT) { clearInterval(pollT); pollT = null; } if (S.cdT) { clearInterval(S.cdT); S.cdT = null; } if (S.gpsW !== undefined && S.gpsW !== null) { navigator.geolocation.clearWatch(S.gpsW); S.gpsW = null; } }
+function isRep() { return S.user && S.user.role === 'rep'; }
+function navDef() {
+  return isRep() ? [['home', '🏠', 'الرئيسية'], ['tasks', '✅', 'المهام'], ['leaves', '🗓️', 'الإجازات'], ['acct', '👤', 'حسابي']]
+    : [['home', '🏠', 'الرئيسية'], ['att', '🕘', 'الحضور'], ['fab', '＋', ''], ['reps', '👥', 'المنسقين والمروجين'], ['more', '☰', 'المزيد']];
+}
+function render() {
+  stopPoll();
+  var top = S.stack.length ? S.stack[S.stack.length - 1] : null;
+  var nav = '<div class="nav"><div class="in">' + navDef().map(function (n) {
+    if (n[0] === 'fab') return '<button class="fab" data-t="fab">＋</button>';
+    return '<button class="' + (!top && S.tab === n[0] ? 'on' : '') + '" data-t="' + n[0] + '"><span>' + n[1] + '</span>' + n[2] + '</button>';
+  }).join('') + '</div></div>';
+  var app = $('#app'); app.innerHTML = '<div id="view"></div>' + nav;
+  app.querySelectorAll('.nav button').forEach(function (b) { b.onclick = function () { var t = b.getAttribute('data-t'); if (t === 'fab') { taskForm(); return; } S.stack = []; S.tab = t; render(); }; });
+  var v = $('#view');
+  if (top) return top.fn(v, top.arg);
+  var map = isRep() ? { home: repHome, tasks: repTasks, leaves: repLeaves, acct: repAcct } : { home: supHome, att: supAtt, reps: supReps, more: supMore };
+  (map[S.tab] || supHome)(v);
+}
+function push(fn, arg) { S.stack.push({ fn: fn, arg: arg }); render(); window.scrollTo(0, 0); }
+function pop() { S.stack.pop(); render(); }
+function topbar(title, extra) { return '<div class="top"><button class="back" id="bk">→</button><h2>' + title + '</h2>' + (extra || '') + '</div>'; }
+function bindBack() { var b = $('#bk'); if (b) b.onclick = pop; }
+
+/* ============ المنسق/المروج ============ */
+var FLYERS_URL = 'https://tawajudapp.github.io/flyers/';
+function flyersScreen() {
+  var o = ov('<div style="display:flex;align-items:center;gap:8px"><button class="btn o sm" id="fb">\u2039 \u0631\u062c\u0648\u0639</button><b style="flex:1;text-align:center">\u0645\u062c\u0644\u0627\u062a \u0627\u0644\u0639\u0631\u0648\u0636</b><a class="btn o sm" href="' + FLYERS_URL + '" target="_blank" rel="noopener">\u2197</a></div><div style="margin-top:8px;height:70vh;border-radius:12px;overflow:hidden;background:#fff;border:1px solid #e2e8f0"><iframe id="fi" src="' + FLYERS_URL + '" style="width:100%;height:100%;border:0"></iframe></div><div class="info" style="margin-top:8px">\u0644\u0648 \u0627\u0644\u0635\u0641\u062d\u0629 \u0645\u0634 \u0628\u062a\u0638\u0647\u0631\u060c \u0627\u0636\u063a\u0637 \u2197 \u062a\u0641\u062a\u062d \u0641\u064a \u0627\u0644\u0645\u062a\u0635\u0641\u062d.</div>');
+  $('#fb', o).onclick = o.close;
+}
+function repHome(v) {
+  v.innerHTML = '<div class="hdr"><div class="row"><div><div class="hello">أهلاً</div><div class="nm">' + esc(S.user.name) + '</div></div><div class="av">' + avh(S.user) + '</div></div></div><div class="page pull" id="body">' + spin() + '</div>';
+  var pos = null;
+  function paint() {
+    var d = S.data.rep; if (!d) return;
+    var open = d.open, b = $('#body'); if (!b) return;
+    var brs = d.branches;
+    var h = '<div class="card"><div style="display:flex;justify-content:space-between;align-items:center"><div><b>' + fD(todayStr()) + '</b><div class="s" style="color:var(--mut);font-size:13px">' + (S.user.type === 'mobile' ? 'منسق/مروج متنقل' : 'منسق/مروج ثابت') + ' · ' + esc(brs.map(function (x) { return x.name; }).join('، ') || 'لا يوجد فرع') + '</div></div>' + (open ? tag('حاضر', 'ok') : (d.onLeave ? tag('إجازة', 'w') : tag('لم تسجل بعد'))) + '</div>';
+    if (d.challenge) h += '<div class="alert" id="chal" style="margin-top:12px">📸 مطلوب منك تحقق بالكاميرا الآن! اضغط للبدء <div class="s" id="chcd"></div></div>';
+    if (open) h += '<div class="kv"><span>وقت الحضور</span><b>' + fT(open.inAt) + '</b></div><div class="kv"><span>الفرع</span><b style="direction:rtl">' + esc(open.branch) + '</b></div>';
+    h += '<div class="gps" id="gps">📡 جاري تحديد موقعك…</div>';
+    if (open) h += '<div id="fz" style="margin-bottom:10px"></div>';
+    h += '<button class="big ' + (open ? 'out' : 'in') + '" id="act">' + (open ? 'تسجيل انصراف' : 'تسجيل حضور') + '</button></div>';
+    h += '<div class="grid"><button class="tile" id="t1"><div class="ic">✅</div>مهامي' + (d.openTasks ? '<span class="badge">' + d.openTasks + '</span>' : '') + '<small>المطلوب منك</small></button>' +
+      '<button class="tile" id="t2"><div class="ic">📷</div>تصوير ميداني<small>رفع صور للفرع</small></button>' +
+      '<button class="tile" id="t3"><div class="ic">🗓️</div>طلب إجازة / عذر<small>يصل للمشرف</small></button>' +
+      '<button class="tile" id="t4"><div class="ic">🕘</div>سجل حضوري<small>هذا الشهر</small></button>' +
+      '<button class="tile" id="t5"><div class="ic">📝</div>تقرير اليوم<small>عن الفرع للمشرف</small></button>' +
+      '<button class="tile" id="t6"><div class="ic">📊</div>جرد الأصناف<small>رصيد ووارد ومنصرف</small></button><button class="tile" id="t7"><div class="ic">📰</div>مجلات العروض<small>عروض السوبر ماركت</small></button></div>';
+    if (d.today.length) h += '<h3>تسجيلات اليوم</h3><div class="card">' + d.today.map(function (a) { return '<div class="kv"><span>' + esc(a.branch) + '</span><b>' + fT(a.inAt) + ' ← ' + (a.outAt ? fT(a.outAt) : '…') + '</b></div>'; }).join('') + '</div>';
+    b.innerHTML = h;
+    $('#t1').onclick = function () { S.tab = 'tasks'; render(); }; $('#t2').onclick = function () { push(repFieldPhoto); }; $('#t3').onclick = function () { S.tab = 'leaves'; render(); }; $('#t4').onclick = function () { push(repHistory); }; $('#t5').onclick = function () { push(repReport); }; $('#t6').onclick = function () { push(repInv); }; $('#t7').onclick = function () { flyersScreen(); };
+    if (d.challenge) { $('#chal').onclick = function () { if (d.challenge.kind === 'in' || d.challenge.kind === 'out') liveFlow(d.challenge); else challengeScreen(d.challenge); }; tickCd(); }
+    $('#act').onclick = function () { doAct(); };
+    paintGps(); fenceStart(d);
+  }
+  function tickCd() { var d = S.data.rep; if (!d || !d.challenge) return; var el = $('#chcd'); if (el) el.textContent = 'المتبقي ' + mins(new Date(d.challenge.expiresAt) - Date.now()); }
+  function paintGps() {
+    var g = $('#gps'), d = S.data.rep; if (!g || !d) return;
+    if (!pos) { return; }
+    var txt = '📍 الدقة ±' + Math.round(pos.acc) + ' م', cls = 'gps';
+    var brs = d.branches.filter(function (b) { return b.lat !== ''; });
+    if (brs.length) {
+      var best = null, bd = 1e12; brs.forEach(function (b) { var x = hav(pos.lat, pos.lng, +b.lat, +b.lng); if (x < bd) { bd = x; best = b; } });
+      var inr = bd <= (+best.radius || +d.settings.radius);
+      txt += ' · ' + best.name + ': ' + Math.round(bd) + ' م (المسموح ' + (+best.radius || d.settings.radius) + ' م) ' + (inr ? '✅ داخل النطاق' : '❌ خارج النطاق'); cls += inr ? ' ok' : ' bad';
+    } else txt += ' · لا توجد إحداثيات لفرعك بعد';
+    g.className = cls; g.textContent = txt;
+  }
+  function load() { return api('repHome').then(function (d) { S.data.rep = d; paint(); }, fail); }
+  function doAct() {
+    var d = S.data.rep, b = $('#act'); b.disabled = true; b.textContent = 'جاري تحديد الموقع بدقة…';
+    var mo = motionStart();
+    gatherFix(4000, 20).then(function (p) {
+      var m = mo.stop(), body = { lat: p.lat, lng: p.lng, acc: p.acc, fixes: p.fixes, motion: m, fp: fpInfo() };
+      if (d.open) return api('outStart', body).then(function (r) { if (r.challenge) liveFlow(r.challenge); else { toast('تم تسجيل الانصراف'); load(); waNotify('out'); } });
+      return api('checkIn', body).then(function (r) { if (r.challenge) liveFlow(r.challenge); else { toast('تم تسجيل الحضور ✅'); load(); waNotify('in'); } });
+    }).catch(function (e) { mo.stop(); fail(e); }).then(function () { var bb = $('#act'); if (bb) { bb.disabled = false; var o = S.data.rep && S.data.rep.open; bb.textContent = o ? 'تسجيل انصراف' : 'تسجيل حضور'; } });
+  }
+  load();
+  if (navigator.geolocation) S.gpsW = navigator.geolocation.watchPosition(function (p) { pos = { lat: p.coords.latitude, lng: p.coords.longitude, acc: p.coords.accuracy }; paintGps(); }, function (e) { var g = $('#gps'); if (g) { g.className = 'gps bad'; g.textContent = e.code === 1 ? '⚠️ فعّل إذن الموقع للمتصفح (Allow location)' : '⚠️ تعذر تحديد الموقع. تأكد من تشغيل الـ GPS'; } }, { enableHighAccuracy: true, maximumAge: 5000, timeout: 30000 });
+  pollT = setInterval(load, 20000);
+  S.cdT = setInterval(tickCd, 1000);
+}
+
+/* ---------- الكاميرا الحية والتحقق ---------- */
+function camOpen(facing) {
+  return new Promise(function (res, rej) {
+    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) return rej({ name: 'NoAPI', msg: 'المتصفح لا يدعم الكاميرا المباشرة' });
+    navigator.mediaDevices.getUserMedia({ video: { facingMode: { ideal: facing }, width: { ideal: 960 }, height: { ideal: 960 } }, audio: false }).then(function (s) {
+      var v = document.createElement('video'); v.setAttribute('playsinline', ''); v.setAttribute('autoplay', ''); v.muted = true; v.srcObject = s;
+      var t = s.getVideoTracks()[0], st = (t && t.getSettings) ? t.getSettings() : {}, t0 = Date.now();
+      var stop = function () { s.getTracks().forEach(function (x) { x.stop(); }); };
+      var p = v.play(); if (p && p.catch) p.catch(function () {});
+      var iv = setInterval(function () {
+        if (v.videoWidth > 0 && v.readyState >= 2) { clearInterval(iv); st = (t && t.getSettings) ? t.getSettings() : st; res({ s: s, v: v, stop: stop, info: { label: (t && t.label) || '', w: st.width || v.videoWidth, h: st.height || v.videoHeight, fps: st.frameRate || '', facing: st.facingMode || '' } }); }
+        else if (Date.now() - t0 > 9000) { clearInterval(iv); stop(); rej({ name: 'NoVideo', msg: 'الكاميرا لم تبدأ' }); }
+      }, 100);
+    }, function (e) { rej({ name: (e && e.name) || 'CamError', msg: (e && e.message) || '' }); });
+  });
+}
+function camSnap(cam) {
+  var v = cam.v, k = Math.min(1, 720 / Math.max(v.videoWidth, v.videoHeight)), c = document.createElement('canvas');
+  c.width = Math.round(v.videoWidth * k); c.height = Math.round(v.videoHeight * k);
+  c.getContext('2d').drawImage(v, 0, 0, c.width, c.height);
+  return c.toDataURL('image/jpeg', 0.7);
+}
+function camTiny(cam) {
+  var c = document.createElement('canvas'); c.width = 24; c.height = 24;
+  var x = c.getContext('2d'); x.drawImage(cam.v, 0, 0, 24, 24);
+  var d = x.getImageData(0, 0, 24, 24).data, g = [];
+  for (var i = 0; i < d.length; i += 4) g.push(d[i] * 0.3 + d[i + 1] * 0.59 + d[i + 2] * 0.11);
+  return g;
+}
+function tinyDiff(a, b) { var s = 0; for (var i = 0; i < a.length; i++) s += Math.abs(a[i] - b[i]); return a.length ? s / a.length : 0; }
+function camScreen(title) {
+  var w = document.createElement('div'); w.className = 'camv';
+  w.innerHTML = '<div class="camtop"><button class="camx" id="cmx">✕</button><div class="cmt" id="cmt">' + (title || '') + '</div></div><div class="camvid" id="cmv"></div><div class="camfoot"><div class="cmc" id="cmc"></div><div class="cms" id="cms"></div><button class="btn g b" id="cmb" style="display:none"></button></div>';
+  document.body.appendChild(w); return w;
+}
+function liveFlow(c) {
+  var w = camScreen('جاري فتح الكاميرا…'), cam = null, closed = false;
+  var $w = function (s) { return w.querySelector(s); };
+  function end(msg) { closed = true; if (cam) cam.stop(); w.remove(); if (msg) toast(msg); render(); }
+  $w('#cmx').onclick = function () { end(); };
+  $w('#cms').textContent = 'ثبّت الموبايل أمام وشك. هتطلب منك حركتين ورا بعض، وبتتصور تلقائي.';
+  camOpen('user').then(function (cm) {
+    if (closed) { cm.stop(); return; }
+    cam = cm; cm.v.style.transform = 'scaleX(-1)'; $w('#cmv').appendChild(cm.v);
+    $w('#cmt').textContent = 'جهّز نفسك…'; var frames = [], t0 = Date.now();
+    function step(i) {
+      if (closed) return;
+      $w('#cmt').textContent = (i + 1) + '/2 · ' + (i === 0 ? c.gesture : c.gesture2); var n = 3; $w('#cmc').textContent = n;
+      var iv = setInterval(function () {
+        if (closed) return clearInterval(iv);
+        n--; if (n > 0) { $w('#cmc').textContent = n; return; }
+        clearInterval(iv); $w('#cmc').textContent = '📸';
+        frames.push({ d: camSnap(cm), g: camTiny(cm), t: Date.now() - t0 });
+        if (i === 0) setTimeout(function () { step(1); }, 700); else send();
+      }, 1000);
+    }
+    function send() {
+      $w('#cmt').textContent = 'جاري الإرسال…'; $w('#cmc').textContent = '';
+      api('submitLive', { id: c.id, data1: frames[0].d, data2: frames[1].d, cam: cm.info, dv: Math.round(tinyDiff(frames[0].g, frames[1].g) * 100) / 100, t1: frames[0].t, t2: frames[1].t }).then(function (r) {
+        end(r.pending ? 'اتسجل «معلق» ويراجعه المشرف' : (r.kind === 'out' ? 'تم تسجيل الانصراف ✅' : 'تم تسجيل الحضور ✅')); waNotify(r.kind === 'out' ? 'out' : 'in');
+      }, function (e) { end((e && e.msg) || 'تعذر الإرسال'); });
+    }
+    setTimeout(function () { step(0); }, 1500);
+  }, function (e) {
+    if (closed) return;
+    api('liveFail', { id: c.id, reason: (e && e.name) || 'camera' }).then(function (r) {
+      if (r.needBack) { w.remove(); backFlow(r.challenge || c); }
+      else end('الكاميرا لم تعمل. اتسجل «معلق» ويراجعه المشرف');
+    }, function (er) { end((er && er.msg) || 'تعذر الاتصال'); });
+  });
+}
+function backFlow(c) {
+  var w = camScreen('وصلت للحد الشهري لحالات «معلق». صوّر لافتة الفرع أو الرف بالكاميرا الخلفية'), cam = null, closed = false;
+  var $w = function (s) { return w.querySelector(s); };
+  function end(msg) { closed = true; if (cam) cam.stop(); w.remove(); if (msg) toast(msg); render(); }
+  $w('#cmx').onclick = function () { end(); };
+  camOpen('environment').then(function (cm) {
+    if (closed) { cm.stop(); return; }
+    cam = cm; $w('#cmv').appendChild(cm.v);
+    var b = $w('#cmb'); b.style.display = 'block'; b.textContent = '📸 التقاط';
+    b.onclick = function () {
+      b.disabled = true; b.textContent = 'جاري الإرسال…';
+      api('liveBack', { id: c.id, data: camSnap(cm), cam: cm.info }).then(function (r) { end(r.kind === 'out' ? 'تم تسجيل الانصراف ✅' : 'تم تسجيل الحضور ✅'); waNotify(r.kind === 'out' ? 'out' : 'in'); }, function (e) { end((e && e.msg) || 'تعذر الإرسال'); });
+    };
+  }, function (e) {
+    if (closed) return;
+    api('liveFail', { id: c.id, back: true, reason: (e && e.name) || 'camera' }).then(function () { end('اتسجل «معلق» ويراجعه المشرف'); }, function (er) { end((er && er.msg) || 'تعذر الاتصال'); });
+  });
+}
+function snapPhoto(facing, title) {
+  return new Promise(function (res, rej) {
+    var w = camScreen(title || 'صوّر الآن'), cam = null, closed = false;
+    var $w = function (s) { return w.querySelector(s); };
+    function end() { closed = true; if (cam) cam.stop(); w.remove(); }
+    $w('#cmx').onclick = function () { end(); rej({ msg: 'تم الإلغاء' }); };
+    camOpen(facing).then(function (cm) {
+      if (closed) { cm.stop(); return; }
+      cam = cm; if (facing === 'user') cm.v.style.transform = 'scaleX(-1)'; $w('#cmv').appendChild(cm.v);
+      var b = $w('#cmb'); b.style.display = 'block'; b.textContent = '📸 التقاط';
+      b.onclick = function () { var d = camSnap(cm); end(); res(d); };
+    }, function (e) { end(); rej({ msg: 'الكاميرا المباشرة مطلوبة. اسمح للمتصفح باستخدام الكاميرا ثم حاول تاني' }); });
+  });
+}
+function gatherFix(ms, goodAcc) {
+  return new Promise(function (res, rej) {
+    if (!navigator.geolocation) return rej({ msg: 'المتصفح لا يدعم تحديد الموقع' });
+    var fx = [], best = null, t0 = Date.now(), done = false, wid, soft, hard;
+    function fin() {
+      if (done) return; done = true; navigator.geolocation.clearWatch(wid); clearTimeout(soft); clearTimeout(hard);
+      best ? res({ lat: best.lat, lng: best.lng, acc: best.acc, fixes: fx.slice(0, 6) }) : rej({ msg: 'تعذر تحديد موقعك. فعّل الموقع (GPS) وامنح الإذن' });
+    }
+    wid = navigator.geolocation.watchPosition(function (p) {
+      var c = p.coords; fx.push({ lat: c.latitude, lng: c.longitude, acc: c.accuracy, alt: c.altitude, spd: c.speed, hd: c.heading });
+      if (!best || c.accuracy < best.acc) best = { lat: c.latitude, lng: c.longitude, acc: c.accuracy };
+      if (Date.now() - t0 >= ms) fin();
+    }, function (e) { if (!best && !done) { done = true; clearTimeout(soft); clearTimeout(hard); navigator.geolocation.clearWatch(wid); rej({ msg: e.code === 1 ? 'تم رفض إذن الموقع. فعّل الموقع للمتصفح من الإعدادات' : 'تعذر تحديد موقعك. تأكد من تشغيل GPS' }); } else fin(); }, { enableHighAccuracy: true, maximumAge: 0, timeout: 15000 });
+    soft = setTimeout(function () { if (best) fin(); }, ms);
+    hard = setTimeout(fin, 15000);
+  });
+}
+function motionStart() {
+  var o = { n: 0, a: [[], [], []] };
+  function h(e) { var a = e.accelerationIncludingGravity || {}; o.n++; o.a[0].push(a.x || 0); o.a[1].push(a.y || 0); o.a[2].push(a.z || 0); }
+  try {
+    if (typeof DeviceMotionEvent !== 'undefined' && typeof DeviceMotionEvent.requestPermission === 'function') DeviceMotionEvent.requestPermission().then(function (r) { if (r === 'granted') window.addEventListener('devicemotion', h); }, function () {});
+    else if (window.DeviceMotionEvent) window.addEventListener('devicemotion', h);
+  } catch (e) {}
+  o.stop = function () {
+    window.removeEventListener('devicemotion', h);
+    var sd = 0; o.a.forEach(function (v) { if (!v.length) return; var m = v.reduce(function (p, c) { return p + c; }, 0) / v.length, s = Math.sqrt(v.reduce(function (p, c) { return p + (c - m) * (c - m); }, 0) / v.length); if (s > sd) sd = s; });
+    return { n: o.n, sd: Math.round(sd * 10000) / 10000 };
+  };
+  return o;
+}
+function fpInfo() {
+  var gl = ''; try { var g = document.createElement('canvas').getContext('webgl'), x = g && g.getExtension('WEBGL_debug_renderer_info'); gl = x ? g.getParameter(x.UNMASKED_RENDERER_WEBGL) : ''; } catch (e) {}
+  return { sw: Math.max(screen.width, screen.height), sh: Math.min(screen.width, screen.height), cores: navigator.hardwareConcurrency || '', gl: gl };
+}
+
+function challengeScreen(c) {
+  var o = ov('<h3>📸 تحقق من وجودك</h3><div class="cd" id="cd">--:--</div><div class="card" style="background:var(--accl);text-align:center;font-size:19px;font-weight:800">' + esc(c.gesture) + '</div><p style="color:var(--mut);font-size:13px">التقط صورة سيلفي <b>الآن</b> بالكاميرا وأنت تعمل الحركة المطلوبة. الصورة من المعرض لن تُقبل.</p>' + (c.kind === 'out' ? '<div class="info">هذه الصورة تُكمل تسجيل الانصراف.</div>' : '') + '<button class="btn b" id="snap">📷 التقط الصورة</button><br><br><button class="btn l b" id="cl">لاحقاً</button>');
+  var iv = setInterval(function () { var left = new Date(c.expiresAt) - Date.now(), el = $('#cd', o); if (!el) return clearInterval(iv); el.textContent = mins(left); if (left <= 0) { clearInterval(iv); el.textContent = 'انتهى الوقت'; } }, 500);
+  $('#cl', o).onclick = function () { clearInterval(iv); o.close(); render(); };
+  $('#snap', o).onclick = function () {
+    var b = this;
+    busy(b, function () { return pickImage('user', true).then(function (d) { b.textContent = 'جاري الإرسال…'; return api('submitChallenge', { id: c.id, data: d }); }).then(function (r) { clearInterval(iv); o.close(); toast(r.kind === 'out' ? 'تم تسجيل الانصراف ✅' : 'تم إرسال الصورة ✅'); render(); waNotify(r.kind === 'out' ? 'out' : 'in'); }); });
+  };
+}
+
+function repHistory(v) {
+  v.innerHTML = topbar('سجل حضوري') + '<div class="page" style="padding-top:12px" id="b">' + spin() + '</div>'; bindBack();
+  api('myHistory', {}).then(function (r) {
+    $('#b').innerHTML = '<div class="card"><b>' + r.days + '</b> يوم حضور هذا الشهر</div>' + (r.items.length ? '<div class="card">' + r.items.map(function (a) { return '<div class="li" style="cursor:default"><div class="m"><div class="t">' + fD(a.date) + '</div><div class="s">' + esc(a.branch) + ' · ' + fT(a.inAt) + ' ← ' + (a.outAt ? fT(a.outAt) : 'لم ينصرف') + '</div></div>' + (a.status === 'late' ? tag('متأخر', 'w') : '') + '</div>'; }).join('') + '</div>' : '<div class="empty">لا يوجد حضور هذا الشهر</div>');
+  }, fail);
+}
+
+function repFieldPhoto(v) {
+  v.innerHTML = topbar('التصوير الميداني') + '<div class="page" style="padding-top:12px" id="b">' + spin() + '</div>'; bindBack();
+  function load() {
+    api('myPhotos').then(function (r) {
+      var perm = S.user.photoPerm;
+      var h = '';
+      if (perm !== '1') h += '<div class="card"><div class="info" style="margin:0 0 10px">ليس لديك إذن تصوير. اطلب الإذن من المشرف.</div><button class="btn b" id="rq">' + (perm === 'req' ? 'تم إرسال الطلب (بانتظار المشرف)' : 'طلب إذن تصوير') + '</button></div>';
+      else h += '<div class="card"><label>ملاحظة</label><input id="nt" placeholder="مثال: عرض مشروبات - ممر 3"><br><button class="btn b" id="sn">📷 التقاط ورفع صورة</button></div>';
+      h += '<h3>صوري</h3>' + (r.items.length ? '<div class="pgrid">' + r.items.map(function (x) { return '<div>' + img(x.id) + '<div class="s" style="font-size:12px;color:var(--mut)">' + fDT(x.ts) + '<br>' + esc(x.note) + '</div></div>'; }).join('') + '</div>' : '<div class="empty">لا توجد صور بعد</div>');
+      $('#b').innerHTML = h; hydrateImgs($('#b'));
+      if ($('#rq')) $('#rq').onclick = function () { api('photoPermReq').then(function (r) { S.user.photoPerm = r.photoPerm; toast('تم إرسال الطلب'); load(); }, fail); };
+      if ($('#sn')) $('#sn').onclick = function () {
+        var b = this; busy(b, function () { return snapPhoto('environment', 'صوّر الفرع الآن').then(function (d) { return bestPos(5000, 50).catch(function () { return {}; }).then(function (p) { return api('uploadPhoto', { data: d, note: $('#nt').value, lat: p.lat || '', lng: p.lng || '', branchId: (S.data.rep && S.data.rep.branches[0]) ? S.data.rep.branches[0].id : '' }); }); }).then(function () { toast('تم رفع الصورة ✅'); load(); }); });
+      };
+    }, fail);
+  }
+  api('me').then(function (r) { S.user = r.user; load(); }, fail);
+}
+
+function repTasks(v) {
+  v.innerHTML = '<div class="top"><h2>مهامي</h2></div><div class="page" style="padding-top:12px" id="b">' + spin() + '</div>';
+  api('myTasks').then(function (r) {
+    $('#b').innerHTML = r.items.length ? r.items.map(function (t) { return '<div class="card" data-id="' + t.id + '"><div style="display:flex;justify-content:space-between;gap:8px"><b>' + esc(t.title) + '</b>' + tag(TS[t.status][0], TS[t.status][1]) + '</div><div class="s" style="color:var(--mut);font-size:13px;margin:4px 0">' + esc(t.details) + '</div><div class="s" style="font-size:12px;color:var(--mut)">من: ' + esc(t.supName) + (t.branch ? ' · ' + esc(t.branch) : '') + (t.due ? ' · موعد: ' + esc(t.due) : '') + '</div>' +
+      (t.status === 'new' ? '<br><button class="btn sm" data-a="doing">بدء التنفيذ</button>' : '') + (t.status !== 'done' ? ' <button class="btn sm g" data-a="done">تم الإنجاز</button>' : (t.doneNote ? '<div class="info">' + esc(t.doneNote) + '</div>' : '')) + '</div>'; }).join('') : '<div class="empty">لا توجد مهام</div>';
+    $('#b').querySelectorAll('.card [data-a]').forEach(function (b) {
+      b.onclick = function () {
+        var id = b.closest('.card').getAttribute('data-id'), a = b.getAttribute('data-a');
+        if (a === 'doing') return api('taskUpdate', { id: id, status: 'doing' }).then(function () { render(); }, fail);
+        var o = ov('<h3>إنجاز المهمة</h3><label>ملاحظة (اختياري)</label><textarea id="nt" rows="3"></textarea><br><button class="btn b" id="ph">📷 إرفاق صورة وإنهاء</button><br><br><button class="btn g b" id="ok">إنهاء بدون صورة</button>');
+        $('#ok', o).onclick = function () { busy(this, function () { return api('taskUpdate', { id: id, status: 'done', note: $('#nt', o).value }).then(function () { o.close(); render(); }); }); };
+        $('#ph', o).onclick = function () { var bb = this; busy(bb, function () { return snapPhoto('environment', 'صوّر المهمة الآن').then(function (d) { return api('taskUpdate', { id: id, status: 'done', note: $('#nt', o).value, data: d }); }).then(function () { o.close(); render(); }); }); };
+      };
+    });
+  }, fail);
+}
+
+function repLeaves(v) {
+  v.innerHTML = '<div class="top"><h2>الإجازات والأعذار</h2></div><div class="page" style="padding-top:12px"><button class="btn b" id="nw">＋ طلب جديد</button><div id="b">' + spin() + '</div></div>';
+  $('#nw').onclick = function () {
+    var o = ov('<h3>طلب إجازة / عذر</h3><label>النوع</label><select id="ty"><option>إجازة</option><option>عذر طارئ</option><option>مرضي</option><option>إذن</option></select><div class="row2"><div><label>من</label><input type="date" id="f" value="' + todayStr() + '"></div><div><label>إلى</label><input type="date" id="t" value="' + todayStr() + '"></div></div><label>السبب</label><textarea id="r" rows="3"></textarea><br><button class="btn b" id="go">إرسال للمشرف</button>');
+    $('#go', o).onclick = function () { busy(this, function () { return api('leaveRequest', { type: $('#ty', o).value, fromDate: $('#f', o).value, toDate: $('#t', o).value, reason: $('#r', o).value }).then(function () { o.close(); toast('تم إرسال الطلب'); render(); waNotify('leave'); }); }); };
+  };
+  api('myLeaves').then(function (r) { $('#b').innerHTML = r.items.length ? '<h3>طلباتي</h3><div class="card">' + r.items.map(function (l) { return '<div class="li" style="cursor:default"><div class="m"><div class="t">' + esc(l.type) + ' · ' + esc(l.fromDate) + (l.toDate !== l.fromDate ? ' ← ' + esc(l.toDate) : '') + '</div><div class="s">' + esc(l.reason) + (l.note ? ' · رد المشرف: ' + esc(l.note) : '') + '</div></div>' + tag(LV[l.status][0], LV[l.status][1]) + '</div>'; }).join('') + '</div>' : '<div class="empty">لا توجد طلبات</div>'; }, fail);
+}
+
+function repAcct(v) {
+  v.innerHTML = '<div class="hdr" style="padding-bottom:30px"><div class="row"><div><div class="nm">' + esc(S.user.name) + '</div><span class="pill">كود: ' + esc(S.user.code) + '</span></div><div class="av" id="myav">' + avh(S.user) + '<div class="cam">📷</div></div></div></div><div class="page" style="padding-top:14px">' +
+    '<div class="card"><div class="li" id="a0"><div class="m"><div class="t">🖼️ صورتي الشخصية</div><div class="s">تظهر جنب اسمك عند المشرف، وتقدر تغيّرها في أي وقت</div></div>›</div><div class="li" id="a1"><div class="m"><div class="t">📄 مستنداتي</div><div class="s">البطاقة، الصورة الشخصية، التفويض، إيصال الدفع</div></div>›</div><div class="li" id="a2"><div class="m"><div class="t">⚖️ مخالفاتي وغراماتي</div></div>›</div><div class="li" id="a3"><div class="m"><div class="t">🔑 تغيير الرمز السري</div></div>›</div><div class="li" id="a4"><div class="m"><div class="t" style="color:var(--bad)">تسجيل الخروج</div></div></div></div></div>';
+  var chg = function () { setPhoto('', function (pid) { S.user.photoId = pid; repAcct(v); }); }; $('#a0').onclick = chg; $('#myav').onclick = chg;
+  $('#a1').onclick = function () { push(repDocs); }; $('#a2').onclick = function () { push(repVio); }; $('#a3').onclick = pinForm; $('#a4').onclick = function () { logout(); };
+}
+function pinForm() {
+  var o = ov('<h3>تغيير الرمز السري</h3><label>الرمز الحالي</label><input id="o" type="password" inputmode="numeric" dir="ltr"><label>الرمز الجديد</label><input id="n" type="password" inputmode="numeric" dir="ltr"><br><button class="btn b" id="go">حفظ</button>');
+  $('#go', o).onclick = function () { busy(this, function () { return api('changePin', { old: $('#o', o).value, pin: $('#n', o).value }).then(function () { o.close(); toast('تم تغيير الرمز'); }); }); };
+}
+function repDocs(v) {
+  v.innerHTML = topbar('مستنداتي') + '<div class="page" style="padding-top:12px" id="b">' + spin() + '</div>'; bindBack();
+  api('myDocs').then(function (r) {
+    var by = {}; r.items.forEach(function (d) { by[d.kind] = d; });
+    $('#b').innerHTML = Object.keys(DOCK).map(function (k) { var d = by[k]; return '<div class="card"><div style="display:flex;justify-content:space-between"><b>' + DOCK[k] + '</b>' + (d ? tag(DOCS[d.status][0], DOCS[d.status][1]) : tag('لم يتم تقديمه')) + '</div>' + (d && d.note ? '<div class="info">' + esc(d.note) + '</div>' : '') + '<br><button class="btn sm o" data-k="' + k + '">' + (d ? 'تعديل / استبدال' : 'رفع') + '</button></div>'; }).join('');
+    $('#b').querySelectorAll('[data-k]').forEach(function (b) { b.onclick = function () { busy(b, function () { return pickImage('', false).then(function (d) { return api('uploadDoc', { kind: b.getAttribute('data-k'), data: d }); }).then(function () { toast('تم الرفع'); render(); }); }); }; });
+  }, fail);
+}
+function repVio(v) {
+  v.innerHTML = topbar('مخالفاتي وغراماتي') + '<div class="page" style="padding-top:12px" id="b">' + spin() + '</div>'; bindBack();
+  api('myViolations').then(function (r) { $('#b').innerHTML = r.items.length ? '<div class="card">' + r.items.map(function (x) { return '<div class="li" style="cursor:default"><div class="m"><div class="t">' + esc(x.type) + '</div><div class="s">' + fDT(x.ts) + ' · ' + esc(x.note) + '</div></div><b>' + esc(x.amount) + ' ج</b></div>'; }).join('') + '</div>' : '<div class="empty">لا توجد مخالفات 👏</div>'; }, fail);
+}
+
+/* ============ المشرف ============ */
+function supHome(v) {
+  v.innerHTML = '<div class="hdr"><div class="row"><div><div class="hello">' + (S.user.role === 'admin' ? 'المدير' : 'مشرف') + '</div><div class="nm">' + esc(S.user.name) + '</div></div><div class="av">' + avh(S.user) + '</div></div><div style="margin-top:10px"><span class="pill">📅 ' + fD(todayStr()) + '</span></div></div><div class="page pull" id="b">' + spin() + '</div>';
+  api('dash', {}).then(function (d) {
+    var c = d.counts, pct = c.total ? Math.round((c.in + c.out) * 100 / c.total) : 0;
+    var deg1 = c.total ? (c.in / c.total) * 360 : 0, deg2 = c.total ? ((c.in + c.out) / c.total) * 360 : 0;
+    var h = '<div class="card"><div class="ring"><div class="ringc" style="background:conic-gradient(var(--p) 0 ' + deg1 + 'deg,var(--p2) ' + deg1 + 'deg ' + deg2 + 'deg,#e2e8f0 ' + deg2 + 'deg)"><div>' + pct + '%<small>نسبة الحضور</small></div></div><div class="legend">' +
+      '<div class="lg"><span><i class="dot" style="background:var(--p)"></i>حاضر الآن</span><b>' + c.in + '</b></div><div class="lg"><span><i class="dot" style="background:var(--p2)"></i>انصرف</span><b>' + c.out + '</b></div><div class="lg"><span><i class="dot" style="background:#cbd5e1"></i>لم يحضر</span><b>' + c.absent + '</b></div><div class="lg"><span><i class="dot" style="background:var(--acc)"></i>إجازة / متأخر</span><b>' + c.leave + ' / ' + c.late + '</b></div></div></div></div>';
+    var p = d.pending, ch = [];
+    if (d.noGeo) ch.push(['chip r', '📍 ' + d.noGeo + ' فرع بلا إحداثيات', 'branches']);
+    if (p.leaves) ch.push(['chip', '🗓️ ' + p.leaves + ' إجازة تنتظرك', 'leaves']);
+    if (p.devices) ch.push(['chip', '📱 ' + p.devices + ' طلب جهاز', 'devs']);
+    if (p.review) ch.push(['chip r', '📸 ' + p.review + ' صورة تحقق للمراجعة', 'fraud']);
+    if (p.outs) ch.push(['chip r', '🚪 ' + p.outs + ' انصراف خارج النطاق بانتظار موافقتك', 'fraud']);
+    if (p.photoReq) ch.push(['chip', '📷 ' + p.photoReq + ' طلب إذن تصوير', 'reps']);
+    if (p.docs) ch.push(['chip', '📄 ' + p.docs + ' مستند للمراجعة', 'reps']);
+    if (p.flags) ch.push(['chip r', '⚠️ ' + p.flags + ' حالة مشتبه بها اليوم', 'fraud']);
+    if (ch.length) h += '<div class="chips">' + ch.map(function (x) { return '<button class="' + x[0] + '" data-go="' + x[2] + '">' + x[1] + '</button>'; }).join('') + '</div>';
+    h += '<div class="grid"><button class="tile" id="fly"><div class="ic">📰</div>مجلات العروض<small>عروض السوبر ماركت</small></button><button class="tile" data-go="att"><div class="ic">🕘</div>سجل الحضور<small>تفاصيل كل منسق/مروج</small></button><button class="tile" data-go="tasks"><div class="ic">✅</div>المهام' + (p.tasks ? '<span class="badge">' + p.tasks + '</span>' : '') + '<small>تكليف ومتابعة</small></button><button class="tile" data-go="photos"><div class="ic">🖼️</div>الصور الميدانية<small>تقارير شهرية</small></button><button class="tile" data-go="violations"><div class="ic">⚖️</div>المخالفات<small>غرامات وإشعارات</small></button></div>';
+    var inNow = d.rows.filter(function (r) { return r.status === 'in'; });
+    h += '<h3>🟢 في الفرع الآن (' + inNow.length + ')</h3><div class="card">' + (inNow.length ? inNow.map(function (r) { return '<div class="li" data-r="' + r.id + '"><div class="av s">' + avh(r) + '</div><div class="m"><div class="t">' + esc(r.name) + '</div><div class="s">' + esc(r.branch) + ' · منذ ' + fT(r.inAt) + '</div></div>' + (r.late ? tag('متأخر', 'w') : '') + (r.flags.length ? '⚠️' : '') + '</div>'; }).join('') : '<div class="empty" style="padding:8px">لا أحد الآن</div>') + '</div>';
+    var ab = d.rows.filter(function (r) { return r.status === 'absent'; });
+    if (ab.length) h += '<h3>🔴 لم يحضروا (' + ab.length + ')</h3><div class="card">' + ab.slice(0, 12).map(function (r) { return '<div class="li" data-r="' + r.id + '"><div class="av s">' + avh(r) + '</div><div class="m"><div class="t">' + esc(r.name) + '</div><div class="s">كود ' + esc(r.code) + '</div></div></div>'; }).join('') + (ab.length > 12 ? '<div class="s" style="text-align:center;color:var(--mut)">+' + (ab.length - 12) + ' آخرين، شاهدهم في الحضور</div>' : '') + '</div>';
+    if (!d.rows.length) h += '<div class="card empty">لسه مفيش منسقين ومروجين. روح لـ«المنسقين والمروجين» وأضف أول منسق/مروج' + (d.branchesCount ? '' : '، وأضف الفروع من «المزيد»') + '.</div>';
+    h += '<div class="card" style="background:var(--pl)"><b>🛡️ كيف نحمي الحضور؟</b><div class="s" style="font-size:13px;margin-top:6px;line-height:1.8">① الموقع GPS داخل نطاق الفرع فقط<br>② الوقت يُسجَّل من الخادم لا من الجهاز<br>③ حساب واحد = جهاز واحد<br>④ تحدي صورة عشوائي بحركة خلال دقيقتين<br>⑤ علامات تنبيه تلقائية للحالات المشتبه بها</div></div>';
+    $('#b').innerHTML = h;
+    $('#b').querySelectorAll('[data-go]').forEach(function (b) { b.onclick = function () { goto(b.getAttribute('data-go')); }; });
+    if ($('#fly')) $('#fly').onclick = function () { flyersScreen(); };
+    $('#b').querySelectorAll('[data-r]').forEach(function (b) { b.onclick = function () { attDetail(b.getAttribute('data-r'), todayStr()); }; });
+  }, fail);
+}
+var PAGES = {};
+function goto(k) {
+  if (k === 'att') { S.tab = 'att'; S.stack = []; return render(); }
+  if (k === 'reps') { S.tab = 'reps'; S.stack = []; return render(); }
+  if (PAGES[k]) push(PAGES[k]);
+}
+
+function supAtt(v) {
+  var st = S.attSt || (S.attSt = { date: todayStr(), f: 'all', q: '' });
+  v.innerHTML = '<div class="top"><h2>سجل الحضور والانصراف</h2></div><div class="page" style="padding-top:12px"><div class="dt"><button id="nx">›</button><input type="date" id="dt" value="' + st.date + '"><button id="pv">‹</button></div><div id="b">' + spin() + '</div></div>';
+  function load() {
+    api('dash', { date: st.date }).then(function (d) {
+      var rows = d.rows.filter(function (r) { return (st.f === 'all' || r.status === st.f) && (!st.q || (r.name + r.code).indexOf(st.q) >= 0); });
+      var h = '<div class="seg">' + [['all', 'الكل ' + d.counts.total], ['in', 'حاضر ' + d.counts.in], ['out', 'انصرف ' + d.counts.out], ['absent', 'لم يحضر ' + d.counts.absent], ['leave', 'إجازة ' + d.counts.leave]].map(function (x) { return '<button class="chip ' + (st.f === x[0] ? 'sel' : 'g') + '" data-f="' + x[0] + '">' + x[1] + '</button>'; }).join('') + '</div><input id="q" placeholder="🔍 بحث بالاسم أو الكود" value="' + esc(st.q) + '"><br><br>';
+      h += rows.length ? '<div class="card">' + rows.map(function (r) { var s = ST[r.status]; return '<div class="li" data-r="' + r.id + '"><div class="av s">' + avh(r) + '</div><div class="m"><div class="t">' + esc(r.name) + (r.late ? ' ' + tag('متأخر', 'w') : '') + (r.flags.length ? ' ⚠️' : '') + '</div><div class="s">' + (r.branch ? esc(r.branch) + ' · ' : '') + (r.inAt ? fT(r.inAt) + ' ← ' + (r.outAt ? fT(r.outAt) : '…') : 'كود ' + esc(r.code)) + '</div></div>' + tag(s[0], s[1]) + '</div>'; }).join('') + '</div>' : '<div class="empty">لا توجد نتائج</div>';
+      $('#b').innerHTML = h;
+      $('#b').querySelectorAll('[data-f]').forEach(function (b) { b.onclick = function () { st.f = b.getAttribute('data-f'); load(); }; });
+      $('#q').onchange = function () { st.q = this.value; load(); };
+      $('#b').querySelectorAll('[data-r]').forEach(function (b) { b.onclick = function () { attDetail(b.getAttribute('data-r'), st.date); }; });
+    }, fail);
+  }
+  $('#dt').onchange = function () { st.date = this.value || todayStr(); load(); };
+  $('#nx').onclick = function () { st.date = addDays(st.date, -1); $('#dt').value = st.date; load(); };
+  $('#pv').onclick = function () { st.date = addDays(st.date, 1); $('#dt').value = st.date; load(); };
+  load();
+}
+
+function attDetail(uid, date) {
+  var o = ov(spin());
+  api('attDetail', { userId: uid, date: date }).then(function (r) {
+    var u = r.user, h = '<div style="display:flex;gap:10px;align-items:center"><div class="av s">' + avh(u) + '</div><div><b>' + esc(u.name) + '</b><div class="s" style="color:var(--mut);font-size:13px">كود ' + esc(u.code) + ' · ' + fD(date) + '</div></div></div>';
+    if (!r.items.length) h += '<div class="empty">لا يوجد تسجيل حضور في هذا اليوم</div><button class="btn o b" id="man">تسجيل حضور يدوي</button>';
+    r.items.forEach(function (a) {
+      var inr = +a.inDist <= (+a.bRadius || +r.radius);
+      h += '<div class="card" style="background:var(--bg);margin-top:12px;box-shadow:none"><b>🏬 ' + esc(a.branch || 'بدون فرع') + '</b> ' + (a.status === 'late' ? tag('متأخر', 'w') : '') + (a.live === 'pending' ? tag('معلق', 'bad') : a.live === 'ok' ? tag('تحقق حي ✅', 'ok') : a.live === 'back' ? tag('كاميرا خلفية', 'w') : '') + (a.edited === '1' ? tag('معدّل', 'p') : '') +
+        (a.inLat ? '<div class="gps ' + (inr ? 'ok' : 'bad') + '">' + (inr ? '✅ داخل النطاق الجغرافي: ' : '❌ خارج النطاق: ') + a.inDist + ' م من الفرع (المسموح ' + (a.bRadius || r.radius) + ' م)</div>' : '') +
+        '<div class="kv"><span>الحضور (توقيت الخادم)</span><b>' + fT(a.inAt) + '</b></div>' + (a.inLat ? '<div class="kv"><span>موقع الحضور</span><b>' + (+a.inLat).toFixed(6) + ', ' + (+a.inLng).toFixed(6) + '</b></div><div class="kv"><span>دقة الـ GPS</span><b>±' + a.inAcc + ' م</b></div>' : '') +
+        '<div class="kv"><span>الانصراف</span><b>' + (a.outAt ? fT(a.outAt) : 'لم ينصرف') + '</b></div>' + (a.outLat ? '<div class="kv"><span>مسافة الانصراف</span><b>' + a.outDist + ' م</b></div>' : '') +
+        (a.flags.length ? '<div class="info">⚠️ ' + a.flags.map(function (f) { return FLAGS[f] || f; }).join(' · ') + '</div>' : '') + (a.note ? '<div class="s" style="font-size:12px">' + esc(a.note) + '</div>' : '') +
+        (a.outState === 'approval' ? '<div class="alert">🚪 انصراف خارج النطاق بانتظار موافقتك<br><button class="btn sm g" data-od="1:' + a.id + '">موافقة</button> <button class="btn sm r" data-od="0:' + a.id + '">رفض</button></div>' : '') + '<div style="display:flex;gap:8px;margin-top:8px">' + (a.inLat ? '<a class="btn sm g" target="_blank" href="' + mapLink(a.inLat, a.inLng) + '">🗺️ Google Maps</a>' : '') + '<button class="btn sm o" data-e="' + a.id + '">✏️ تعديل</button></div></div>';
+    });
+    if (r.challenges.length) h += '<h3>📸 تحديات الصور</h3>' + r.challenges.map(function (c) { var st = { pending: ['جارٍ', 'w'], submitted: ['تم الإرسال', 'p'], missed: ['فاتَه', 'bad'], excused: ['معذور', 'ok'], replaced: ['ملغى', ''], failed: ['لم تكتمل', 'bad'], back: ['كاميرا خلفية', 'w'] }[c.status] || [c.status, '']; return '<div class="li" style="cursor:default"><div class="m"><div class="t">' + esc(c.gesture) + '</div><div class="s">' + fT(c.createdAt) + ' · ' + (c.kind === 'out' ? 'عند الانصراف' : c.kind === 'in' ? 'عند الحضور' : 'يدوي') + (c.gesture2 ? ' + ' + esc(c.gesture2) : '') + '</div>' + excuseNote(c) + '</div>' + tag(st[0], st[1]) + (c.hasPhoto ? '<button class="btn sm o" data-ph="' + c.id + '">عرض</button>' : '') + (c.hasPhoto2 ? '<button class="btn sm o" data-ph="' + c.id + ':2">2</button>' : '') + (c.hasBack ? '<button class="btn sm o" data-ph="' + c.id + ':b">خلفية</button>' : '') + excuseBtn(c) + '</div>'; }).join('');
+    h += '<br><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn sm o" id="sc">📸 أرسل تحدي صورة الآن</button><button class="btn sm o" id="pg">➕ استثناء «معلق» إضافي</button><button class="btn sm o" id="tk">✅ كلّفه بمهمة</button><button class="btn sm l" id="cl">إغلاق</button></div>';
+    var sh = $('.sheet', o); sh.innerHTML = h;
+    $('#cl', o).onclick = o.close;
+    $('#sc', o).onclick = function () { api('challengeSend', { userId: uid }).then(function () { toast('تم إرسال التحدي للمنسق/المروج'); }, fail); };
+    $('#pg', o).onclick = function () { var n = prompt('سبب الاستثناء الإضافي (يُسجل في سجل المراجعة):'); if (n && n.trim()) api('pendGrant', { userId: uid, note: n.trim() }).then(function (x) { toast('تم. المسموح الآن ' + x.allowed + ' والمستخدم ' + x.used); }, fail); };
+    sh.querySelectorAll('[data-od]').forEach(function (b) { b.onclick = function () { var q = b.getAttribute('data-od').split(':'); api('outDecide', { id: q[1], ok: q[0] === '1' }).then(function () { o.close(); toast('تم'); render(); }, fail); }; });
+    $('#tk', o).onclick = function () { o.close(); taskForm([uid]); };
+    if ($('#man', o)) $('#man', o).onclick = function () { o.close(); manualAtt(uid, date); };
+    sh.querySelectorAll('[data-ph]').forEach(function (b) { b.onclick = function () { viewImg(b.getAttribute('data-ph')); }; });
+    bindExcuse(sh, function () { o.close(); attDetail(uid, date); render(); });
+    sh.querySelectorAll('[data-e]').forEach(function (b) { b.onclick = function () { var a = r.items.filter(function (x) { return x.id === b.getAttribute('data-e'); })[0]; o.close(); editAtt(a); }; });
+  }, function (e) { o.close(); fail(e); });
+}
+function hmOf(s) { return s ? new Date(s).toLocaleTimeString('en-GB', { timeZone: 'Africa/Cairo', hour: '2-digit', minute: '2-digit' }) : ''; }
+function editAtt(a) {
+  var o = ov('<h3>تعديل الحضور</h3><div class="info">أي تعديل يُسجَّل في «سجل التعديلات» باسمك.</div><div class="row2"><div><label>وقت الحضور</label><input type="time" id="i" value="' + hmOf(a.inAt) + '"></div><div><label>وقت الانصراف</label><input type="time" id="o" value="' + hmOf(a.outAt) + '"></div></div><label>سبب التعديل (إجباري)</label><input id="r"><br><button class="btn b" id="go">حفظ</button>');
+  $('#go', o).onclick = function () { busy(this, function () { return api('attEdit', { id: a.id, inTime: $('#i', o).value, outTime: $('#o', o).value, reason: $('#r', o).value }).then(function () { o.close(); toast('تم التعديل'); render(); }); }); };
+}
+function manualAtt(uid, date) {
+  api('branches').then(function (b) {
+    var o = ov('<h3>تسجيل حضور يدوي</h3><label>الفرع</label><select id="b">' + b.items.map(function (x) { return '<option value="' + x.id + '">' + esc(x.name) + '</option>'; }).join('') + '</select><div class="row2"><div><label>الحضور</label><input type="time" id="i" value="09:00"></div><div><label>الانصراف</label><input type="time" id="o"></div></div><label>السبب (إجباري)</label><input id="r"><br><button class="btn b" id="go">حفظ</button>');
+    $('#go', o).onclick = function () { busy(this, function () { return api('attAdd', { userId: uid, date: date, branchId: $('#b', o).value, inTime: $('#i', o).value, outTime: $('#o', o).value, reason: $('#r', o).value }).then(function () { o.close(); toast('تم التسجيل'); render(); }); }); };
+  });
+}
+
+function supReps(v) {
+  var st = S.repSt || (S.repSt = { q: '' });
+  v.innerHTML = '<div class="top"><h2>المنسقين والمروجين</h2><button class="btn sm" id="ad">＋ إضافة</button></div><div class="page" style="padding-top:12px"><input id="q" placeholder="🔍 ابحث عن منسق/مروج" value="' + esc(st.q) + '"><br><br><div id="b">' + spin() + '</div></div>';
+  api('reps').then(function (r) {
+    S.data.repList = r;
+    $('#ad').onclick = function () { repForm(null, r); };
+    function paint() {
+      var l = r.items.filter(function (x) { return !st.q || (x.name + x.code).indexOf(st.q) >= 0; });
+      $('#b').innerHTML = l.length ? '<div class="card">' + l.map(function (x) { return '<div class="li" data-i="' + x.id + '"><div class="av s">' + avh(x) + '</div><div class="m"><div class="t">' + esc(x.name) + (x.active !== '1' ? ' ' + tag('موقوف', 'bad') : '') + '</div><div class="s">كود ' + esc(x.code) + ' · ' + (x.type === 'mobile' ? 'متنقل' : 'ثابت') + (x.photoPerm === 'req' ? ' · 📷 طلب إذن' : '') + '</div></div>' + (x.bound ? '📱' : '⚪') + '</div>'; }).join('') + '</div>' : '<div class="empty">لا يوجد منسقين ومروجين بعد.<br>اضغط «إضافة» لتسجيل أول منسق/مروج.</div>';
+      $('#b').querySelectorAll('[data-i]').forEach(function (b) { b.onclick = function () { repSheet(r.items.filter(function (x) { return x.id === b.getAttribute('data-i'); })[0], r); }; });
+    }
+    $('#q').oninput = function () { st.q = this.value; paint(); }; paint();
+  }, fail);
+}
+/* ---------- كتالوج السلاسل ---------- */
+function chainPicker(cb, preset) {
+  api('chains').then(function (r) {
+    var g = (r && r.groups) || [];
+    if (!g.length) { toast('قائمة السلاسل فاضية'); return; }
+    var o = ov('<h3>اختر السلسلة والفرع</h3><select id="cs">' + g.map(function (x, i) { return '<option value="' + i + '">' + esc(x.chain) + ' — ' + x.items.length + ' فرع</option>'; }).join('') + '</select><input id="q" placeholder="🔍 ابحث باسم الفرع أو المنطقة" style="margin-top:10px"><div id="cl" style="max-height:44vh;overflow:auto;margin-top:10px"></div><button class="btn o b" id="nw" style="margin-top:10px">＋ فرع مش موجود؟ أضفه للقائمة</button><div class="info" style="margin-top:10px">الفرع اللي عليه ✓ مسجل عندك بالفعل. اللي عليه ⚠️ محتاج تحديد موقعه من شاشة «الفروع».</div>');
+    var ci = 0;
+    if (preset) { for (var k = 0; k < g.length; k++) { if (g[k].chain === preset) { ci = k; break; } } }
+    var cur = g[ci];
+    $('#cs', o).value = String(ci);
+    function paint() {
+      var q = ($('#q', o).value || '').trim();
+      var items = cur.items.filter(function (x) { return !q || (x.branch + ' ' + x.area + ' ' + (x.note || '')).indexOf(q) >= 0; });
+      $('#cl', o).innerHTML = items.length ? items.map(function (x) {
+        return '<div class="li" data-i="' + x.id + '"><div style="font-size:20px">' + (x.done ? '✓' : (x.hasGeo ? '🏬' : '⚠️')) + '</div><div class="m"><div class="t">' + esc(x.branch) + '</div><div class="s">' + esc(x.note || x.area || '') + (x.hasGeo ? ' · 📍 محدد' : ' · بلا موقع') + '</div></div>›</div>';
+      }).join('') : '<div class="empty">لا يوجد فرع بالاسم ده. اضغط «أضفه للقائمة».</div>';
+      $('#cl', o).querySelectorAll('[data-i]').forEach(function (e) { e.onclick = function () { var id = e.getAttribute('data-i'); o.close(); cb(id); }; });
+    }
+    $('#cs', o).onchange = function () { cur = g[+this.value] || { items: [] }; paint(); };
+    $('#q', o).oninput = paint;
+    $('#nw', o).onclick = function () { o.close(); chainAdd(cur.chain); };
+    paint();
+  }, fail);
+}
+function chainAdd(chainName) {
+  var o = ov('<h3>إضافة فرع لقائمة السلاسل</h3><label>السلسلة</label><input id="c" value="' + esc(chainName || '') + '"><label>اسم الفرع / المنطقة</label><input id="b" placeholder="مثال: المعادي - شارع 9"><button class="btn o b" id="gp" style="margin-top:12px">📍 استخدم موقعي الحالي</button><div class="row2"><div><label>خط العرض</label><input id="la" dir="ltr" inputmode="decimal"></div><div><label>خط الطول</label><input id="lo" dir="ltr" inputmode="decimal"></div></div><div class="info">لو مش واقف في الفرع سيب الإحداثيات فاضية، وحددها بعدين من «الفروع».</div><br><button class="btn b" id="go">حفظ في القائمة</button>');
+  $('#gp', o).onclick = function () { var x = this; busy(x, function () { return bestPos(15000, 15).then(function (p) { $('#la', o).value = p.lat.toFixed(6); $('#lo', o).value = p.lng.toFixed(6); toast('تم (دقة ±' + Math.round(p.acc) + ' م)'); }, function (e) { throw e; }); }); };
+  $('#go', o).onclick = function () { busy(this, function () { return api('chainSave', { chain: $('#c', o).value, branch: $('#b', o).value, lat: $('#la', o).value, lng: $('#lo', o).value }).then(function () { o.close(); toast('أُضيف للقائمة'); render(); }); }); };
+}
+function repForm(x, r) {
+  Promise.all([api('branches'), api('chains')]).then(function (res) {
+    var b = res[0], ch = res[1];
+    var groups = (ch && ch.groups) || [];
+    var BR = b.items.slice();
+    var sel = x ? (x.branchIds || []).slice() : [];
+    var chainNames = [];
+    groups.forEach(function (g) { if (chainNames.indexOf(g.chain) < 0) chainNames.push(g.chain); });
+    BR.forEach(function (z) { if (z.chain && chainNames.indexOf(z.chain) < 0) chainNames.push(z.chain); });
+    var sups = (r && r.sups && r.sups.length) ? '<label>المشرف المسؤول</label><select id="sp">' + r.sups.map(function (s) { return '<option value="' + s.id + '"' + ((x && x.supId === s.id) || (!x && s.id === S.user.id) ? ' selected' : '') + '>' + esc(s.name) + '</option>'; }).join('') + '</select>' : '';
+    var o = ov('<h3>' + (x ? 'تعديل منسق/مروج' : 'منسق/مروج جديد') + '</h3><label>الاسم</label><input id="n" value="' + esc(x ? x.name : '') + '"><div class="row2"><div><label>الكود</label><input id="c" dir="ltr" autocapitalize="none" value="' + esc(x ? x.code : '') + '"></div><div><label>الهاتف</label><input id="ph" dir="ltr" inputmode="tel" value="' + esc(x ? x.phone : '') + '"></div></div>' + sups + '<label>نوع المنسق/المروج</label><select id="ty"><option value="fixed"' + (x && x.type === 'fixed' ? ' selected' : '') + '>ثابت داخل فرع واحد</option><option value="mobile"' + (x && x.type === 'mobile' ? ' selected' : '') + '>متنقل بين أكثر من فرع</option></select><label>السلسلة</label><select id="chf"><option value="">كل السلاسل</option>' + chainNames.map(function (c) { return '<option value="' + esc(c) + '">' + esc(c) + '</option>'; }).join('') + '</select><div id="brs" style="margin-top:8px"></div><button class="btn o sm" id="addc" style="margin-top:8px">＋ إضافة فرع من قائمة السلاسل</button>' + (x ? '' : '<label>الرمز السري (اتركه فارغاً لتوليد رمز تلقائي)</label><input id="pn" inputmode="numeric" dir="ltr">') + '<br><button class="btn b" id="go">حفظ</button>');
+    function paint() {
+      var f = $('#chf', o).value;
+      var l = BR.filter(function (z) { return !f || z.chain === f; });
+      $('#brs', o).innerHTML = l.length ? l.map(function (z) { return '<label class="ck"><input type="checkbox" value="' + z.id + '"' + (sel.indexOf(z.id) >= 0 ? ' checked' : '') + '>' + esc(z.name) + (z.lat === '' ? ' <small style="color:#b91c1c">⚠️ بلا موقع</small>' : '') + '</label>'; }).join('') : '<div class="info">لا توجد فروع لهذه السلسلة بعد. اضغط «إضافة فرع من قائمة السلاسل».</div>';
+      $('#brs', o).querySelectorAll('input').forEach(function (i) { i.onchange = function () { var k = sel.indexOf(this.value); if (this.checked && k < 0) sel.push(this.value); if (!this.checked && k >= 0) sel.splice(k, 1); }; });
+    }
+    $('#chf', o).onchange = paint; paint();
+    $('#addc', o).onclick = function () {
+      var btn = this;
+      chainPicker(function (cid) {
+        busy(btn, function () { return api('branchFromChain', { chainId: cid }).then(function (rr) {
+          var nb = rr.item;
+          if (!BR.filter(function (z) { return z.id === nb.id; }).length) BR.push(nb);
+          if (sel.indexOf(nb.id) < 0) sel.push(nb.id);
+          if (nb.chain && chainNames.indexOf(nb.chain) < 0) chainNames.push(nb.chain);
+          $('#chf', o).value = nb.chain || '';
+          toast(nb.lat === '' ? 'أُضيف الفرع — بلا موقع، ثبّته من «الفروع»' : 'أُضيف الفرع');
+          paint();
+        }); });
+      }, $('#chf', o).value);
+    };
+    $('#go', o).onclick = function () {
+      busy(this, function () { return api('repSave', { id: x ? x.id : '', name: $('#n', o).value, code: $('#c', o).value, phone: $('#ph', o).value, type: $('#ty', o).value, branchIds: sel, pin: $('#pn', o) ? $('#pn', o).value : '', supId: $('#sp', o) ? $('#sp', o).value : '' }).then(function (res) { o.close(); if (res.pin) showPin(res.user, res.pin); else toast('تم الحفظ'); render(); }); });
+    };
+  }, fail);
+}
+
+function showPin(u, pin) {
+  var o = ov('<h3>✅ تم إنشاء الحساب</h3><div class="card" style="background:var(--pl);text-align:center">الكود: <b dir="ltr">' + esc(u.code) + '</b><br>الرمز السري: <b dir="ltr" style="font-size:28px">' + esc(pin) + '</b></div><div class="info">سلّم الرمز للمنسق/المروج الآن. لن يظهر مرة أخرى (تقدر تعيد ضبطه). أول جهاز يسجل منه الدخول يُربط بالحساب.</div><button class="btn b" id="ok">تم</button>');
+  $('#ok', o).onclick = o.close;
+}
+function repSheet(x, r) {
+  var o = ov(spin());
+  function paint() {
+    var h = '<div style="display:flex;gap:10px;align-items:center"><div class="av s" id="avp">' + avh(x) + '<div class="cam">📷</div></div><div style="flex:1"><b>' + esc(x.name) + '</b><div class="s" style="color:var(--mut);font-size:13px">كود ' + esc(x.code) + (x.phone ? ' · ' + esc(x.phone) : '') + '</div><div style="color:var(--pd);font-size:12px">📷 اضغط على الصورة لتغييرها</div></div>' + (x.active === '1' ? tag('نشط', 'ok') : tag('موقوف', 'bad')) + '</div>' +
+      '<div class="kv"><span>النوع</span><b style="direction:rtl">' + (x.type === 'mobile' ? 'متنقل' : 'ثابت') + '</b></div><div class="kv"><span>الجهاز</span><b style="direction:rtl;font-size:12px">' + (x.bound ? '📱 مرتبط' : 'غير مرتبط') + '</b></div><div class="kv"><span>إذن التصوير</span><b style="direction:rtl">' + (x.photoPerm === '1' ? 'مفعّل' : x.photoPerm === 'req' ? 'طلب جديد' : 'غير مفعّل') + '</b></div>' +
+      '<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px"><button class="btn sm o" id="b1">✏️ تعديل</button><button class="btn sm o" id="b2">🔑 رمز جديد</button><button class="btn sm o" id="b3">📱 فك ربط الجهاز</button><button class="btn sm o" id="b4">📷 ' + (x.photoPerm === '1' ? 'إلغاء' : 'منح') + ' إذن التصوير</button><button class="btn sm o" id="b5">✅ مهمة</button><button class="btn sm o" id="b6">⚖️ مخالفة</button><button class="btn sm o" id="b7">📄 المستندات</button><button class="btn sm o" id="b8">🕘 حضور اليوم</button><button class="btn sm ' + (x.active === '1' ? 'r' : 'g') + '" id="b9">' + (x.active === '1' ? 'إيقاف الحساب' : 'تفعيل الحساب') + '</button><button class="btn sm l" id="b0">إغلاق</button></div>';
+    $('.sheet', o).innerHTML = h;
+    $('#b0', o).onclick = o.close;
+    $('#b1', o).onclick = function () { o.close(); repForm(x, r); };
+    $('#avp', o).onclick = function () { setPhoto(x.id, function (pid) { x.photoId = pid; paint(); }); };
+    $('#b2', o).onclick = function () { if (confirm('إعادة ضبط الرمز السري؟')) api('repResetPin', { id: x.id }).then(function (res) { o.close(); showPin(x, res.pin); }, fail); };
+    $('#b3', o).onclick = function () { if (confirm('فك ربط الجهاز؟ سيتمكن المنسق/المروج من الدخول من جهاز جديد.')) api('repDevice', { id: x.id }).then(function () { x.bound = 0; toast('تم فك الربط'); paint(); }, fail); };
+    $('#b4', o).onclick = function () { api('repPerm', { id: x.id, value: x.photoPerm === '1' ? '0' : '1' }).then(function (res) { x.photoPerm = res.photoPerm; toast('تم'); paint(); }, fail); };
+    $('#b5', o).onclick = function () { o.close(); taskForm([x.id]); };
+    $('#b6', o).onclick = function () { o.close(); vioForm(x.id); };
+    $('#b7', o).onclick = function () { o.close(); docsReview(x); };
+    $('#b8', o).onclick = function () { o.close(); attDetail(x.id, todayStr()); };
+    $('#b9', o).onclick = function () { api('repToggle', { id: x.id }).then(function (res) { x.active = res.active; toast('تم'); paint(); }, fail); };
+  }
+  paint();
+}
+function docsReview(x) {
+  var o = ov(spin());
+  api('repDocs', { id: x.id }).then(function (r) {
+    var by = {}; r.items.forEach(function (d) { by[d.kind] = d; });
+    var h = '<h3>مستندات ' + esc(x.name) + '</h3>' + Object.keys(DOCK).map(function (k) { var d = by[k]; return '<div class="card" style="background:var(--bg);box-shadow:none"><div style="display:flex;justify-content:space-between"><b>' + DOCK[k] + '</b>' + (d ? tag(DOCS[d.status][0], DOCS[d.status][1]) : tag('لم يُقدَّم')) + '</div>' + (d ? '<div style="margin:8px 0"><button class="btn sm o" data-v="' + d.id + '">عرض</button> <button class="btn sm g" data-ok="' + d.id + '">قبول</button> <button class="btn sm r" data-no="' + d.id + '">رفض</button></div>' : '') + '</div>'; }).join('') + '<button class="btn l b" id="cl">إغلاق</button>';
+    $('.sheet', o).innerHTML = h; $('#cl', o).onclick = o.close;
+    o.querySelectorAll('[data-v]').forEach(function (b) { b.onclick = function () { viewImg(b.getAttribute('data-v')); }; });
+    o.querySelectorAll('[data-ok]').forEach(function (b) { b.onclick = function () { api('docReview', { id: b.getAttribute('data-ok'), ok: true }).then(function () { o.close(); docsReview(x); }, fail); }; });
+    o.querySelectorAll('[data-no]').forEach(function (b) { b.onclick = function () { var n = prompt('سبب الرفض (اختياري)') || ''; api('docReview', { id: b.getAttribute('data-no'), ok: false, note: n }).then(function () { o.close(); docsReview(x); }, fail); }; });
+  }, function (e) { o.close(); fail(e); });
+}
+
+function taskForm(pre) {
+  Promise.all([api('reps'), api('branches')]).then(function (rs) {
+    var reps = rs[0].items.filter(function (x) { return x.active === '1'; }), brs = rs[1].items;
+    pre = pre || [];
+    var o = ov('<h3>✅ مهمة جديدة</h3><label>العنوان</label><input id="t" placeholder="مثال: متابعة تسليم أوردر / جرد الثلاجات"><label>التفاصيل</label><textarea id="d" rows="3"></textarea><div class="row2"><div><label>الفرع</label><select id="b"><option value="">—</option>' + brs.map(function (b) { return '<option value="' + b.id + '">' + esc(b.name) + '</option>'; }).join('') + '</select></div><div><label>الموعد</label><input type="date" id="du"></div></div><label>المنسقين والمروجين</label><div style="max-height:200px;overflow:auto">' + (reps.length ? reps.map(function (x) { return '<label class="ck"><input type="checkbox" value="' + x.id + '"' + (pre.indexOf(x.id) >= 0 ? ' checked' : '') + '>' + esc(x.name) + '</label>'; }).join('') : '<div class="info">لا يوجد منسقين ومروجين</div>') + '</div><br><button class="btn b" id="go">إرسال المهمة</button>');
+    $('#go', o).onclick = function () { var ids = [].slice.call(o.querySelectorAll('input[type=checkbox]:checked')).map(function (i) { return i.value; }); busy(this, function () { return api('taskSave', { title: $('#t', o).value, details: $('#d', o).value, branchId: $('#b', o).value, due: $('#du', o).value, userIds: ids }).then(function (r) { o.close(); toast('تم إرسال المهمة إلى ' + r.count + ' منسق/مروج'); S.tab = 'more'; S.stack = []; push(PAGES.tasks); }); }); };
+  }, fail);
+}
+function vioForm(uid) {
+  var o = ov('<h3>⚖️ تسجيل مخالفة / غرامة</h3><label>نوع المخالفة</label><input id="t" placeholder="مثال: تأخر عن الفرع"><label>قيمة الغرامة (ج)</label><input id="a" type="number" inputmode="numeric" value="0"><label>ملاحظات</label><textarea id="n" rows="2"></textarea><br><button class="btn b" id="go">حفظ</button>');
+  $('#go', o).onclick = function () { busy(this, function () { return api('violationSave', { userId: uid, type: $('#t', o).value, amount: $('#a', o).value, note: $('#n', o).value }).then(function () { o.close(); toast('تم التسجيل'); render(); }); }); };
+}
+
+/* ---------- إشعارات التطبيق (Firebase Cloud Messaging) ---------- */
+var PUSH = { on: false, tok: '', ready: false };
+function pushPlugin() {
+  try { var C = window.Capacitor; if (C && C.Plugins && C.Plugins.PushNotifications) return C.Plugins.PushNotifications; } catch (e) {}
+  return null;
+}
+function fbPlugin() {
+  try { var C = window.Capacitor; if (C && C.Plugins && C.Plugins.FirebaseMessaging) return C.Plugins.FirebaseMessaging; } catch (e) {}
+  return null;
+}
+function pushSaveTok(v) {
+  PUSH.on = !!v; PUSH.tok = v || '';
+  try { if (v) localStorage.setItem('ptk', v); } catch (e) {}
+  if (S.token && S.user) api('pushToken', { token: PUSH.tok }).then(function () {}, function () {});
+}
+function pushInit() {
+  if (PUSH.ready) return;
+  var plat = ''; try { plat = (window.Capacitor && Capacitor.getPlatform) ? Capacitor.getPlatform() : ''; } catch (e) {}
+  var FB = fbPlugin();
+  if (FB && plat === 'ios') { /* آيفون: توكن FCM عن طريق Firebase Messaging */
+    PUSH.ready = true;
+    try {
+      FB.addListener('tokenReceived', function (t) { pushSaveTok((t && t.token) || ''); });
+      FB.addListener('notificationReceived', function (n) { var t = (n && n.notification) || {}; toast((t.title || 'إشعار') + (t.body ? ' — ' + t.body : '')); });
+      FB.addListener('notificationActionPerformed', function () { if (PAGES.alerts) push(PAGES.alerts); });
+      FB.requestPermissions().then(function (r) { if (r && r.receive === 'granted') FB.getToken().then(function (t) { if (t && t.token) pushSaveTok(t.token); }, function () {}); }, function () {});
+    } catch (e) {}
+    return;
+  }
+  var P = pushPlugin(); if (!P) return; PUSH.ready = true;
+  try {
+    P.addListener('registration', function (t) { pushSaveTok((t && t.value) || ''); });
+    P.addListener('registrationError', function () { PUSH.on = false; });
+    P.addListener('pushNotificationReceived', function (n) {
+      var t = (n && n.notification) || {}; toast((t.title || 'إشعار') + (t.body ? ' — ' + t.body : ''));
+    });
+    P.addListener('pushNotificationActionPerformed', function () { if (PAGES.alerts) push(PAGES.alerts); });
+    P.requestPermissions().then(function (r) { if (r && r.receive === 'granted') P.register(); }, function () {});
+  } catch (e) {}
+}
+function waNotify(kind) {
+  return api('waInfo', { kind: kind }).then(function (r) {
+    if (r.pushOn) return; // المشرف بيوصله إشعار في التطبيق
+    if (!r.hasPhone) { toast('المشرف' + (r.supName ? ' ' + r.supName : '') + ' لم يسجل رقم واتساب بعد'); return; }
+    var o = ov('<h3>📲 إبلاغ المشرف على واتساب</h3><div class="s" style="color:var(--mut);margin:6px 0">تم التسجيل في التطبيق. اضغط الزر ليفتح واتساب برسالة جاهزة إلى ' + esc(r.supName) + '، ثم اضغط إرسال.</div><pre style="white-space:pre-wrap;background:var(--bg2,#f1f5f9);padding:10px;border-radius:10px;font-family:inherit;font-size:13px">' + esc(r.text) + '</pre><a class="btn b" id="wab" href="' + esc(r.url) + '" target="_blank" rel="noopener" style="display:block;text-align:center;text-decoration:none;background:#25d366;color:#fff">فتح واتساب وإرسال</a><br><button class="btn o" id="wax">لاحقًا</button>');
+    $('#wab', o).onclick = function () { setTimeout(function () { o.close(); }, 400); };
+    $('#wax', o).onclick = function () { o.close(); };
+  }, function () {});
+}
+function waPhoneForm() {
+  var o = ov('<h3>📲 رقم واتساب للإشعارات</h3><div class="s" style="color:var(--mut);margin:6px 0">سجّل رقمك على واتساب. المنسقون والمروجون التابعون لك هيبعتولك منه رسالة جاهزة عند الحضور والانصراف والتأخير وطلبات الإجازة والإذن.</div><label>رقم واتساب</label><input id="wp" type="tel" dir="ltr" inputmode="tel" placeholder="01012345678" value="' + esc(S.user.phone || '') + '"><br><button class="btn b" id="go">حفظ</button>');
+  $('#go', o).onclick = function () { busy(this, function () { return api('waPhoneSave', { phone: $('#wp', o).value }).then(function (r) { S.user.phone = r.phone; o.close(); toast('تم حفظ الرقم'); }); }); };
+}
+
+/* ---------- السياج الجغرافي: تحقق دوري أثناء فتح التطبيق ---------- */
+var FENCE = { t: null, due: 0, off: 0, min: 60, busy: false, lastFail: 0, last: null, prompt: null };
+var FREASON = { missed: 'لم تصل قراءة (التطبيق كان مغلقًا أو الشاشة مقفلة)', denied: 'تم رفض إذن الموقع', timeout: 'انتهت مهلة قراءة الموقع', unavailable: 'الموقع غير متاح', no_reading: 'لا توجد قراءة', poor_accuracy: 'دقة الموقع ضعيفة', near_boundary: 'قريب من حدود النطاق (غير مؤكد)' };
+function fenceStop() { if (FENCE.t) { clearInterval(FENCE.t); FENCE.t = null; document.removeEventListener('visibilitychange', fenceTick); } FENCE.due = 0; if (FENCE.prompt) { FENCE.prompt.close(); FENCE.prompt = null; } }
+function fenceStart(d) {
+  if (!d.open || !d.fence) { fenceStop(); return; }
+  FENCE.due = new Date(d.fence.dueAt).getTime(); FENCE.off = new Date(d.serverTime).getTime() - Date.now(); FENCE.min = d.fence.pingMin;
+  FENCE.last = d.fence.lastAt ? { at: d.fence.lastAt, state: d.fence.lastState } : null;
+  if (!FENCE.t) { FENCE.t = setInterval(fenceTick, 30000); document.addEventListener('visibilitychange', fenceTick); }
+  fenceChip(); fenceTick();
+}
+function fenceChip() {
+  var e = $('#fz'); if (!e || !FENCE.due) return;
+  var st = FENCE.last ? (FENCE.last.state === 'inside' ? '✅ داخل النطاق' : FENCE.last.state === 'outside' ? '❌ خارج النطاق' : '❔ غير مؤكد') + ' ' + fT(FENCE.last.at) : 'لم يتم بعد';
+  e.innerHTML = '<div class="kv"><span>🛰️ تحقق الموقع الدوري (كل ' + FENCE.min + ' دقيقة)</span><b>' + st + '</b></div><div class="kv"><span>التحقق القادم</span><b>' + fT(new Date(FENCE.due).toISOString()) + '</b></div><div class="s" style="font-size:12px;color:var(--mut);margin:6px 0">يعمل أثناء فتح التطبيق فقط. لو قفلت الشاشة أو الصفحة هيتسجل «غير مؤكد» لحد ما تفتحه.</div><button class="btn o b" id="fzb">📍 أكّد موقعي الآن</button>';
+  $('#fzb').onclick = function () { fenceRead('confirm', true); };
+}
+function fenceTick() {
+  if (document.hidden || !FENCE.due || FENCE.busy || !S.user || S.user.role !== 'rep') return;
+  var now = Date.now() + FENCE.off; if (now < FENCE.due) return;
+  if (Date.now() - FENCE.lastFail < 300000) return;
+  fenceRead(now - FENCE.due > 600000 ? 'return' : 'hourly', false);
+}
+function fenceSend(body, manual) {
+  return api('ping', body).then(function (r) {
+    FENCE.busy = false;
+    if (r.nextDueAt) { FENCE.due = new Date(r.nextDueAt).getTime(); FENCE.last = { at: r.at, state: r.state }; if (FENCE.prompt) { FENCE.prompt.close(); FENCE.prompt = null; } }
+    else { FENCE.lastFail = Date.now(); }
+    fenceChip();
+    if (manual || r.state !== 'inside') toast(r.state === 'inside' ? 'تم التأكيد: داخل النطاق ✅' : r.state === 'outside' ? 'أنت خارج نطاق الفرع (' + r.dist + ' م) وتم تسجيل ذلك' : 'تم التسجيل «غير مؤكد»: ' + (FREASON[r.reason] || ''));
+    return r;
+  }, function (e) { FENCE.busy = false; FENCE.lastFail = Date.now(); });
+}
+function fenceRead(kind, manual) {
+  if (!navigator.geolocation) { FENCE.busy = true; return fenceSend({ reason: 'unavailable', kind: kind }, manual); }
+  FENCE.busy = true;
+  navigator.geolocation.getCurrentPosition(function (p) {
+    fenceSend({ lat: p.coords.latitude, lng: p.coords.longitude, acc: p.coords.accuracy, kind: kind }, manual);
+  }, function (e) {
+    fenceSend({ reason: e.code === 1 ? 'denied' : e.code === 3 ? 'timeout' : 'unavailable', kind: kind }, manual).then(function () { if (!manual) fencePrompt(); });
+  }, { enableHighAccuracy: true, timeout: 20000, maximumAge: 0 });
+}
+function fencePrompt() {
+  if (FENCE.prompt || !FENCE.due) return;
+  var o = ov('<h3>📍 لسه في الفرع؟</h3><div class="s" style="color:var(--mut);margin:8px 0">محتاجين نتأكد من موقعك. لو الموقع مقفول، فعّله من إعدادات المتصفح ثم اضغط تأكيد.</div><button class="btn b" id="fpc">✅ أكّد موقعي</button><br><button class="btn l b" id="fpx" style="margin-top:8px">لاحقًا</button>', function () { FENCE.prompt = null; });
+  FENCE.prompt = o;
+  $('#fpc', o).onclick = function () { this.disabled = true; this.textContent = 'جاري تحديد الموقع…'; fenceRead('confirm', true); };
+  $('#fpx', o).onclick = function () { o.close(); };
+}
+PAGES.fence = function (v) {
+  v.innerHTML = topbar('السياج الجغرافي والتحقق الدوري') + '<div class="page" style="padding-top:12px"><div class="dt"><input type="date" id="dd" value="' + todayStr() + '"></div><div id="b">' + spin() + '</div></div>'; bindBack();
+  function sc(s) { return s === 'inside' ? ['✅', 'var(--ok)', 'داخل'] : s === 'outside' ? ['❌', 'var(--bad)', 'خارج'] : ['❔', '#b45309', 'غير مؤكد']; }
+  function load() {
+    $('#b').innerHTML = spin();
+    api('fence', { date: $('#dd').value }).then(function (r) {
+      var nOut = r.items.filter(function (x) { return x.open && x.outsideSince; }).length;
+      var h = '<div class="info">التحقق كل ' + r.pingMin + ' دقيقة ويعمل أثناء فتح التطبيق فقط. «غير مؤكد» = لم تصل قراءة، أو رفض الإذن، أو الدقة ضعيفة أو قريب من الحدود. ليس هو «خارج».</div>';
+      h += '<div class="card" style="display:flex;justify-content:space-around;text-align:center"><div><b style="font-size:22px;color:var(--bad)">' + nOut + '</b><div class="s">خارج النطاق الآن</div></div><div><b style="font-size:22px">' + r.items.length + '</b><div class="s">سجلوا حضور</div></div></div>';
+      h += r.items.length ? r.items.map(function (x) {
+        var l = x.last ? sc(x.last.state) : null, pin = x.punch['in'], pout = x.punch.out;
+        var top = x.outsideSince && x.open ? '<span class="tag" style="background:var(--badl);color:#7f1d1d">❌ خارج النطاق منذ ' + fT(x.outsideSince) + '</span>' : (x.last ? '<span class="tag">' + l[0] + ' آخر تحقق ' + l[2] + ' ' + fT(x.last.at) + '</span>' : '<span class="tag">لا يوجد تحقق دوري بعد</span>');
+        return '<div class="card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><b>' + esc(x.name) + '</b>' + top + '</div><div class="s" style="font-size:13px;color:var(--mut);margin:4px 0">🏬 ' + esc(x.branch) + ' · نطاق ' + x.radius + ' م</div>' +
+          '<div class="kv"><span>تسجيل الحضور</span><b>' + fT(x.inAt) + (pin ? ' ' + sc(pin.state)[0] + ' ' + sc(pin.state)[2] + ' (' + Math.round(pin.dist) + ' م)' : '') + '</b></div>' +
+          '<div class="kv"><span>تسجيل الانصراف</span><b>' + (x.outAt ? fT(x.outAt) + (pout ? ' ' + sc(pout.state)[0] + ' ' + sc(pout.state)[2] + ' (' + Math.round(pout.dist) + ' م)' : '') : 'لم ينصرف بعد') + '</b></div>' +
+          '<div class="kv"><span>التحقق الدوري</span><b>داخل ' + x.counts.inside + ' · خارج ' + x.counts.outside + ' · غير مؤكد ' + x.counts.unverified + '</b></div>' +
+          (x.slots.length ? '<div style="margin-top:6px">' + x.slots.map(function (s) { var q = sc(s.state); return '<div class="s" style="font-size:12px;display:flex;justify-content:space-between;padding:3px 0;border-top:1px dashed var(--line)"><span>' + fT(s.t) + '</span><span style="color:' + q[1] + ';font-weight:700">' + q[0] + ' ' + q[2] + (s.reason ? ' · ' + esc(FREASON[s.reason] || s.reason) : '') + '</span></div>'; }).join('') + '</div>' : '') + '</div>';
+      }).join('') : '<div class="empty">لا يوجد حضور في هذا اليوم</div>';
+      if (r.attempts.length) h += '<h3>محاولات حضور من خارج النطاق (تم رفضها)</h3><div class="card">' + r.attempts.map(function (a) { return '<div class="kv"><span>' + esc(a.name) + ' · ' + esc(a.branch) + '</span><b>' + fT(a.ts) + ' · ' + Math.round(a.dist) + ' م</b></div>'; }).join('') + '</div>';
+      $('#b').innerHTML = h;
+    }, fail);
+  }
+  $('#dd').onchange = load; load();
+};
+
+PAGES.alerts = function (v) {
+  v.innerHTML = topbar('الإشعارات', '<button class="btn sm o" id="rd">تحديد الكل كمقروء</button>') + '<div class="page" style="padding-top:12px"><div id="b">' + spin() + '</div></div>'; bindBack();
+  function load() {
+    api('alerts').then(function (r) {
+      var h = r.pushOn ? '' : '<div class="alert">إشعارات التطبيق مش متسجلة على الموبايل ده. افتح التطبيق المسطّب (مش المتصفح) ووافق على إذن الإشعارات.</div>';
+      h += r.items.length ? r.items.map(function (a) {
+        var ic = a.kind === 'in' ? '✅' : a.kind === 'out' ? '🏁' : a.kind === 'far' ? '⚠️' : a.kind === 'leave' ? '🗓️' : a.kind === 'dev' ? '📱' : '🔔';
+        return '<div class="card" style="' + (a.read ? 'opacity:.55' : '') + '"><div style="display:flex;justify-content:space-between;gap:8px"><b>' + ic + ' ' + esc(a.title) + '</b>' + (a.read ? '' : tag('جديد', 'bad')) + '</div><div class="s" style="font-size:13px;color:var(--mut);margin:4px 0">' + esc(a.text) + '</div><div class="s" style="font-size:12px;color:var(--mut)">' + fDT(a.ts) + '</div></div>';
+      }).join('') : '<div class="empty">مفيش إشعارات لسه</div>';
+      $('#b').innerHTML = h;
+    }, function () { $('#b').innerHTML = '<div class="empty">تعذر تحميل الإشعارات. لو التطبيق متحدث ولسه بيقول كده، جرّب تحدّث الصفحة أو استنى تحديث النظام.</div>'; });
+  }
+  $('#rd').onclick = function () { api('alertRead', { all: 1 }).then(function () { load(); toast('تم'); }, fail); };
+  load();
+};
+
+function supMore(v) {
+  var admin = S.user.role === 'admin';
+  var items = [['alerts', '🔔', 'الإشعارات'], ['leaves', '🗓️', 'طلبات الإجازات والأعذار'], ['fence', '📍', 'السياج الجغرافي والتحقق الدوري'], ['wa', '📲', 'رقم واتساب للإشعارات'], ['devs', '📱', 'طلبات فك وربط الأجهزة'], ['fraud', '🛡️', 'تدقيق الأمان ومكافحة الاحتيال'], ['photos', '🖼️', 'الصور والزيارات الميدانية'], ['tasks', '✅', 'المهام'], ['violations', '⚖️', 'المخالفات والغرامات'], ['branches', '🏬', 'الفروع والإحداثيات'], ['dreports', '📝', 'تقارير الفروع اليومية'], ['stock', '📦', 'مخزون الفروع'], ['inv', '📊', 'جرد الأصناف الشهري'], ['products', '🏷️', 'منتجات الشركة'], ['pinsync', '🔑', 'مزامنة الباسورد'], ['retention', '🧹', 'تقليم البيانات'], ['sheet', '🗓️', 'شيت الحضور والغياب'], ['salary', '💰', 'حاسبة المرتبات'], ['report', '📊', 'التقرير الشهري'], ['audit', '📝', 'سجل تعديلات الحضور']];
+  if (admin) items.push(['sups', '👔', 'المشرفون'], ['settings', '⚙️', 'الإعدادات']);
+  v.innerHTML = '<div class="top"><h2>المزيد</h2></div><div class="page" style="padding-top:12px"><div class="card">' + items.map(function (i) { return '<div class="li" data-k="' + i[0] + '"><div style="font-size:22px">' + i[1] + '</div><div class="m"><div class="t">' + i[2] + '</div></div>›</div>'; }).join('') + '<div class="li" id="pn"><div style="font-size:22px">🔑</div><div class="m"><div class="t">تغيير الرمز السري</div></div>›</div><div class="li" id="lo"><div style="font-size:22px">🚪</div><div class="m"><div class="t" style="color:var(--bad)">تسجيل الخروج</div></div></div></div></div>';
+  v.querySelectorAll('[data-k]').forEach(function (b) { b.onclick = function () { var k = b.getAttribute('data-k'); if (k === 'wa') waPhoneForm(); else push(PAGES[k]); }; });
+  $('#pn').onclick = pinForm; $('#lo').onclick = function () { logout(); };
+}
+PAGES.tasks = function (v) {
+  v.innerHTML = topbar('المهام', '<button class="btn sm" id="nw">＋ مهمة</button>') + '<div class="page" style="padding-top:12px"><div class="seg" id="sg"></div><div id="b">' + spin() + '</div></div>'; bindBack(); $('#nw').onclick = function () { taskForm(); };
+  var f = 'all';
+  api('tasks').then(function (r) {
+    function paint() {
+      $('#sg').innerHTML = [['all', 'الكل'], ['new', 'جديدة'], ['doing', 'قيد التنفيذ'], ['done', 'منتهية']].map(function (x) { return '<button class="chip ' + (f === x[0] ? 'sel' : 'g') + '" data-f="' + x[0] + '">' + x[1] + '</button>'; }).join('');
+      $('#sg').querySelectorAll('[data-f]').forEach(function (b) { b.onclick = function () { f = b.getAttribute('data-f'); paint(); }; });
+      var l = r.items.filter(function (t) { return f === 'all' || t.status === f; });
+      $('#b').innerHTML = l.length ? l.map(function (t) { return '<div class="card"><div style="display:flex;justify-content:space-between;gap:8px"><b>' + esc(t.title) + '</b>' + tag(TS[t.status][0], TS[t.status][1]) + '</div><div class="s" style="font-size:13px;color:var(--mut);margin:4px 0">' + esc(t.details) + '</div><div class="s" style="font-size:12px;color:var(--mut)">👤 ' + esc(t.userName) + (t.branch ? ' · 🏬 ' + esc(t.branch) : '') + (t.due ? ' · موعد ' + esc(t.due) : '') + '</div>' + (t.doneNote ? '<div class="info">ملاحظة المنسق/المروج: ' + esc(t.doneNote) + '</div>' : '') + (t.status !== 'done' ? '<br><button class="btn sm o" data-c="' + t.id + '">إلغاء المهمة</button>' : '') + '</div>'; }).join('') : '<div class="empty">لا توجد مهام</div>';
+      $('#b').querySelectorAll('[data-c]').forEach(function (b) { b.onclick = function () { if (confirm('إلغاء المهمة؟')) api('taskSetStatus', { id: b.getAttribute('data-c'), status: 'canceled' }).then(function () { render(); }, fail); }; });
+    } paint();
+  }, fail);
+};
+PAGES.leaves = function (v) {
+  v.innerHTML = topbar('الإجازات والأعذار') + '<div class="page" style="padding-top:12px" id="b">' + spin() + '</div>'; bindBack();
+  api('leaves').then(function (r) {
+    $('#b').innerHTML = r.items.length ? r.items.map(function (l) { return '<div class="card"><div style="display:flex;justify-content:space-between"><b>' + esc(l.userName) + '</b>' + tag(LV[l.status][0], LV[l.status][1]) + '</div><div class="s" style="font-size:13px;margin:4px 0">' + esc(l.type) + ' · ' + esc(l.fromDate) + (l.toDate !== l.fromDate ? ' ← ' + esc(l.toDate) : '') + '</div><div style="color:var(--mut);font-size:13px">' + esc(l.reason) + '</div>' + (l.status === 'pending' ? '<br><button class="btn sm g" data-ok="' + l.id + '">موافقة</button> <button class="btn sm r" data-no="' + l.id + '">رفض</button>' : (l.decidedBy ? '<div class="s" style="font-size:12px;color:var(--mut);margin-top:6px">بواسطة ' + esc(l.decidedBy) + '</div>' : '')) + '</div>'; }).join('') : '<div class="empty">لا توجد طلبات</div>';
+    $('#b').querySelectorAll('[data-ok],[data-no]').forEach(function (b) { b.onclick = function () { var ok = b.hasAttribute('data-ok'), id = b.getAttribute(ok ? 'data-ok' : 'data-no'), n = ok ? '' : (prompt('سبب الرفض (اختياري)') || ''); api('leaveDecide', { id: id, ok: ok, note: n }).then(function () { render(); }, fail); }; });
+  }, fail);
+};
+PAGES.devs = function (v) {
+  v.innerHTML = topbar('طلبات فك وربط الأجهزة') + '<div class="page" style="padding-top:12px" id="b">' + spin() + '</div>'; bindBack();
+  api('devs').then(function (r) {
+    var pend = r.items.filter(function (x) { return x.status === 'pending'; }).length;
+    $('#b').innerHTML = '<div class="card"><b>قيد المراجعة:</b> ' + pend + ' · <b>الكل:</b> ' + r.items.length + '</div>' + r.items.map(function (d) { var s = { pending: ['قيد المراجعة', 'w'], approved: ['معتمد', 'ok'], rejected: ['مرفوض', 'bad'] }[d.status]; return '<div class="card"><div style="display:flex;justify-content:space-between"><b>' + esc(d.userName) + ' <small style="color:var(--mut)">(' + esc(d.userCode) + ')</small></b>' + tag(s[0], s[1]) + '</div><div class="kv"><span>الجهاز الحالي</span><b style="direction:rtl;font-size:11px">' + esc(d.oldInfo || '—') + '</b></div><div class="kv"><span>الجهاز الجديد</span><b style="direction:rtl;font-size:11px">' + esc(d.newInfo) + '</b></div><div class="s" style="font-size:13px;margin:6px 0">السبب: ' + esc(d.reason) + '</div><div class="s" style="font-size:12px;color:var(--mut)">' + fDT(d.ts) + '</div>' + (d.status === 'pending' ? '<br><button class="btn sm g" data-ok="' + d.id + '">اعتماد وفك الارتباط</button> <button class="btn sm r" data-no="' + d.id + '">رفض</button>' : '') + '</div>'; }).join('');
+    $('#b').querySelectorAll('[data-ok],[data-no]').forEach(function (b) { b.onclick = function () { var ok = b.hasAttribute('data-ok'); api('devDecide', { id: b.getAttribute(ok ? 'data-ok' : 'data-no'), ok: ok }).then(function () { render(); }, fail); }; });
+  }, fail);
+};
+PAGES.fraud = function (v) {
+  v.innerHTML = topbar('تدقيق الأمان ومكافحة الاحتيال') + '<div class="page" style="padding-top:12px" id="b">' + spin() + '</div>'; bindBack();
+  api('fraud', {}).then(function (r) {
+    var h = '<div class="info">من بداية الشهر حتى اليوم. التحديات: صورة عشوائية بحركة خلال دقيقتين. راجع الصور وحدّد المقبول والمرفوض.</div>';
+    if (r.stats.length) h += '<h3>منسقين ومروجين تحتاج متابعة</h3><div class="card">' + r.stats.map(function (s) { return '<div class="kv"><span>' + esc(s.name) + '</span><b style="direction:rtl">فاتَه ' + s.missed + ' · مرفوض ' + s.bad + ' من ' + s.total + '</b></div>'; }).join('') + '</div>';
+    h += '<h3>تحديات الصور</h3>' + (r.challenges.length ? r.challenges.map(function (c) { var st = { pending: ['جارٍ', 'w'], submitted: ['بانتظار مراجعتك', 'p'], missed: ['فاتَه', 'bad'], excused: ['معذور', 'ok'], replaced: ['ملغى', ''], failed: ['لم تكتمل', 'bad'], back: ['كاميرا خلفية', 'w'] }[c.status] || [c.status, '']; return '<div class="card"><div style="display:flex;justify-content:space-between"><b>' + esc(c.userName) + '</b><span>' + tag(st[0], st[1]) + (c.review ? tag(c.review === 'ok' ? 'مقبولة' : 'مرفوضة', c.review === 'ok' ? 'ok' : 'bad') : '') + '</span></div><div class="s" style="font-size:13px;margin:4px 0">الحركة: ' + esc(c.gesture) + '</div><div class="s" style="font-size:12px;color:var(--mut)">' + fDT(c.createdAt) + '</div>' + excuseNote(c) + ((c.status === 'missed' || c.status === 'failed') ? '<div style="margin-top:8px">' + excuseBtn(c) + '</div>' : '') + (c.failReason ? '<div class="s" style="font-size:12px">السبب: ' + esc(c.failReason) + '</div>' : '') + (c.hasPhoto ? '<div style="margin-top:8px">' + img(c.id) + (c.hasPhoto2 ? img(c.id + ':2') : '') + '</div>' : '') + (c.hasBack ? '<div style="margin-top:8px">' + img(c.id + ':b') + '</div>' : '') + (c.hasPhoto ? '' + (!c.review ? '<br><button class="btn sm g" data-ok="' + c.id + '">الحركة صحيحة</button> <button class="btn sm r" data-no="' + c.id + '">مشتبه/مرفوضة</button>' : '') : '') + '</div>'; }).join('') : '<div class="empty">لا توجد تحديات</div>');
+    h += '<h3>حالات حضور بعلامات تنبيه</h3>' + (r.flagged.length ? '<div class="card">' + r.flagged.map(function (a) { return '<div class="li" data-r="' + a.userId + '" data-d="' + a.date + '"><div class="m"><div class="t">' + esc(a.userName) + ' · ' + fD(a.date) + '</div><div class="s">⚠️ ' + a.flags.map(function (f) { return FLAGS[f] || f; }).join(' · ') + '</div></div>›</div>'; }).join('') + '</div>' : '<div class="empty">لا توجد حالات</div>');
+    $('#b').innerHTML = h; hydrateImgs($('#b'));
+    $('#b').querySelectorAll('[data-ok],[data-no]').forEach(function (b) { b.onclick = function () { var ok = b.hasAttribute('data-ok'); api('challengeReview', { id: b.getAttribute(ok ? 'data-ok' : 'data-no'), ok: ok }).then(function () { render(); }, fail); }; });
+    $('#b').querySelectorAll('[data-r]').forEach(function (b) { b.onclick = function () { attDetail(b.getAttribute('data-r'), b.getAttribute('data-d')); }; });
+    bindExcuse($('#b'), render);
+  }, fail);
+};
+PAGES.photos = function (v) {
+  var month = todayStr().slice(0, 7);
+  v.innerHTML = topbar('الصور والزيارات الميدانية') + '<div class="page" style="padding-top:12px"><input type="month" id="m" value="' + mClamp(month) + '"' + mAttrs() + '>' + mHint() + '<br><br><div id="b">' + spin() + '</div></div>'; bindBack();
+  function load() { api('photos', { month: month }).then(function (r) { $('#b').innerHTML = r.items.length ? '<div class="pgrid">' + r.items.map(function (x) { return '<div>' + img(x.id) + '<div style="font-size:12px;color:var(--mut)"><b style="color:var(--tx)">' + esc(x.userName) + '</b><br>' + fDT(x.ts) + (x.branch ? ' · ' + esc(x.branch) : '') + '<br>' + esc(x.note) + (x.lat ? '<br><a target="_blank" href="' + mapLink(x.lat, x.lng) + '">📍 الموقع</a>' : '') + '</div></div>'; }).join('') + '</div>' : '<div class="empty">لا توجد صور في هذا الشهر</div>'; hydrateImgs($('#b')); $('#b').querySelectorAll('img[data-pid]').forEach(function (i) { i.onclick = function () { viewImg(i.getAttribute('data-pid')); }; }); }, fail); }
+  $('#m').onchange = function () { month = this.value || month; load(); }; load();
+};
+PAGES.violations = function (v) {
+  v.innerHTML = topbar('المخالفات والغرامات', '<button class="btn sm" id="nw">＋</button>') + '<div class="page" style="padding-top:12px" id="b">' + spin() + '</div>'; bindBack();
+  $('#nw').onclick = function () { api('reps').then(function (r) { var o = ov('<h3>اختر المنسق/المروج</h3>' + r.items.map(function (x) { return '<div class="li" data-i="' + x.id + '"><div class="av s">' + avh(x) + '</div><div class="m"><div class="t">' + esc(x.name) + '</div></div></div>'; }).join('')); o.querySelectorAll('[data-i]').forEach(function (b) { b.onclick = function () { o.close(); vioForm(b.getAttribute('data-i')); }; }); }); };
+  api('violations').then(function (r) { $('#b').innerHTML = '<div class="card"><b>إجمالي الغرامات:</b> ' + r.total + ' ج</div>' + (r.items.length ? '<div class="card">' + r.items.map(function (x) { return '<div class="li" style="cursor:default"><div class="m"><div class="t">' + esc(x.userName) + ' — ' + esc(x.type) + '</div><div class="s">' + fDT(x.ts) + ' · بواسطة ' + esc(x.by) + (x.note ? ' · ' + esc(x.note) : '') + '</div></div><b>' + esc(x.amount) + ' ج</b></div>'; }).join('') + '</div>' : '<div class="empty">لا توجد مخالفات</div>'); }, fail);
+};
+PAGES.branches = function (v) {
+  v.innerHTML = topbar('الفروع والإحداثيات', (S.user.role === 'admin' ? '<button class="btn sm l" id="ra">تطبيق النطاق</button>' : '') + '<button class="btn sm l" id="ac">＋ سلسلة</button><button class="btn sm" id="nw">＋ فرع</button>') + '<div class="page" style="padding-top:12px" id="b">' + spin() + '</div>'; bindBack();
+  $('#nw').onclick = function () { branchForm(); };
+  $('#ac').onclick = function () { chainPicker(function (cid) { api('branchFromChain', { chainId: cid }).then(function (rr) { var nb = rr.item; toast('تمت إضافة الفرع'); if (nb.lat === '') branchForm(nb); else render(); }, fail); }); };
+  api('branches').then(function (r) {
+    if ($('#ra')) $('#ra').onclick = function () { var b = this; if (!confirm('تطبيق نطاق ' + r.radius + ' م (النطاق الافتراضي في الإعدادات) على كل الفروع النشطة؟')) return; busy(b, function () { return api('branchRadiusAll', { radius: r.radius }).then(function (x) { toast('تم تحديث ' + x.count + ' فرع إلى ' + x.radius + ' م'); render(); }); }); };
+    $('#b').innerHTML = '<div class="info">نصيحة: وأنت واقف داخل الفرع اضغط «استخدم موقعي الحالي» لتحديد الإحداثيات بدقة.</div>' + (r.items.length ? '<div class="card">' + r.items.map(function (b) { return '<div class="li" data-i="' + b.id + '"><div style="font-size:22px">🏬</div><div class="m"><div class="t">' + esc(b.name) + (b.chain ? ' <small style="color:var(--mut)">' + esc(b.chain) + '</small>' : '') + '</div><div class="s">' + (b.lat !== '' ? '📍 ' + (+b.lat).toFixed(5) + ', ' + (+b.lng).toFixed(5) + ' · النطاق ' + b.radius + ' م' : '⚠️ بلا إحداثيات') + '</div></div>›</div>'; }).join('') + '</div>' : '<div class="empty">لا توجد فروع. أضف أول فرع.</div>');
+    $('#b').querySelectorAll('[data-i]').forEach(function (e) { e.onclick = function () { branchForm(r.items.filter(function (x) { return x.id === e.getAttribute('data-i'); })[0], r); }; });
+  }, fail);
+};
+function branchForm(b, r) {
+  var o = ov('<h3>' + (b ? 'تعديل فرع' : 'فرع جديد') + '</h3><label>اسم الفرع</label><input id="n" value="' + esc(b ? b.name : '') + '"><label>السلسلة / الشركة (اختياري)</label><input id="ch" value="' + esc(b ? b.chain : '') + '"><button class="btn o b" id="gp" style="margin-top:12px">📍 استخدم موقعي الحالي</button><div class="row2"><div><label>خط العرض</label><input id="la" dir="ltr" inputmode="decimal" value="' + esc(b ? b.lat : '') + '"></div><div><label>خط الطول</label><input id="lo" dir="ltr" inputmode="decimal" value="' + esc(b ? b.lng : '') + '"></div></div><label>أو الصق رابط Google Maps / «lat, lng»</label><input id="lk" dir="ltr" placeholder="30.0444, 31.2357"><label>نطاق الحضور (متر)</label><input id="rd" type="number" value="' + esc(b ? b.radius : (r ? r.radius : 50)) + '"><br><button class="btn b" id="go">حفظ</button>' + (b ? '<br><br><button class="btn r b" id="rm">حذف الفرع</button>' : ''));
+  $('#gp', o).onclick = function () { var x = this; busy(x, function () { x.textContent = 'جاري تحديد الموقع…'; return bestPos(15000, 15).then(function (p) { $('#la', o).value = p.lat.toFixed(6); $('#lo', o).value = p.lng.toFixed(6); toast('تم (دقة ±' + Math.round(p.acc) + ' م)'); x.textContent = '📍 استخدم موقعي الحالي'; }, function (e) { x.textContent = '📍 استخدم موقعي الحالي'; throw e; }); }); };
+  $('#lk', o).oninput = function () { var m = /@(-?\d+\.\d+),(-?\d+\.\d+)/.exec(this.value) || /!3d(-?\d+\.\d+)!4d(-?\d+\.\d+)/.exec(this.value) || /(-?\d{1,3}\.\d+)\s*[, ]\s*(-?\d{1,3}\.\d+)/.exec(this.value); if (m) { $('#la', o).value = m[1]; $('#lo', o).value = m[2]; } };
+  function save(rm) { return api('branchSave', { id: b ? b.id : '', name: $('#n', o).value, chain: $('#ch', o).value, lat: $('#la', o).value, lng: $('#lo', o).value, radius: $('#rd', o).value, remove: rm }).then(function () { o.close(); toast('تم'); render(); }); }
+  $('#go', o).onclick = function () { busy(this, function () { return save(false); }); };
+  if ($('#rm', o)) $('#rm', o).onclick = function () { if (confirm('حذف الفرع؟')) busy(this, function () { return save(true); }); };
+}
+PAGES.report = function (v) {
+  var month = todayStr().slice(0, 7);
+  v.innerHTML = topbar('التقرير الشهري') + '<div class="page" style="padding-top:12px"><input type="month" id="m" value="' + mClamp(month) + '"' + mAttrs() + '>' + mHint() + '<br><br><div id="b">' + spin() + '</div></div>'; bindBack();
+  function load() { api('report', { month: month }).then(function (r) { $('#b').innerHTML = r.items.length ? r.items.map(function (x) { return '<div class="card"><b>' + esc(x.name) + '</b> <small style="color:var(--mut)">' + esc(x.code) + '</small><div class="row2" style="margin-top:8px"><div class="kv"><span>أيام الحضور</span><b>' + x.days + '</b></div><div class="kv"><span>أيام التأخير</span><b>' + x.late + '</b></div><div class="kv"><span>ساعات العمل</span><b>' + x.hours + '</b></div><div class="kv"><span>إجازات</span><b>' + x.leaves + '</b></div><div class="kv"><span>علامات تنبيه</span><b>' + x.flags + '</b></div><div class="kv"><span>غرامات</span><b>' + x.fines + '</b></div></div></div>'; }).join('') : '<div class="empty">لا توجد بيانات</div>'; }, fail); }
+  $('#m').onchange = function () { month = this.value || month; load(); }; load();
+};
+PAGES.audit = function (v) {
+  v.innerHTML = topbar('سجل تعديلات الحضور') + '<div class="page" style="padding-top:12px" id="b">' + spin() + '</div>'; bindBack();
+  api('audit').then(function (r) { $('#b').innerHTML = r.items.length ? '<div class="card">' + r.items.map(function (x) { return '<div class="li" style="cursor:default"><div class="m"><div class="t">' + esc(x.action) + ' — ' + esc(x.target) + '</div><div class="s">' + esc(x.by) + ' · ' + fDT(x.ts) + (x.detail ? '<br>' + esc(x.detail) : '') + '</div></div></div>'; }).join('') + '</div>' : '<div class="empty">لا توجد سجلات</div>'; }, fail);
+};
+PAGES.sups = function (v) {
+  v.innerHTML = topbar('المشرفون', '<button class="btn sm" id="nw">＋ مشرف</button>') + '<div class="page" style="padding-top:12px" id="b">' + spin() + '</div>'; bindBack();
+  function form(x) {
+    var o = ov('<h3>' + (x ? 'تعديل مشرف' : 'مشرف جديد') + '</h3><label>الاسم</label><input id="n" value="' + esc(x ? x.name : '') + '"><div class="row2"><div><label>الكود</label><input id="c" dir="ltr" autocapitalize="none" value="' + esc(x ? x.code : '') + '"></div><div><label>الهاتف</label><input id="p" dir="ltr" value="' + esc(x ? x.phone : '') + '"></div></div><label>السلسلة / الشركة</label><input id="ch" value="' + esc(x ? x.chain : '') + '">' + (x ? '<label class="ck"><input type="checkbox" id="rs">إعادة ضبط الرمز السري</label><label class="ck"><input type="checkbox" id="ac"' + (x.active === '1' ? ' checked' : '') + '>الحساب نشط</label>' : '') + '<br><button class="btn b" id="go">حفظ</button>');
+    $('#go', o).onclick = function () { busy(this, function () { return api('supSave', { id: x ? x.id : '', name: $('#n', o).value, code: $('#c', o).value, phone: $('#p', o).value, chain: $('#ch', o).value, resetPin: x ? $('#rs', o).checked : false, active: x ? $('#ac', o).checked : undefined }).then(function (r) { o.close(); if (r.pin) showPin(r.user, r.pin); else toast('تم'); render(); }); }); };
+  }
+  $('#nw').onclick = function () { form(); };
+  api('sups').then(function (r) { $('#b').innerHTML = r.items.length ? '<div class="card">' + r.items.map(function (x) { return '<div class="li" data-i="' + x.id + '"><div class="av s">' + avh(x) + '</div><div class="m"><div class="t">' + esc(x.name) + (x.active !== '1' ? ' ' + tag('موقوف', 'bad') : '') + '</div><div class="s">كود ' + esc(x.code) + ' · ' + x.reps + ' منسق/مروج' + (x.chain ? ' · ' + esc(x.chain) : '') + '</div></div>›</div>'; }).join('') + '</div>' : '<div class="empty">لا يوجد مشرفون. أضف أول مشرف ليبدأ بتسجيل فريقه.</div>'; $('#b').querySelectorAll('[data-i]').forEach(function (e) { e.onclick = function () { form(r.items.filter(function (x) { return x.id === e.getAttribute('data-i'); })[0]); }; }); }, fail);
+};
+PAGES.settings = function (v) {
+  v.innerHTML = topbar('الإعدادات') + '<div class="page" style="padding-top:12px" id="b">' + spin() + '</div>'; bindBack();
+  api('settings').then(function (r) {
+    var s = r.settings;
+    $('#b').innerHTML = '<div class="card"><label>نطاق الحضور الافتراضي للفروع الجديدة (متر)</label><input id="radius" type="number" value="' + esc(s.radius) + '"><div class="s" style="font-size:12px;color:var(--mut);margin:4px 0">يُطبَّق على الفروع الجديدة فقط. كل فرع قائم يحتفظ بنطاقه المحفوظ، وتقدر تعدله من «الفروع والإحداثيات».</div><label>التحقق الدوري من الموقع (كل كم دقيقة)</label><input id="pingMin" type="number" value="' + esc(s.pingMin) + '"><div class="row2"><div><label>بداية الدوام</label><input id="shiftStart" type="time" value="' + esc(s.shiftStart) + '"></div><div><label>سماح التأخير (دقيقة)</label><input id="grace" type="number" value="' + esc(s.grace) + '"></div></div><div class="row2"><div><label>أقصى خطأ GPS مقبول (م)</label><input id="maxAcc" type="number" value="' + esc(s.maxAcc) + '"></div><div><label>مهلة التحدي (دقيقة)</label><input id="challengeMinutes" type="number" value="' + esc(s.challengeMinutes) + '"></div></div><div class="row2"><div><label>احتمال التحدي كل 5 دقائق (0-1)</label><input id="challengeProb" type="number" step="0.01" value="' + esc(s.challengeProb) + '"></div><div><label>أقصى تحديات في اليوم</label><input id="maxChallenges" type="number" value="' + esc(s.maxChallenges) + '"></div></div><label>صورة تحقق عند الانصراف</label><select id="requireOutPhoto"><option value="1"' + (s.requireOutPhoto === '1' ? ' selected' : '') + '>مطلوبة</option><option value="0"' + (s.requireOutPhoto === '0' ? ' selected' : '') + '>غير مطلوبة</option></select><br><button class="btn b" id="go">حفظ</button></div>' + (r.sheetUrl ? '<div class="card"><b>قاعدة البيانات (Google Sheets)</b><div class="s" style="font-size:13px;color:var(--mut);margin:6px 0">كل البيانات محفوظة في هذا الملف على حساب جوجل الخاص بك:</div><a class="btn o b" target="_blank" href="' + esc(r.sheetUrl) + '">فتح الجدول</a></div>' : '');
+    $('#go').onclick = function () { var p = {}; ['radius', 'pingMin', 'shiftStart', 'grace', 'maxAcc', 'challengeMinutes', 'challengeProb', 'maxChallenges', 'requireOutPhoto'].forEach(function (k) { p[k] = $('#' + k).value; }); busy(this, function () { return api('settingsSave', p).then(function () { toast('تم الحفظ'); }); }); };
+  }, fail);
+};
+
+/* ---------- ميزات جديدة: التقارير اليومية، المنتجات والمخزون، شيت الحضور، المرتبات ---------- */
+function dlCSV(name, rows) {
+  var csv = '\ufeff' + rows.map(function (r) { return r.map(function (c) { c = (c === undefined || c === null) ? '' : String(c); return /[",\n;]/.test(c) ? '"' + c.replace(/"/g, '""') + '"' : c; }).join(','); }).join('\r\n');
+  var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' })); a.download = name + '.csv'; document.body.appendChild(a); a.click(); setTimeout(function () { a.remove(); }, 500); toast('تم تنزيل ملف Excel (CSV)');
+}
+var KC = { full: ['✓', 'حضور', '#dcfce7', '#166534'], half: ['½', 'نصف يوم', '#fef3c7', '#92400e'], perm: ['إذن', 'إذن', '#dbeafe', '#1e40af'], absent: ['غ', 'غياب', '#fee2e2', '#991b1b'], off: ['—', 'إجازة أسبوعية', '#f1f5f9', '#94a3b8'], '': ['', '', '#fff', '#94a3b8'] };
+function repReport(v) {
+  v.innerHTML = topbar('تقرير اليوم عن الفرع') + '<div class="page" style="padding-top:12px" id="b">' + spin() + '</div>'; bindBack();
+  var photo = '';
+  api('myReports').then(function (r) {
+    var brs = r.branches; if (!brs.length) { $('#b').innerHTML = '<div class="empty">لا يوجد فرع مرتبط بحسابك</div>'; return; }
+    var cur = brs[0].id;
+    function paint() {
+      var mine = r.items.filter(function (x) { return x.branchId === cur; })[0] || {};
+      $('#b').innerHTML = '<div class="card">' + (brs.length > 1 ? '<label>الفرع</label><select id="br">' + brs.map(function (b) { return '<option value="' + b.id + '"' + (b.id === cur ? ' selected' : '') + '>' + esc(b.name) + '</option>'; }).join('') + '</select><br>' : '<b>' + esc(brs[0].name) + '</b><div class="s" style="color:var(--mut);font-size:13px">' + fD(r.date) + '</div>') +
+        (mine.id ? '<div class="info" style="margin:10px 0">✅ تم إرسال تقرير اليوم. تقدر تعدّله وترسله تاني.</div>' : '') +
+        '<label>اللي تم في الفرع النهاردة</label><textarea id="tx" rows="5" placeholder="مثال: رتبنا الرفوف، عرض المشروبات، تسليم بضاعة...">' + esc(mine.text || '') + '</textarea><label>مشاكل أو ملاحظات</label><textarea id="is" rows="3" placeholder="نقص بضاعة، شكوى، ...">' + esc(mine.issues || '') + '</textarea>' +
+        '<div style="margin:8px 0"><button class="btn o" id="ph">📷 إضافة صورة (اختياري)</button> <span id="pn" class="s" style="font-size:12px;color:var(--mut)">' + (mine.photoId ? 'صورة محفوظة' : '') + '</span></div><button class="btn b" id="sv">إرسال التقرير للمشرف</button></div>';
+      if ($('#br')) $('#br').onchange = function () { cur = this.value; photo = ''; paint(); };
+      $('#ph').onclick = function () { snapPhoto('environment', 'صوّر الفرع').then(function (d) { photo = d; $('#pn').textContent = 'تم التقاط الصورة ✓'; }, function (e) { fail(e); }); };
+      $('#sv').onclick = function () { var b = this; busy(b, function () { return api('reportSave', { branchId: cur, text: $('#tx').value, issues: $('#is').value, data: photo }).then(function () { toast('تم إرسال التقرير ✅'); photo = ''; return api('myReports').then(function (x) { r = x; paint(); }); }); }); };
+    }
+    paint();
+  }, fail);
+}
+function repInv(v) {
+  var D = null, brand = 'الكل', q = '';
+  v.innerHTML = topbar('جرد الأصناف') + '<div class="page" style="padding-top:12px" id="ib">' + spin() + '</div>'; bindBack();
+  function byId(id) { for (var i = 0; i < D.items.length; i++) if (D.items[i].id === id) return D.items[i]; return null; }
+  function calc(x) { return (x.qOpen === '' && x.qIn === '' && x.qOut === '') ? '' : (Math.round(((+x.qOpen || 0) + (+x.qIn || 0) - (+x.qOut || 0)) * 100) / 100); }
+  function figHtml(f) {
+    return '<div class="card" style="display:flex;gap:6px;text-align:center;padding:10px"><div style="flex:1"><b style="font-size:20px">' + f.total + '</b><div class="s" style="font-size:11px;color:var(--mut)">إجمالي الأصناف</div></div><div style="flex:1"><b style="font-size:20px;color:var(--ok)">' + f.active + '</b><div class="s" style="font-size:11px;color:var(--mut)">نشطة</div></div><div style="flex:1"><b style="font-size:20px">' + f.stagnant + '</b><div class="s" style="font-size:11px;color:var(--mut)">راكدة</div></div><div style="flex:1"><b style="font-size:20px;color:var(--bad)">' + f.depleted + '</b><div class="s" style="font-size:11px;color:var(--mut)">نافدة</div></div></div>';
+  }
+  function brands() { var m = {}, o = ['الكل']; D.items.forEach(function (x) { var b = x.name.split(' ')[0] || ''; if (b && !m[b]) { m[b] = 1; o.push(b); } }); return o; }
+  function listHtml() {
+    var l = D.items.filter(function (x) { return (brand === 'الكل' || x.name.indexOf(brand) === 0) && (!q || x.name.indexOf(q) >= 0); });
+    if (!l.length) return '<div class="empty">لا يوجد صنف بالاسم ده</div>';
+    return l.map(function (x) {
+      return '<div class="li" style="cursor:default;align-items:flex-start"><div class="m"><div class="t" style="font-size:14px">' + esc(x.name) + '</div>' +
+        '<div style="display:flex;gap:5px;margin-top:6px;align-items:center">' +
+        '<input type="number" min="0" inputmode="decimal" class="iv" data-p="' + x.id + '" data-k="qOpen" value="' + esc(x.qOpen) + '" placeholder="رصيد" style="width:62px;text-align:center;font-size:14px">' +
+        '<input type="number" min="0" inputmode="decimal" class="iv" data-p="' + x.id + '" data-k="qIn" value="' + esc(x.qIn) + '" placeholder="وارد" style="width:62px;text-align:center;font-size:14px">' +
+        '<input type="number" min="0" inputmode="decimal" class="iv" data-p="' + x.id + '" data-k="qOut" value="' + esc(x.qOut) + '" placeholder="منصرف" style="width:62px;text-align:center;font-size:14px">' +
+        '<div style="min-width:58px;text-align:center;font-size:11px;color:var(--mut)">آخر الشهر<br><b class="cl" data-p="' + x.id + '" style="font-size:15px;color:var(--fg)">' + esc(x.qClose) + '</b></div>' +
+        '</div></div></div>';
+    }).join('');
+  }
+  function bind() {
+    [].slice.call(document.querySelectorAll('.iv')).forEach(function (el) {
+      el.oninput = function () {
+        var id = el.getAttribute('data-p'), k = el.getAttribute('data-k'), it = byId(id);
+        if (!it) return;
+        it[k] = String(el.value).trim();
+        it.qClose = calc(it);
+        var cel = document.querySelector('.cl[data-p="' + id + '"]');
+        if (cel) cel.textContent = it.qClose;
+      };
+    });
+  }
+  function paintList() { var el = $('#il'); if (!el) return; el.innerHTML = listHtml(); bind(); }
+  function load() {
+    api('invSheet', { period: D ? D.period : '' }).then(function (r) {
+      D = r;
+      var h = '<div class="card"><b>🏬 ' + esc(r.branch) + '</b><div class="s" style="color:var(--mut);font-size:13px">جرد شهر ' + r.period + ' · سجّل رصيد الفرع والوارد والمنصرف، وآخر الشهر بيتحسب لوحده</div></div>' + figHtml(r.figures) +
+        '<div style="display:flex;gap:6px;overflow:auto;padding:2px 0 8px" id="bs">' + brands().map(function (b) { return '<button class="btn ' + (b === brand ? 'b' : 'o') + ' sm" data-b="' + esc(b) + '" style="white-space:nowrap">' + esc(b) + '</button>'; }).join('') + '</div>' +
+        '<input id="iq" placeholder="🔍 ابحث باسم الصنف" value="' + esc(q) + '">' +
+        '<div id="il" style="margin-top:10px"></div>' +
+        '<br><button class="btn b" id="sv">حفظ الجرد</button><div class="info" style="margin-top:10px">الصنف اللي تسيبه فاضي معناه إنه مش موجود عند الفرع ومش هيتحسب. لو خلص خليه ٠.</div>';
+      $('#ib').innerHTML = h;
+      paintList();
+      [].slice.call(document.querySelectorAll('[data-b]')).forEach(function (b) { b.onclick = function () { brand = b.getAttribute('data-b'); load(); }; });
+      $('#iq').oninput = function () { q = this.value.trim(); paintList(); };
+      $('#sv').onclick = function () {
+        var btn = this;
+        var items = D.items.filter(function (x) { return x.saved || x.qOpen !== '' || x.qIn !== '' || x.qOut !== ''; }).map(function (x) { return { id: x.id, qOpen: x.qOpen, qIn: x.qIn, qOut: x.qOut }; });
+        if (!items.length) { toast('مفيش حاجة تتسجل'); return; }
+        busy(btn, function () { return api('invSave', { period: D.period, items: items }).then(function (x) { toast('تم حفظ ' + x.saved + ' صنف ✅'); q = ''; load(); }); });
+      };
+    }, function (e) {
+      $('#ib').innerHTML = '<div class="empty">' + esc(e && e.message ? e.message : 'تعذر تحميل الجرد') + '</div>';
+    });
+  }
+  load();
+}
+function repStock(v) {
+  v.innerHTML = topbar('مخزون الفرع') + '<div class="page" style="padding-top:12px" id="b">' + spin() + '</div>'; bindBack();
+  function load(bid) {
+    api('stockMy', { branchId: bid || '' }).then(function (r) {
+      var h = '<div class="card">' + (r.branches.length > 1 ? '<label>الفرع</label><select id="br">' + r.branches.map(function (b) { return '<option value="' + b.id + '"' + (b.id === r.branchId ? ' selected' : '') + '>' + esc(b.name) + '</option>'; }).join('') + '</select>' : '<b>' + esc((r.branches[0] || {}).name) + '</b>') + '<div class="s" style="color:var(--mut);font-size:13px;margin-top:4px">سجّل الكمية المتاحة من كل صنف النهاردة (' + fD(r.date) + ')</div></div>';
+      h += r.items.length ? '<div class="card">' + r.items.map(function (x) { return '<div class="li" style="cursor:default"><div class="m"><div class="t">' + esc(x.name) + '</div><div class="s">' + esc(x.unit) + (x.date ? ' · آخر تسجيل ' + fD(x.date) : '') + '</div></div><input type="number" min="0" inputmode="decimal" class="qt" data-p="' + x.id + '" value="' + esc(x.qty) + '" style="width:90px;text-align:center"></div>'; }).join('') + '<br><button class="btn b" id="sv">حفظ المخزون</button></div>' : '<div class="empty">لا توجد أصناف بعد. المشرف هيضيفها.</div>';
+      $('#b').innerHTML = h;
+      if ($('#br')) $('#br').onchange = function () { load(this.value); };
+      if ($('#sv')) $('#sv').onclick = function () { var b = this, items = [].slice.call(document.querySelectorAll('.qt')).map(function (i) { return { productId: i.getAttribute('data-p'), qty: i.value }; }); busy(b, function () { return api('stockSave', { branchId: r.branchId, items: items }).then(function (x) { toast('تم حفظ ' + x.saved + ' صنف ✅'); load(r.branchId); }); }); };
+    }, fail);
+  }
+  load('');
+}
+PAGES.dreports = function (v) {
+  var date = todayStr();
+  v.innerHTML = topbar('تقارير الفروع اليومية') + '<div class="page" style="padding-top:12px"><input type="date" id="d" value="' + date + '"><br><br><div id="b">' + spin() + '</div></div>'; bindBack();
+  function load() { api('reports', { date: date }).then(function (r) {
+    $('#b').innerHTML = (r.missing ? '<div class="info">⚠️ ' + r.missing + ' فرع لم يرسل تقرير اليوم</div>' : '<div class="info" style="background:var(--okl)">كل الفروع أرسلت تقاريرها ✅</div>') + r.items.map(function (b) {
+      return '<div class="card"><div style="display:flex;justify-content:space-between"><b>🏬 ' + esc(b.branch) + '</b>' + (b.submitted ? tag('تم الإرسال', 'ok') : tag('لم يُرسل', 'bad')) + '</div>' + b.reports.map(function (x) { return '<div style="margin-top:8px"><div class="s" style="font-size:12px;color:var(--mut)">' + esc(x.by) + ' · ' + fT(x.ts) + '</div><div style="white-space:pre-wrap">' + esc(x.text) + '</div>' + (x.issues ? '<div class="info" style="margin-top:6px">⚠️ ' + esc(x.issues) + '</div>' : '') + (x.photoId ? '<div style="margin-top:6px">' + img(x.photoId) + '</div>' : '') + '</div>'; }).join('') + '</div>'; }).join('') || '<div class="empty">لا توجد فروع</div>';
+    hydrateImgs($('#b')); }, fail); }
+  $('#d').onchange = function () { date = this.value || date; load(); }; load();
+};
+PAGES.products = function (v) {
+  v.innerHTML = topbar('منتجات الشركة') + '<div class="page" style="padding-top:12px" id="b">' + spin() + '</div>'; bindBack();
+  function load() { api('products').then(function (r) {
+    $('#b').innerHTML = '<div class="card"><b>إضافة صنف</b><div class="row2"><div><label>اسم الصنف</label><input id="pn"></div><div><label>الوحدة</label><input id="pu" placeholder="علبة"></div></div><br><button class="btn b" id="pa">إضافة</button></div>' +
+      '<div class="card"><b>لصق قائمة أصناف</b><div class="s" style="font-size:12px;color:var(--mut)">صنف في كل سطر، والوحدة بعد علامة | (اختياري). تقدر تنسخ عمود من Google Sheet وتلصقه هنا.</div><textarea id="bk2" rows="4" placeholder="لبن 1 لتر|علبة&#10;جبنة رومي|كيلو"></textarea><br><button class="btn o" id="pb">إضافة القائمة</button></div>' +
+      '<h3>الأصناف (' + r.items.length + ')</h3><div class="card">' + (r.items.length ? r.items.map(function (x) { return '<div class="li" style="cursor:default"><div class="m"><div class="t">' + esc(x.name) + '</div><div class="s">' + esc(x.unit) + '</div></div><button class="btn sm r" data-x="' + x.id + '">حذف</button></div>'; }).join('') : '<div class="empty">لا توجد أصناف</div>') + '</div>';
+    $('#pa').onclick = function () { var b = this; busy(b, function () { return api('productSave', { name: $('#pn').value, unit: $('#pu').value }).then(function () { toast('تمت الإضافة'); load(); }); }); };
+    $('#pb').onclick = function () { var b = this; busy(b, function () { return api('productSave', { bulk: $('#bk2').value }).then(function (x) { toast('تمت إضافة ' + x.added + ' صنف'); load(); }); }); };
+    document.querySelectorAll('[data-x]').forEach(function (b) { b.onclick = function () { api('productToggle', { id: b.getAttribute('data-x') }).then(load, fail); }; });
+  }, fail); }
+  load();
+};
+PAGES.retention = function (v) {
+  v.innerHTML = topbar('تقليم البيانات') + '<div class="page" style="padding-top:12px" id="b">' + spin() + '</div>'; bindBack();
+  api('retentionPreview').then(function (r) {
+    var h = '<div class="card"><b>آخر ٣ شهور بس</b><div class="s" style="color:var(--mut);font-size:13px;margin-top:6px">بنحتفظ بالشهر الحالي واللي قبله واللي قبله، والتطبيق بيعرض الشهور دي بس. كل أول شهر بترحّل أقدم شهر خرج من آخر ٣ شهور لأرشيف درايف، وبعد ما تتأكد إن الأرشيف اتكتب كامل، بتشيله من الشيت. يعني كل شهر شهر واحد بس بيتأرشف.</div></div>';
+    h += '<div class="card"><div class="kv"><span>التقليم</span><b>' + (r.enabled ? 'مفعّل' : 'متوقف') + '</b></div><div class="kv"><span>الدورة</span><b>' + (r.quarterly ? 'كل ٣ شهور' : 'كل شهر — شهر واحد كل مرة') + '</b></div><div class="kv"><span>الدورة الجاية</span><b>' + esc(r.nextRun || '—') + '</b></div><div class="kv"><span>الشهر اللي هيتأرشف</span><b>' + esc(r.runMonth || 'مفيش شهر قديم') + '</b></div><div class="kv"><span>الأرشفة قبل الحذف</span><b>' + (r.archive ? 'مفعّلة' : 'مقفولة') + '</b></div><div class="kv"><span>التشغيل التلقائي</span><b>' + (r.trigger ? 'مضبوط' : 'مش مضبوط') + '</b></div><div class="kv"><span>الجداول المشمولة</span><b>' + esc((r.tabsCfg || []).join('، ')) + '</b></div></div>';
+    h += '<h3>اللي هيتأرشف ويتمسح</h3>' + (r.tabs.length ? '<div class="card">' + r.tabs.map(function (x) { return '<div class="kv"><span>' + esc(x.tab) + (x.month ? ' · ' + esc(x.month) : '') + '</span><b>' + x.count + ' سطر</b></div>'; }).join('') + '<div class="kv"><span>المرتبات (صورة شهرية)</span><b>' + (r.salaryRows || 0) + ' منسق</b></div></div>' : '<div class="empty">مفيش حاجة قديمة</div>');
+    h += '<div class="info" style="margin-top:10px">الترتيب ثابت: بينسخ الشهر لملف أرشيف على درايف، بيقراه تاني ويتأكد إن الأعمدة مطابقة وعدد السطور زي ما هو، وبعد كده بس بيمسح. لو أي خطوة فشلت، مفيش أي سطر بيتمسح. ومع الحضور بيتحفظ ملف مرتبات الشهر نفسه (Salaries-الشهر.csv).</div>';
+    h += '<div class="info" style="margin-top:10px">المشمول بالأرشيف: ' + esc((r.tabsCfg || []).join('، ')) + ' + صورة المرتبات الشهرية. القراءات (Pings) مش داخلة، وباقي الجداول زي المهام والمخالفات مش بتتمسح خالص.</div>';
+    h += '<h3>اختبارات</h3><div class="card"><button class="btn o" id="st" style="width:100%">اختبار صيغة الأرشيف والاسترجاع</button><button class="btn o" id="reh" style="width:100%;margin-top:8px">تجربة تقليم كاملة (بدون مسح)</button><button class="btn o" id="rp" style="width:100%;margin-top:8px">اختبار استرجاع من الأرشيف</button><div id="res" class="s" style="color:var(--mut);font-size:12px;margin-top:8px"></div></div>';
+    $('#b').innerHTML = h;
+    $('#st').onclick = function () { var b = this; busy(b, function () { return api('archiveSelfTest').then(function (x) {
+      $('#res').innerHTML = 'اختبار الصيغة: ' + (x.ok ? 'ناجح' : 'فشل') + ' — كتبت ملف، قريته، والأعمدة ' + ((x.preview && x.preview.headerOk) ? 'مطابقة' : 'مش مطابقة') + '، والاسترجاع التجريبي لقى ' + (x.dryRun || 0) + ' سطر. ملف المرتبات: ' + ((x.salaryTest && x.salaryTest.ok) ? 'تمام' : 'مش تمام') + '.';
+    }, fail); }); };
+    $('#reh').onclick = function () { var b = this; busy(b, function () { return api('retentionRehearse').then(function (x) {
+      var t = x.aborted ? ('فشل: ' + (x.error || '')) : (x.note || (x.tabs.map(function (y) { return y.tab + ' ' + y.month + ': ' + y.rows + ' سطر، اتقرأ ' + y.readBack + (y.headerOk ? '، الأعمدة مطابقة' : '، الأعمدة مش مطابقة'); }).join(' · ')));
+      $('#res').innerHTML = 'التجربة: ' + esc(t);
+    }, fail); }); };
+    $('#rp').onclick = function () { var b = this; busy(b, function () { return api('restorePreview').then(function (x) {
+      $('#res').innerHTML = x.none ? esc(x.note) : ('ملف ' + esc(x.name) + ' — ' + x.rows + ' سطر' + (x.headerOk ? ' · الأعمدة مطابقة للجدول' : ' · الأعمدة مش مطابقة') + (x.sample && x.sample.length ? '<br>أول سطر: ' + esc(x.sample.join(' | ')) : ''));
+    }, fail); }); };
+  }, fail);
+};
+PAGES.pinsync = function (v) {
+  v.innerHTML = topbar('مزامنة الباسورد') + '<div class="page" style="padding-top:12px" id="b">' + spin() + '</div>'; bindBack();
+  function pins() {
+    api('pins').then(function (r) {
+      var h = '<div class="info">اكتب الباسورد في عمود «باسورد» في شيت Users وسيب باقي الخانات زي ما هي، وبعدين اضغط الزر. كل حساب يتم هيتكتب في شيت «باسورد» بالكود والاسم والباسورد، والباسورد هيتشال من Users.</div>';
+      h += '<div class="card"><div class="kv"><span>الباسوردات المحفوظة</span><b>' + r.rows.length + '</b></div><div class="kv"><span>بتتمسح لوحدها بعد</span><b>' + r.ttlDays + ' يوم</b></div><div class="kv"><span>المسح اليومي</span><b>' + (r.trigger ? 'مضبوط' : 'مش مضبوط') + '</b></div></div>';
+      if (r.rows.length) {
+        h += '<h3>مستنية التسليم</h3><div class="card">' + r.rows.map(function (x) { return '<div class="li" style="cursor:default"><div class="m"><div class="t">' + esc(x.name) + ' · كود ' + esc(x.code) + '</div><div class="s">' + esc(x.role) + ' · الباسورد ' + esc(x.pin) + ' · ' + fDT(x.ts) + '</div></div></div>'; }).join('') + '</div>';
+        h += '<button class="btn b" id="ack" style="width:100%">تم التسليم — امسح الباسوردات</button>';
+      }
+      h += '<button class="btn o" id="go" style="width:100%;margin-top:8px">مزامنة المستخدمين الآن</button><div id="out"></div>';
+      $('#b').innerHTML = h;
+      if ($('#ack')) $('#ack').onclick = function () { var b = this; busy(b, function () { return api('pinsAck', { all: true }).then(function (x) { toast('اتمسح ' + x.deleted + ' سطر'); pins(); }, fail); }); };
+      $('#go').onclick = function () { var b = this; busy(b, function () { return api('syncUsers').then(function (x) { render(x); }, fail); }); };
+    }, fail);
+  }
+  function render(res) {
+    var h = '<h3>تم إنشاؤهم (' + res.created.length + ')</h3>' + (res.created.length ? '<div class="card">' + res.created.map(function (x) { return '<div class="kv"><span>' + esc(x.name) + ' · كود ' + esc(x.code) + '</span><b>' + esc(x.role) + '</b></div>'; }).join('') + '</div>' : '<div class="empty">مفيش حساب جديد</div>');
+    h += '<h3>حصل خطأ (' + res.failed.length + ')</h3>' + (res.failed.length ? '<div class="card">' + res.failed.map(function (x) { return '<div class="li" style="cursor:default"><div class="m"><div class="t">سطر ' + x.row + (x.code ? ' · ' + esc(x.code) : '') + '</div><div class="s" style="color:var(--bad)">' + esc(x.why) + '</div></div></div>'; }).join('') + '</div>' : '<div class="empty">مفيش أخطاء</div>');
+    $('#b').innerHTML = h + '<button class="btn b" id="back" style="width:100%">رجوع للباسوردات</button>';
+    $('#back').onclick = function () { pins(); };
+  }
+  pins();
+};
+PAGES.inv = function (v) {
+  v.innerHTML = topbar('جرد الأصناف الشهري') + '<div class="page" style="padding-top:12px" id="b">' + spin() + '</div>'; bindBack();
+  function load(period) {
+    api('invSummary', { period: period || '' }).then(function (r) {
+      var h = '<div class="card"><label>الشهر</label><input type="month" id="pm" value="' + mClamp(r.period) + '"' + mAttrs() + '>' + mHint() + '<div class="s" style="color:var(--mut);font-size:12px;margin-top:6px">' + r.products + ' صنف في القائمة · الإجمالي = الأصناف اللي الفرع بيسجلها، النشطة = فيها وارد أو منصرف، الراكدة = رصيدها فوق الصفر ومفيش حركة، النافدة = رصيدها صفر</div></div>';
+      h += r.rows.length ? r.rows.map(function (x) {
+        return '<div class="card" data-br="' + x.branchId + '" style="cursor:pointer"><div style="display:flex;justify-content:space-between"><b>' + esc(x.branch) + '</b>' + (x.total ? tag(x.total + ' صنف', 'ok') : tag('لم يُجرد', 'bad')) + '</div>' +
+          '<div style="display:flex;gap:6px;text-align:center;margin-top:8px"><div style="flex:1"><b>' + x.total + '</b><div class="s" style="font-size:11px;color:var(--mut)">إجمالي</div></div><div style="flex:1"><b>' + x.active + '</b><div class="s" style="font-size:11px;color:var(--mut)">نشطة</div></div><div style="flex:1"><b>' + x.stagnant + '</b><div class="s" style="font-size:11px;color:var(--mut)">راكدة</div></div><div style="flex:1"><b>' + x.depleted + '</b><div class="s" style="font-size:11px;color:var(--mut)">نافدة</div></div></div>' +
+          (x.ts ? '<div class="s" style="font-size:11px;color:var(--mut);margin-top:6px">آخر حفظ ' + fT(x.ts) + (x.by ? ' · ' + esc(x.by) : '') + '</div>' : '') + '</div>';
+      }).join('') : '<div class="empty">لا توجد فروع</div>';
+      h += '<br><button class="btn o" id="cs">تصدير CSV</button>';
+      $('#b').innerHTML = h;
+      $('#pm').onchange = function () { load(this.value); };
+      [].slice.call(document.querySelectorAll('[data-br]')).forEach(function (c) { c.onclick = function () { openBranch(c.getAttribute('data-br'), r.period); }; });
+      $('#cs').onclick = function () {
+        var rows = [['الفرع', 'إجمالي الأصناف', 'النشطة', 'الراكدة', 'النافدة', 'آخر حفظ']];
+        r.rows.forEach(function (x) { rows.push([x.branch, x.total, x.active, x.stagnant, x.depleted, x.ts ? fT(x.ts) : '']); });
+        dlCSV('جرد-الأصناف-' + r.period, rows);
+      };
+    }, fail);
+  }
+  function openBranch(bid, period) {
+    api('invBranch', { branchId: bid, period: period }).then(function (r) {
+      var l = r.items.filter(function (x) { return x.saved || x.qOpen !== '' || x.qIn !== '' || x.qOut !== ''; });
+      var o = ov('<h3>' + esc(r.branch) + ' — ' + r.period + '</h3><div class="info">' + r.figures.total + ' صنف · نشطة ' + r.figures.active + ' · راكدة ' + r.figures.stagnant + ' · نافدة ' + r.figures.depleted + '</div><div style="max-height:52vh;overflow:auto;margin-top:10px">' +
+        (l.length ? l.map(function (x) { return '<div class="kv"><span>' + esc(x.name) + '</span><b dir="ltr">' + esc(x.qOpen) + ' + ' + esc(x.qIn) + ' − ' + esc(x.qOut) + ' = ' + esc(x.qClose) + '</b></div>'; }).join('') : '<div class="empty">مفيش أصناف مسجلة</div>') +
+        '</div><button class="btn b" id="ok" style="margin-top:10px">تم</button>');
+      $('#ok', o).onclick = o.close;
+    }, fail);
+  }
+  load('');
+};
+PAGES.stock = function (v) {
+  v.innerHTML = topbar('مخزون الفروع') + '<div class="page" style="padding-top:12px" id="b">' + spin() + '</div>'; bindBack();
+  api('stockSummary').then(function (r) {
+    var h = '<div class="card"><div class="s" style="font-size:12px;color:var(--mut)">آخر كمية سجّلها المنسق لكل صنف في كل فرع</div></div>';
+    h += r.products.length ? '<div class="card" style="overflow-x:auto;padding:0"><table class="tb"><thead><tr><th>الفرع</th>' + r.products.map(function (p) { return '<th>' + esc(p.name) + '</th>'; }).join('') + '</tr></thead><tbody>' + r.rows.map(function (b) { return '<tr><td><b>' + esc(b.branch) + '</b></td>' + b.qty.map(function (q) { return '<td>' + (q ? esc(q.q) : '<span style="color:#cbd5e1">—</span>') + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>' : '<div class="empty">لا توجد أصناف. أضفها من «منتجات الشركة».</div>';
+    h += '<div class="card"><b>تصدير إلى Excel</b><div class="row2"><div><label>من</label><input type="date" id="f" value="' + todayStr() + '"></div><div><label>إلى</label><input type="date" id="t" value="' + todayStr() + '"></div></div><br><button class="btn o" id="e1">📥 تصدير الحالي (كل الفروع)</button><br><br><button class="btn b" id="e2">📥 تصدير السجل حسب التاريخ</button></div>';
+    $('#b').innerHTML = h;
+    $('#e1').onclick = function () { var rows = [['الفرع'].concat(r.products.map(function (p) { return p.name + ' (' + p.unit + ')'; }))]; r.rows.forEach(function (b) { rows.push([b.branch].concat(b.qty.map(function (q) { return q ? q.q : ''; }))); }); dlCSV('مخزون-الفروع-' + todayStr(), rows); };
+    $('#e2').onclick = function () { api('stockExport', { from: $('#f').value, to: $('#t').value }).then(function (x) { dlCSV('سجل-المخزون-' + $('#f').value + '-' + $('#t').value, [['التاريخ', 'الفرع', 'الصنف', 'الوحدة', 'الكمية', 'سجّله']].concat(x.rows)); }, fail); };
+  }, fail);
+};
+PAGES.sheet = function (v) {
+  var month = todayStr().slice(0, 7), data = null;
+  v.innerHTML = topbar('شيت الحضور والغياب') + '<div class="page" style="padding-top:12px"><input type="month" id="m" value="' + mClamp(month) + '"' + mAttrs() + '>' + mHint() + '<div class="s" style="font-size:12px;color:var(--mut);margin:6px 0">اضغط على أي يوم لتغييره (نصف يوم / إذن / غياب). الأيام الفاضية تتحسب تلقائي من الحضور.</div><div id="leg"></div><div id="b">' + spin() + '</div><div id="ex"></div></div>'; bindBack();
+  $('#leg').innerHTML = ['full', 'half', 'perm', 'absent'].map(function (k) { return '<span class="tag" style="background:' + KC[k][2] + ';color:' + KC[k][3] + ';margin-left:4px">' + (KC[k][0] === KC[k][1] ? '' : KC[k][0] + ' ') + KC[k][1] + '</span>'; }).join('');
+  function cell(x, d) { var c = x.cells[d], k = KC[c.k] || KC['']; return '<td class="dc" data-u="' + x.id + '" data-d="' + d + '" style="background:' + k[2] + ';color:' + k[3] + '">' + k[0] + (c.l ? '<i>⏰</i>' : '') + '</td>'; }
+  function load() { api('attSheet', { month: month }).then(function (r) {
+    data = r;
+    $('#b').innerHTML = r.items.length ? '<div class="card" style="overflow-x:auto;padding:0"><table class="tb sh"><thead><tr><th class="fc">الاسم</th>' + r.days.map(function (d) { return '<th>' + (+d.slice(8)) + '</th>'; }).join('') + '<th>حضور</th><th>½</th><th>إذن</th><th>غياب</th></tr></thead><tbody>' + r.items.map(function (x) { return '<tr><td class="fc"><b>' + esc(x.name) + '</b><div class="s" style="font-size:10px;color:var(--mut)">' + esc(x.branch) + '</div></td>' + r.days.map(function (d) { return cell(x, d); }).join('') + '<td><b>' + x.cnt.full + '</b></td><td>' + x.cnt.half + '</td><td>' + x.cnt.perm + '</td><td style="color:#991b1b"><b>' + x.cnt.absent + '</b></td></tr>'; }).join('') + '</tbody></table></div>' : '<div class="empty">لا يوجد منسقين ومروجين</div>';
+    $('#ex').innerHTML = '<div class="card"><b>تصدير إلى Excel</b><br><br><button class="btn b" id="em">📥 تصدير الشهر كامل</button><br><br><button class="btn o" id="ew">📥 تصدير آخر 7 أيام</button></div>';
+    $('#em').onclick = function () { exp(r.days); }; $('#ew').onclick = function () { var t = todayStr(); exp(r.days.filter(function (d) { return d <= t; }).slice(-7)); };
+    document.querySelectorAll('.dc').forEach(function (c) { c.onclick = function () { mark(c.getAttribute('data-u'), c.getAttribute('data-d')); }; });
+  }, fail); }
+  function exp(days) {
+    var rows = [['الاسم', 'الكود', 'الفرع'].concat(days.map(function (d) { return d.slice(5); })).concat(['حضور', 'نصف يوم', 'إذن', 'غياب', 'تأخير', 'ساعات'])];
+    data.items.forEach(function (x) { var c = { full: 0, half: 0, perm: 0, absent: 0, late: 0 }; var cells = days.map(function (d) { var k = x.cells[d].k; if (c[k] !== undefined) c[k]++; if (x.cells[d].l) c.late++; return k ? ((KC[k] || [])[1] || '') : ''; }); rows.push([x.name, x.code, x.branch].concat(cells).concat([c.full, c.half, c.perm, c.absent, c.late, x.hours])); });
+    dlCSV('شيت-الحضور-' + month, rows);
+  }
+  function mark(uid, d) {
+    var x = data.items.filter(function (i) { return i.id === uid; })[0], c = x.cells[d];
+    var o = ov('<h3>' + esc(x.name) + '</h3><div class="s" style="color:var(--mut)">' + fD(d) + (c.i ? ' · دخول ' + c.i : '') + (c.o ? ' · خروج ' + c.o : '') + '</div><br><div class="pgrid"><button class="btn g" data-k="full">✓ حضور</button><button class="btn o" data-k="half">½ نصف يوم</button><button class="btn o" data-k="perm">إذن</button><button class="btn r" data-k="absent">غياب</button></div><label>ملاحظة (اختياري)</label><input id="nt" value="' + esc(c.n) + '"><br><button class="btn l b" data-k="auto">رجوع للحساب التلقائي</button><br><br><button class="btn l b" id="cl">إغلاق</button>');
+    $('#cl', o).onclick = o.close;
+    o.querySelectorAll('[data-k]').forEach(function (b) { b.onclick = function () { api('dayMark', { userId: uid, date: d, kind: b.getAttribute('data-k'), note: $('#nt', o).value }).then(function () { o.close(); load(); }, fail); }; });
+  }
+  $('#m').onchange = function () { month = this.value || month; load(); }; load();
+};
+PAGES.salary = function (v) {
+  var month = todayStr().slice(0, 7);
+  v.innerHTML = topbar('حاسبة المرتبات') + '<div class="page" style="padding-top:12px"><input type="month" id="m" value="' + mClamp(month) + '"' + mAttrs() + '>' + mHint() + '<br><br><div id="b">' + spin() + '</div></div>'; bindBack();
+  function load() { api('salary', { month: month }).then(function (r) {
+    var f = function (n) { return Number(n).toLocaleString('ar-EG', { maximumFractionDigits: 2 }); }, tot = 0;
+    r.items.forEach(function (x) { if (x.net !== '') tot += x.net; });
+    var R = r.rules;
+    $('#b').innerHTML = '<div class="info">قيمة اليوم = المرتب ÷ ' + R.divisor + ' · الغياب ×' + R.absent + ' · نصف يوم ×' + R.half + ' · الإذن ×' + R.perm + (+R.late ? ' · التأخير ×' + R.late : '') + ' · ثم تُخصم الغرامات.</div><button class="btn o" id="rl" style="margin-bottom:12px">⚙️ تعديل قيم الخصم</button>' +
+      r.items.map(function (x) { return '<div class="card"><div style="display:flex;justify-content:space-between;align-items:center"><div><b>' + esc(x.name) + '</b><div class="s" style="font-size:12px;color:var(--mut)">' + esc(x.branch) + ' · ' + esc(x.code) + '</div></div><div style="text-align:left"><label style="margin:0;font-size:11px">المرتب الشهري</label><input type="number" class="sl" data-u="' + x.id + '" value="' + esc(x.salary) + '" style="width:110px;text-align:center" inputmode="decimal"></div></div>' +
+        '<div class="row2" style="margin-top:8px"><div class="kv"><span>حضور</span><b>' + x.full + '</b></div><div class="kv"><span>نصف يوم</span><b>' + x.half + '</b></div><div class="kv"><span>إذن</span><b>' + x.perm + '</b></div><div class="kv"><span>غياب</span><b>' + x.absent + '</b></div><div class="kv"><span>خصم الأيام</span><b>' + f(x.deduction) + '</b></div><div class="kv"><span>غرامات</span><b>' + f(x.fines) + '</b></div></div>' +
+        '<div style="margin-top:8px;padding:10px;border-radius:12px;background:var(--okl);display:flex;justify-content:space-between"><b>صافي المرتب</b><b style="font-size:18px">' + (x.net === '' ? 'اكتب المرتب' : f(x.net)) + '</b></div></div>'; }).join('') +
+      '<div class="card" style="display:flex;justify-content:space-between"><b>إجمالي المرتبات المستحقة</b><b>' + f(tot) + '</b></div><button class="btn b" id="ex">📥 تصدير المرتبات إلى Excel</button>';
+    $('#rl').onclick = function () {
+      var o = ov('<h3>قيم الخصم</h3><div class="row2"><div><label>قسمة المرتب على (يوم)</label><input id="r1" type="number" value="' + esc(R.divisor) + '"></div><div><label>الإجازة الأسبوعية (0=أحد … 5=جمعة)</label><input id="r7" value="' + esc(R.offDays) + '"></div></div><div class="row2"><div><label>الغياب (× يوم)</label><input id="r2" type="number" step="0.05" value="' + esc(R.absent) + '"></div><div><label>نصف اليوم (× يوم)</label><input id="r3" type="number" step="0.05" value="' + esc(R.half) + '"></div></div><div class="row2"><div><label>الإذن (× يوم)</label><input id="r4" type="number" step="0.05" value="' + esc(R.perm) + '"></div><div><label>التأخير (× يوم)</label><input id="r5" type="number" step="0.05" value="' + esc(R.late) + '"></div></div><label>أقل ساعات لليوم الكامل (0 = غير مفعّل)</label><input id="r6" type="number" step="0.5" value="' + esc(R.minHalfHours) + '"><br><br><button class="btn b" id="rs">حفظ</button> <button class="btn l" id="rc">إلغاء</button>');
+      $('#rc', o).onclick = o.close;
+      $('#rs', o).onclick = function () { var b = this; busy(b, function () { return api('rulesSave', { dayDivisor: $('#r1', o).value, absentFactor: $('#r2', o).value, halfFactor: $('#r3', o).value, permFactor: $('#r4', o).value, lateFactor: $('#r5', o).value, minHalfHours: $('#r6', o).value, offDays: $('#r7', o).value }).then(function () { o.close(); toast('تم حفظ القيم'); load(); }); }); };
+    };
+    document.querySelectorAll('.sl').forEach(function (i) { i.onchange = function () { api('salarySet', { userId: i.getAttribute('data-u'), salary: i.value }).then(function () { toast('تم حفظ المرتب'); load(); }, fail); }; });
+    $('#ex').onclick = function () { var rows = [['الاسم', 'الكود', 'الفرع', 'المرتب', 'حضور', 'نصف يوم', 'إذن', 'غياب', 'تأخير', 'ساعات', 'خصم الأيام', 'غرامات', 'صافي المرتب']]; r.items.forEach(function (x) { rows.push([x.name, x.code, x.branch, x.salary, x.full, x.half, x.perm, x.absent, x.late, x.hours, x.deduction, x.fines, x.net]); }); dlCSV('المرتبات-' + month, rows); };
+  }, fail); }
+  $('#m').onchange = function () { month = this.value || month; load(); }; load();
+};
+
+window.addEventListener('load', start);
+</script>
+</body>
+</html>
