@@ -54,9 +54,9 @@
   {
    "id": "dream-market",
    "name": "دريم ماركت",
-   "title": "Saving Deals",
-   "valid_from": "2026-12-01",
-   "valid_to": "2026-12-16",
+   "title": "عروض الشتاء",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-19",
    "source": "ilofo.com (مجلة دريم ماركت)",
    "color": "#5e35b1",
    "pdf": "pdf/dream-market.pdf"
