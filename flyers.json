@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-15",
  "flyers": [
   {
    "id": "al-rayah-market",
@@ -110,16 +110,6 @@
    "source": "ilofo.com (مجلة هايبر وان)",
    "color": "#00838f",
    "pdf": "pdf/hyperone.pdf"
-  },
-  {
-   "id": "kazyon",
-   "name": "كازيون",
-   "title": "Price smashing",
-   "valid_from": "2026-12-10",
-   "valid_to": "2026-12-14",
-   "source": "ilofo.com (مجلة كازيون)",
-   "color": "#6a1b9a",
-   "pdf": "pdf/kazyon.pdf"
   },
   {
    "id": "kheir-zaman",
