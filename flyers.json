@@ -112,6 +112,16 @@
    "pdf": "pdf/hyperone.pdf"
   },
   {
+   "id": "kazyon",
+   "name": "كازيون",
+   "title": "عرض الثلاثاء",
+   "valid_from": "2026-12-15",
+   "valid_to": "2026-12-21",
+   "source": "ilofo.com (مجلة كازيون)",
+   "color": "#6a1b9a",
+   "pdf": "pdf/kazyon.pdf"
+  },
+  {
    "id": "kheir-zaman",
    "name": "خير زمان",
    "title": "عروض آخر السنة",
