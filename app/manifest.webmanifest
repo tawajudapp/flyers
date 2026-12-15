@@ -1,18 +1,21 @@
 {
-  "name": "تواجد Tawajud",
-  "short_name": "تواجد",
-  "description": "حضور وغياب المنسقين والمروجين بالموقع",
-  "lang": "ar",
-  "dir": "rtl",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#eef3f2",
-  "theme_color": "#0f766e",
-  "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
-  ]
+ "name": "تواجد Tawajud",
+ "short_name": "تواجد",
+ "description": "حضور وغياب المنسقين والمروجين بالموقع",
+ "lang": "ar",
+ "dir": "rtl",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#eef3f2",
+ "theme_color": "#0f766e",
+ "icons": [
+  { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+  { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+  { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+ ],
+ "shortcuts": [
+  { "name": "فروع السلاسل", "short_name": "الفروع", "url": "./branches.html", "description": "عناوين وإحداثيات فروع السوبر ماركت" }
+ ]
 }
