@@ -86,6 +86,7 @@ input:focus,select:focus,textarea:focus{outline:0;border-color:var(--p2)}
 .spin{text-align:center;padding:30px;color:var(--mut)}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .ck{display:flex;align-items:center;gap:8px;padding:8px 10px;border:1.5px solid var(--line);border-radius:12px;margin-bottom:6px;font-weight:600}.ck input{width:auto}
+.ovb{position:fixed;top:10px;left:12px;z-index:100001;background:#fff;color:#0f172a;border:1.5px solid #cbd5e1;border-radius:14px;padding:8px 14px;font-weight:700;font-size:14px;box-shadow:0 4px 14px rgba(0,0,0,.15);cursor:pointer}
 </style>
 </head>
 <body>
@@ -196,13 +197,37 @@ function loginProof() {
 function devInfo() { var u = navigator.userAgent, m = /\(([^)]+)\)/.exec(u); return (m ? m[1] : u).slice(0, 100); }
 function mins(ms) { var s = Math.max(0, Math.floor(ms / 1000)); return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); }
 function spin() { return '<div class="spin">جاري التحميل…</div>'; }
+var OVS = [], HIST_IGN = 0;
+function hpush() { try { history.pushState({ s: S.stack.length }, ''); } catch (e) {} }
 function ov(html, onClose) {
   var o = document.createElement('div'); o.className = 'ov';
   o.innerHTML = '<div class="sheet">' + html + '</div>';
   o.addEventListener('click', function (e) { if (e.target === o) close(); });
-  function close() { o.remove(); if (onClose) onClose(); }
-  o.close = close; document.body.appendChild(o); return o;
+  function close() {
+    if (o._closed) return;
+    o._closed = true;
+    o.remove();
+    var i = OVS.indexOf(o); if (i >= 0) OVS.splice(i, 1);
+    if (o._h) { o._h = false; HIST_IGN++; try { history.back(); } catch (e) {} }
+    if (onClose) onClose();
+  }
+  o.close = close;
+  o.closeNoHist = function () { o._h = false; close(); };
+  document.body.appendChild(o);
+  var b = document.createElement('button');
+  b.className = 'ovb'; b.type = 'button'; b.innerHTML = '→ رجوع'; b.title = 'رجوع بدون حفظ';
+  b.onclick = function () { close(); };
+  o.appendChild(b);
+  OVS.push(o); o._h = true; hpush();
+  return o;
 }
+window.addEventListener('popstate', function (e) {
+  if (HIST_IGN) { HIST_IGN--; return; }
+  if (OVS.length) { OVS[OVS.length - 1].closeNoHist(); return; }
+  var want = (e.state && typeof e.state.s === 'number') ? e.state.s : 0;
+  if (want < 0) want = 0;
+  if (S.stack.length > want) { S.stack.length = want; render(); }
+});
 function busy(btn, fn) { btn.disabled = true; return Promise.resolve().then(fn).then(function (r) { btn.disabled = false; return r; }, function (e) { btn.disabled = false; fail(e); }); }
 
 /* ---------- الصور ---------- */
@@ -307,19 +332,24 @@ function render() {
     return '<button class="' + (!top && S.tab === n[0] ? 'on' : '') + '" data-t="' + n[0] + '"><span>' + n[1] + '</span>' + n[2] + '</button>';
   }).join('') + '</div></div>';
   var app = $('#app'); app.innerHTML = '<div id="view"></div>' + nav;
-  app.querySelectorAll('.nav button').forEach(function (b) { b.onclick = function () { var t = b.getAttribute('data-t'); if (t === 'fab') { taskForm(); return; } S.stack = []; S.tab = t; render(); }; });
+  app.querySelectorAll('.nav button').forEach(function (b) { b.onclick = function () { var t = b.getAttribute('data-t'); if (t === 'fab') { taskForm(); return; } var n = S.stack.length; S.stack = []; S.tab = t; render(); if (n) { try { history.go(-n); } catch (e) {} } }; });
   var v = $('#view');
   if (top) return top.fn(v, top.arg);
   var map = isRep() ? { home: repHome, tasks: repTasks, leaves: repLeaves, acct: repAcct } : { home: supHome, att: supAtt, reps: supReps, more: supMore };
   (map[S.tab] || supHome)(v);
 }
-function push(fn, arg) { S.stack.push({ fn: fn, arg: arg }); render(); window.scrollTo(0, 0); }
-function pop() { S.stack.pop(); render(); }
+function push(fn, arg) { S.stack.push({ fn: fn, arg: arg }); render(); window.scrollTo(0, 0); hpush(); }
+function pop() { if (S.stack.length) { try { history.back(); return; } catch (e) {} } S.stack.pop(); render(); }
 function topbar(title, extra) { return '<div class="top"><button class="back" id="bk">→</button><h2>' + title + '</h2>' + (extra || '') + '</div>'; }
 function bindBack() { var b = $('#bk'); if (b) b.onclick = pop; }
 
 /* ============ المنسق/المروج ============ */
 var FLYERS_URL = 'https://tawajudapp.github.io/flyers/';
+function openBranchesPage() {
+  var inGas = (window.google && google.script && google.script.run) || /(^|\.)script\.google\.com$/.test(location.hostname) || /googleusercontent\.com$/.test(location.hostname);
+  var url = inGas ? 'https://tawajudapp.github.io/flyers/app/branches.html' : 'branches.html';
+  location.href = url;
+}
 function flyersScreen() {
   var o = ov('<div style="display:flex;align-items:center;gap:8px"><button class="btn o sm" id="fb">\u2039 \u0631\u062c\u0648\u0639</button><b style="flex:1;text-align:center">\u0645\u062c\u0644\u0627\u062a \u0627\u0644\u0639\u0631\u0648\u0636</b><a class="btn o sm" href="' + FLYERS_URL + '" target="_blank" rel="noopener">\u2197</a></div><div style="margin-top:8px;height:70vh;border-radius:12px;overflow:hidden;background:#fff;border:1px solid #e2e8f0"><iframe id="fi" src="' + FLYERS_URL + '" style="width:100%;height:100%;border:0"></iframe></div><div class="info" style="margin-top:8px">\u0644\u0648 \u0627\u0644\u0635\u0641\u062d\u0629 \u0645\u0634 \u0628\u062a\u0638\u0647\u0631\u060c \u0627\u0636\u063a\u0637 \u2197 \u062a\u0641\u062a\u062d \u0641\u064a \u0627\u0644\u0645\u062a\u0635\u0641\u062d.</div>');
   $('#fb', o).onclick = o.close;
@@ -621,7 +651,7 @@ function supHome(v) {
     if (p.docs) ch.push(['chip', '📄 ' + p.docs + ' مستند للمراجعة', 'reps']);
     if (p.flags) ch.push(['chip r', '⚠️ ' + p.flags + ' حالة مشتبه بها اليوم', 'fraud']);
     if (ch.length) h += '<div class="chips">' + ch.map(function (x) { return '<button class="' + x[0] + '" data-go="' + x[2] + '">' + x[1] + '</button>'; }).join('') + '</div>';
-    h += '<div class="grid"><button class="tile" id="fly"><div class="ic">📰</div>مجلات العروض<small>عروض السوبر ماركت</small></button><button class="tile" data-go="att"><div class="ic">🕘</div>سجل الحضور<small>تفاصيل كل منسق/مروج</small></button><button class="tile" data-go="tasks"><div class="ic">✅</div>المهام' + (p.tasks ? '<span class="badge">' + p.tasks + '</span>' : '') + '<small>تكليف ومتابعة</small></button><button class="tile" data-go="photos"><div class="ic">🖼️</div>الصور الميدانية<small>تقارير شهرية</small></button><button class="tile" data-go="violations"><div class="ic">⚖️</div>المخالفات<small>غرامات وإشعارات</small></button></div>';
+    h += '<div class="grid"><button class="tile" id="brs"><div class="ic">🏬</div>فروع السلاسل<small>عناوين ومواقع الفروع</small></button><button class="tile" id="fly"><div class="ic">📰</div>مجلات العروض<small>عروض السوبر ماركت</small></button><button class="tile" data-go="att"><div class="ic">🕘</div>سجل الحضور<small>تفاصيل كل منسق/مروج</small></button><button class="tile" data-go="tasks"><div class="ic">✅</div>المهام' + (p.tasks ? '<span class="badge">' + p.tasks + '</span>' : '') + '<small>تكليف ومتابعة</small></button><button class="tile" data-go="photos"><div class="ic">🖼️</div>الصور الميدانية<small>تقارير شهرية</small></button><button class="tile" data-go="violations"><div class="ic">⚖️</div>المخالفات<small>غرامات وإشعارات</small></button></div>';
     var inNow = d.rows.filter(function (r) { return r.status === 'in'; });
     h += '<h3>🟢 في الفرع الآن (' + inNow.length + ')</h3><div class="card">' + (inNow.length ? inNow.map(function (r) { return '<div class="li" data-r="' + r.id + '"><div class="av s">' + avh(r) + '</div><div class="m"><div class="t">' + esc(r.name) + '</div><div class="s">' + esc(r.branch) + ' · منذ ' + fT(r.inAt) + '</div></div>' + (r.late ? tag('متأخر', 'w') : '') + (r.flags.length ? '⚠️' : '') + '</div>'; }).join('') : '<div class="empty" style="padding:8px">لا أحد الآن</div>') + '</div>';
     var ab = d.rows.filter(function (r) { return r.status === 'absent'; });
@@ -631,6 +661,7 @@ function supHome(v) {
     $('#b').innerHTML = h;
     $('#b').querySelectorAll('[data-go]').forEach(function (b) { b.onclick = function () { goto(b.getAttribute('data-go')); }; });
     if ($('#fly')) $('#fly').onclick = function () { flyersScreen(); };
+    if ($('#brs')) $('#brs').onclick = function () { openBranchesPage(); };
     $('#b').querySelectorAll('[data-r]').forEach(function (b) { b.onclick = function () { attDetail(b.getAttribute('data-r'), todayStr()); }; });
   }, fail);
 }
@@ -754,12 +785,40 @@ function repForm(x, r) {
     groups.forEach(function (g) { if (chainNames.indexOf(g.chain) < 0) chainNames.push(g.chain); });
     BR.forEach(function (z) { if (z.chain && chainNames.indexOf(z.chain) < 0) chainNames.push(z.chain); });
     var sups = (r && r.sups && r.sups.length) ? '<label>المشرف المسؤول</label><select id="sp">' + r.sups.map(function (s) { return '<option value="' + s.id + '"' + ((x && x.supId === s.id) || (!x && s.id === S.user.id) ? ' selected' : '') + '>' + esc(s.name) + '</option>'; }).join('') + '</select>' : '';
-    var o = ov('<h3>' + (x ? 'تعديل منسق/مروج' : 'منسق/مروج جديد') + '</h3><label>الاسم</label><input id="n" value="' + esc(x ? x.name : '') + '"><div class="row2"><div><label>الكود</label><input id="c" dir="ltr" autocapitalize="none" value="' + esc(x ? x.code : '') + '"></div><div><label>الهاتف</label><input id="ph" dir="ltr" inputmode="tel" value="' + esc(x ? x.phone : '') + '"></div></div>' + sups + '<label>نوع المنسق/المروج</label><select id="ty"><option value="fixed"' + (x && x.type === 'fixed' ? ' selected' : '') + '>ثابت داخل فرع واحد</option><option value="mobile"' + (x && x.type === 'mobile' ? ' selected' : '') + '>متنقل بين أكثر من فرع</option></select><label>السلسلة</label><select id="chf"><option value="">كل السلاسل</option>' + chainNames.map(function (c) { return '<option value="' + esc(c) + '">' + esc(c) + '</option>'; }).join('') + '</select><div id="brs" style="margin-top:8px"></div><button class="btn o sm" id="addc" style="margin-top:8px">＋ إضافة فرع من قائمة السلاسل</button>' + (x ? '' : '<label>الرمز السري (اتركه فارغاً لتوليد رمز تلقائي)</label><input id="pn" inputmode="numeric" dir="ltr">') + '<br><button class="btn b" id="go">حفظ</button>');
+    var o = ov('<h3>' + (x ? 'تعديل منسق/مروج' : 'منسق/مروج جديد') + '</h3><label>الاسم</label><input id="n" value="' + esc(x ? x.name : '') + '"><div class="row2"><div><label>الكود</label><input id="c" dir="ltr" autocapitalize="none" value="' + esc(x ? x.code : '') + '"></div><div><label>الهاتف</label><input id="ph" dir="ltr" inputmode="tel" value="' + esc(x ? x.phone : '') + '"></div></div>' + sups + '<label>نوع المنسق/المروج</label><select id="ty"><option value="fixed"' + (x && x.type === 'fixed' ? ' selected' : '') + '>ثابت داخل فرع واحد</option><option value="mobile"' + (x && x.type === 'mobile' ? ' selected' : '') + '>متنقل بين أكثر من فرع</option></select><label>السلسلة</label><select id="chf"><option value="">كل السلاسل</option>' + chainNames.map(function (c) { return '<option value="' + esc(c) + '">' + esc(c) + '</option>'; }).join('') + '</select><div id="asg" style="margin-top:10px"></div><div id="brs" style="margin-top:8px"></div><button class="btn o sm" id="addc" style="margin-top:8px">＋ إضافة فرع من قائمة السلاسل</button>' + (x ? '' : '<label>الرمز السري (اتركه فارغاً لتوليد رمز تلقائي)</label><input id="pn" inputmode="numeric" dir="ltr">') + '<br><button class="btn b" id="go">حفظ</button>');
     function paint() {
       var f = $('#chf', o).value;
       var l = BR.filter(function (z) { return !f || z.chain === f; });
       $('#brs', o).innerHTML = l.length ? l.map(function (z) { return '<label class="ck"><input type="checkbox" value="' + z.id + '"' + (sel.indexOf(z.id) >= 0 ? ' checked' : '') + '>' + esc(z.name) + (z.lat === '' ? ' <small style="color:#b91c1c">⚠️ بلا موقع</small>' : '') + '</label>'; }).join('') : '<div class="info">لا توجد فروع لهذه السلسلة بعد. اضغط «إضافة فرع من قائمة السلاسل».</div>';
-      $('#brs', o).querySelectorAll('input').forEach(function (i) { i.onchange = function () { var k = sel.indexOf(this.value); if (this.checked && k < 0) sel.push(this.value); if (!this.checked && k >= 0) sel.splice(k, 1); }; });
+      $('#brs', o).querySelectorAll('input').forEach(function (i) { i.onchange = function () { var k = sel.indexOf(this.value); if (this.checked && k < 0) sel.push(this.value); if (!this.checked && k >= 0) sel.splice(k, 1); paintAsg(); }; });
+      paintAsg();
+    }
+    function nameOf(id) { var z = BR.filter(function (q) { return q.id === id; })[0]; return z ? z.name : id; }
+    function saveBranches(next, prev) {
+      var body = { id: x ? x.id : '', name: $('#n', o).value, code: $('#c', o).value, phone: $('#ph', o).value, type: $('#ty', o).value, branchIds: next, pin: $('#pn', o) ? $('#pn', o).value : '', supId: $('#sp', o) ? $('#sp', o).value : '' };
+      return api('repSave', body).then(function () {
+        sel = next.slice(); paint(); toast('تم حذف الفرع من المنسق');
+      }, function (e) { sel = prev.slice(); paint(); fail(e); });
+    }
+    function paintAsg() {
+      var box = $('#asg', o);
+      if (!box) return;
+      var h = '<label style="margin:0">الفروع المسندة (' + sel.length + ')</label>';
+      if (!sel.length) h += '<div class="info" style="margin-top:6px">لا يوجد فرع مسند. المنسق/المروج مش هيعرف يسجل حضور.</div>';
+      else h += '<div class="chips" style="flex-wrap:wrap;overflow:visible;margin-top:6px">' + sel.map(function (id) { return '<span class="chip" style="display:inline-flex;align-items:center;gap:8px">' + esc(nameOf(id)) + '<b data-rm="' + id + '" title="إزالة الفرع" style="cursor:pointer;background:#b91c1c;color:#fff;border-radius:50%;width:20px;height:20px;display:inline-flex;align-items:center;justify-content:center;font-size:13px">✕</b></span>'; }).join('') + '</div>';
+      box.innerHTML = h;
+      box.querySelectorAll('[data-rm]').forEach(function (b) {
+        b.onclick = function () {
+          var id = this.getAttribute('data-rm'), nm = nameOf(id);
+          var last = sel.length === 1;
+          var q = 'إزالة فرع «' + nm + '» من هذا المنسق/المروج؟' + (last ? '\n\nتنبيه: ده آخر فرع، وبعده مش هيقدر يسجل حضور لحد ما تضيف له فرع.' : '');
+          if (!confirm(q)) return;
+          var prev = sel.slice();
+          var next = sel.filter(function (z) { return z !== id; });
+          sel = next; paintAsg();
+          saveBranches(next, prev);
+        };
+      });
     }
     $('#chf', o).onchange = paint; paint();
     $('#addc', o).onclick = function () {
@@ -1340,4 +1399,4 @@ PAGES.salary = function (v) {
 window.addEventListener('load', start);
 </script>
 </body>
-</html>
+  </html>
