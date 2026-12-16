@@ -112,16 +112,6 @@
    "pdf": "pdf/kazyon.pdf"
   },
   {
-   "id": "metro",
-   "name": "مترو",
-   "title": "Winter Deals",
-   "valid_from": "2026-12-01",
-   "valid_to": "2026-12-15",
-   "source": "ilofo.com (مجلة مترو)",
-   "color": "#e65100",
-   "pdf": "pdf/metro.pdf"
-  },
-  {
    "id": "oscar",
    "name": "أوسكار",
    "title": "عروض التوفير",
