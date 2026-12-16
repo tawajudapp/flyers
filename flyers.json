@@ -94,9 +94,9 @@
   {
    "id": "hyperone",
    "name": "هايبر وان",
-   "title": "عروض الأيام الذهبية",
-   "valid_from": "2026-12-06",
-   "valid_to": "2026-12-16",
+   "title": "عروض الموبايل",
+   "valid_from": "2026-12-16",
+   "valid_to": "2026-12-25",
    "source": "ilofo.com (مجلة هايبر وان)",
    "color": "#00838f",
    "pdf": "pdf/hyperone.pdf"
