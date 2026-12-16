@@ -1,0 +1,20 @@
+{
+  "id": "supeco",
+  "name": "سوبيكو",
+  "title": "توفيرات آخر السنة",
+  "valid_from": "2026-12-16",
+  "valid_to": "2026-12-31",
+  "source": "ilofo.com (مجلة سوبيكو)",
+  "color": "#00695c",
+  "ilofo_catalog": "90215",
+  "images": [
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90215/cb7ec896e42289941797412329.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90215/ac7cf7c22523889f1797412330.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90215/c1f1129f47f7d1581797412331.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90215/08c608fc919a6c961797412332.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90215/5ef8f0ada45fa3e21797412333.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90215/11f6cf253d42b9ff1797412334.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90215/cf7b7daa1a35231b1797412335.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90215/61c3ff098039b6561797412336.jpg"
+  ]
+}
