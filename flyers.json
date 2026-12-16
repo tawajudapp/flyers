@@ -84,9 +84,9 @@
   {
    "id": "gomla-house",
    "name": "جملة هاوس",
-   "title": "تصفية آخر السنة",
-   "valid_from": "2026-12-08",
-   "valid_to": "2026-12-31",
+   "title": "عروض الشتاء",
+   "valid_from": "2026-12-16",
+   "valid_to": "2026-12-26",
    "source": "ilofo.com (مجلة جملة هاوس)",
    "color": "#795548",
    "pdf": "pdf/gomla-house.pdf"
