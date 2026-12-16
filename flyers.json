@@ -112,16 +112,6 @@
    "pdf": "pdf/kazyon.pdf"
   },
   {
-   "id": "oscar",
-   "name": "أوسكار",
-   "title": "عروض التوفير",
-   "valid_from": "2026-12-01",
-   "valid_to": "2026-12-15",
-   "source": "ilofo.com (مجلة أوسكار)",
-   "color": "#c62828",
-   "pdf": "pdf/oscar.pdf"
-  },
-  {
    "id": "panda",
    "name": "بندا",
    "title": "Saving Deals",
