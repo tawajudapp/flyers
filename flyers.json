@@ -112,16 +112,6 @@
    "pdf": "pdf/kazyon.pdf"
   },
   {
-   "id": "kheir-zaman",
-   "name": "خير زمان",
-   "title": "عروض آخر السنة",
-   "valid_from": "2026-12-01",
-   "valid_to": "2026-12-15",
-   "source": "ilofo.com (مجلة خير زمان)",
-   "color": "#00843d",
-   "pdf": "pdf/kheir-zaman.pdf"
-  },
-  {
    "id": "lulu",
    "name": "لولو",
    "title": "عروض الموسم",
