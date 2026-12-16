@@ -120,16 +120,6 @@
    "source": "ilofo.com (مجلة سبينس)",
    "color": "#2e7d32",
    "pdf": "pdf/spinneys.pdf"
-  },
-  {
-   "id": "supeco",
-   "name": "سوبيكو",
-   "title": "Saving Deals",
-   "valid_from": "2026-12-09",
-   "valid_to": "2026-12-15",
-   "source": "ilofo.com (مجلة سوبيكو)",
-   "color": "#00695c",
-   "pdf": "pdf/supeco.pdf"
   }
  ]
 }
