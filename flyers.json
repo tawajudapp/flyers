@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "flyers": [
   {
    "id": "al-morshedy",
@@ -45,8 +45,8 @@
    "id": "bim",
    "name": "بيم",
    "title": "عروض الأسبوع",
-   "valid_from": "2026-12-10",
-   "valid_to": "2026-12-16",
+   "valid_from": "2026-12-17",
+   "valid_to": "2026-12-23",
    "source": "ilofo.com (مجلة بيم)",
    "color": "#1565c0",
    "pdf": "pdf/bim.pdf"
