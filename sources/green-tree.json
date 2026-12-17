@@ -1,0 +1,28 @@
+{
+  "id": "green-tree",
+  "name": "جرين تري",
+  "title": "أفضل عروض آخر السنة",
+  "valid_from": "2026-12-17",
+  "valid_to": "2026-12-20",
+  "source": "ilofo.com (مجلة جرين تري)",
+  "color": "#2e7d32",
+  "ilofo_catalog": "90311",
+  "images": [
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90311/089b54ced1f4c1a81797441687.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90311/bc9829991ef4bcd31797441688.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90311/ab7e0de53de5cb811797441689.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90311/f956a2d775aa0c901797441690.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90311/7e8ac638b37857a81797441691.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90311/dcf64c367958619e1797441692.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90311/731b3a076dcba1171797441693.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90311/58caf2a4b4c3a91d1797441694.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90311/b21a0cb539b9857d1797441695.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90311/7f0dff6e6f5497081797441696.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90311/ad335c96ee352bb91797441697.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90311/82f204a54a317b751797441698.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90311/3946fb263bc4c9a21797441699.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90311/d2b2de1eb0a918721797441700.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90311/50d41b71131b60ee1797441701.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90311/d8a665404d389aff1797441702.jpg"
+  ]
+}
