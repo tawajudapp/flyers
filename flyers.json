@@ -102,6 +102,16 @@
    "pdf": "pdf/gomla-house.pdf"
   },
   {
+   "id": "green-tree",
+   "name": "جرين تري",
+   "title": "أفضل عروض آخر السنة",
+   "valid_from": "2026-12-17",
+   "valid_to": "2026-12-20",
+   "source": "ilofo.com (مجلة جرين تري)",
+   "color": "#2e7d32",
+   "pdf": "pdf/green-tree.pdf"
+  },
+  {
    "id": "hyperone",
    "name": "هايبر وان",
    "title": "عروض الموبايل",
