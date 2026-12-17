@@ -1,0 +1,23 @@
+{
+  "id": "lulu",
+  "name": "لولو",
+  "title": "ميجا أوفر",
+  "valid_from": "2026-12-16",
+  "valid_to": "2026-12-22",
+  "source": "ilofo.com (مجلة لولو)",
+  "color": "#455a64",
+  "ilofo_catalog": "90330",
+  "images": [
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90330/pdf-6729dce5289db2c27e289974bf63158d1e30ef2187260e48343a0bec47093641-0.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90330/pdf-6729dce5289db2c27e289974bf63158d1e30ef2187260e48343a0bec47093641-1.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90330/pdf-6729dce5289db2c27e289974bf63158d1e30ef2187260e48343a0bec47093641-2.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90330/pdf-6729dce5289db2c27e289974bf63158d1e30ef2187260e48343a0bec47093641-3.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90330/pdf-6729dce5289db2c27e289974bf63158d1e30ef2187260e48343a0bec47093641-4.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90330/pdf-6729dce5289db2c27e289974bf63158d1e30ef2187260e48343a0bec47093641-5.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90330/pdf-6729dce5289db2c27e289974bf63158d1e30ef2187260e48343a0bec47093641-6.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90330/pdf-6729dce5289db2c27e289974bf63158d1e30ef2187260e48343a0bec47093641-7.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90330/pdf-6729dce5289db2c27e289974bf63158d1e30ef2187260e48343a0bec47093641-8.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90330/pdf-6729dce5289db2c27e289974bf63158d1e30ef2187260e48343a0bec47093641-9.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90330/pdf-6729dce5289db2c27e289974bf63158d1e30ef2187260e48343a0bec47093641-10.jpg"
+  ]
+}
