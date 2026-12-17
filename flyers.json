@@ -132,6 +132,16 @@
    "pdf": "pdf/kheir-zaman.pdf"
   },
   {
+   "id": "lulu",
+   "name": "لولو",
+   "title": "ميجا أوفر",
+   "valid_from": "2026-12-16",
+   "valid_to": "2026-12-22",
+   "source": "ilofo.com (مجلة لولو)",
+   "color": "#455a64",
+   "pdf": "pdf/lulu.pdf"
+  },
+  {
    "id": "metro",
    "name": "مترو",
    "title": "عروض ديسمبر",
