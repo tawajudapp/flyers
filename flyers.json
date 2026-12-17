@@ -72,16 +72,6 @@
    "pdf": "pdf/dream-market.pdf"
   },
   {
-   "id": "el-mahlawy",
-   "name": "المحلاوي ستورز",
-   "title": "عروض العام الجديد",
-   "valid_from": "2026-12-10",
-   "valid_to": "2026-12-16",
-   "source": "ilofo.com (مجلة المحلاوي)",
-   "color": "#880e4f",
-   "pdf": "pdf/el-mahlawy.pdf"
-  },
-  {
    "id": "fathalla-market",
    "name": "فتح الله",
    "title": "عروض ديسمبر",
