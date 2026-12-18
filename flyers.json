@@ -44,9 +44,9 @@
   {
    "id": "awlad-ragab",
    "name": "أولاد رجب",
-   "title": "عروض الكريسماس",
-   "valid_from": "2026-12-10",
-   "valid_to": "2026-12-23",
+   "title": "عروض نهاية الأسبوع",
+   "valid_from": "2026-12-17",
+   "valid_to": "2026-12-19",
    "source": "ilofo.com (مجلة أولاد رجب)",
    "color": "#2e7d32",
    "pdf": "pdf/awlad-ragab.pdf"
