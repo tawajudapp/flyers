@@ -54,9 +54,9 @@
   {
    "id": "bim",
    "name": "بيم",
-   "title": "عروض الأسبوع",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-23",
+   "title": "عرض نهاية الأسبوع",
+   "valid_from": "2026-12-18",
+   "valid_to": "2026-12-20",
    "source": "ilofo.com (مجلة بيم)",
    "color": "#1565c0",
    "pdf": "pdf/bim.pdf"
