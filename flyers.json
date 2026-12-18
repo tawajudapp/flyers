@@ -122,6 +122,16 @@
    "pdf": "pdf/green-tree.pdf"
   },
   {
+   "id": "hyper-mousa",
+   "name": "هايبر موسى",
+   "title": "عروض نهاية الأسبوع",
+   "valid_from": "2026-12-17",
+   "valid_to": "2026-12-19",
+   "source": "ilofo.com (مجلة هايبر موسى)",
+   "color": "#1a237e",
+   "pdf": "pdf/hyper-mousa.pdf"
+  },
+  {
    "id": "hyperone",
    "name": "هايبر وان",
    "title": "عروض الموبايل",
