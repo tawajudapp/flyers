@@ -92,6 +92,16 @@
    "pdf": "pdf/fathalla-market.pdf"
   },
   {
+   "id": "galhom-market",
+   "name": "جالهم",
+   "title": "عروض الكريسماس",
+   "valid_from": "2026-12-18",
+   "valid_to": "2027-01-07",
+   "source": "ilofo.com (مجلة جالهم)",
+   "color": "#546e7a",
+   "pdf": "pdf/galhom-market.pdf"
+  },
+  {
    "id": "gomla-house",
    "name": "جملة هاوس",
    "title": "عروض الشتاء",
