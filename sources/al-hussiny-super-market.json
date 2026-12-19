@@ -1,0 +1,13 @@
+{
+  "id": "al-hussiny-super-market",
+  "name": "الحسيني سوبر ماركت",
+  "title": "عروض الخضار والفاكهة",
+  "valid_from": "2026-12-18",
+  "valid_to": "2026-12-19",
+  "source": "ilofo.com (مجلة الحسيني)",
+  "color": "#c2185b",
+  "ilofo_catalog": "90496",
+  "images": [
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90496/e6220c7b3c3e78c51797637917.jpg"
+  ]
+}
