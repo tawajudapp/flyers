@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "flyers": [
+  {
+   "id": "al-hussiny-super-market",
+   "name": "الحسيني سوبر ماركت",
+   "title": "عروض الخضار والفاكهة",
+   "valid_from": "2026-12-18",
+   "valid_to": "2026-12-19",
+   "source": "ilofo.com (مجلة الحسيني)",
+   "color": "#c2185b",
+   "pdf": "pdf/al-hussiny-super-market.pdf"
+  },
   {
    "id": "al-kawas-markets",
    "name": "القواس",
