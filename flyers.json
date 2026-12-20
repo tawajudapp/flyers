@@ -124,9 +124,9 @@
   {
    "id": "gomla-house",
    "name": "جملة هاوس",
-   "title": "عروض نهاية الأسبوع",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-19",
+   "title": "عروض الشتاء",
+   "valid_from": "2026-12-16",
+   "valid_to": "2026-12-26",
    "source": "ilofo.com (مجلة جملة هاوس)",
    "color": "#795548",
    "pdf": "pdf/gomla-house.pdf"
