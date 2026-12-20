@@ -62,16 +62,6 @@
    "pdf": "pdf/carrefour.pdf"
   },
   {
-   "id": "exception-market",
-   "name": "إكسبشن ماركت",
-   "title": "عروض نهاية الأسبوع",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-19",
-   "source": "ilofo.com (مجلة إكسبشن ماركت)",
-   "color": "#01579b",
-   "pdf": "pdf/exception-market.pdf"
-  },
-  {
    "id": "fathalla-market",
    "name": "فتح الله",
    "title": "عروض ديسمبر",
