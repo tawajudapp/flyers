@@ -164,9 +164,9 @@
   {
    "id": "spinneys",
    "name": "سبينس",
-   "title": "عروض مرحبا بالشتاء",
-   "valid_from": "2026-12-03",
-   "valid_to": "2026-12-20",
+   "title": "عرض الأسبوع الإضافي",
+   "valid_from": "2026-12-16",
+   "valid_to": "2026-12-22",
    "source": "ilofo.com (مجلة سبينس)",
    "color": "#2e7d32",
    "pdf": "pdf/spinneys.pdf"
