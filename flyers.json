@@ -22,16 +22,6 @@
    "pdf": "pdf/al-rayah-market.pdf"
   },
   {
-   "id": "arafa-market",
-   "name": "عرفة ماركت",
-   "title": "عروض آخر السنة",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-20",
-   "source": "ilofo.com (مجلة عرفة ماركت)",
-   "color": "#ad1457",
-   "pdf": "pdf/arafa-market.pdf"
-  },
-  {
    "id": "awlad-ragab",
    "name": "أولاد رجب",
    "title": "عروض الكريسماس",
