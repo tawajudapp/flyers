@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "flyers": [
   {
    "id": "al-morshedy",
@@ -90,16 +90,6 @@
    "source": "ilofo.com (مجلة هايبر وان)",
    "color": "#00838f",
    "pdf": "pdf/hyperone.pdf"
-  },
-  {
-   "id": "kazyon",
-   "name": "كازيون",
-   "title": "Price smashing",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-21",
-   "source": "ilofo.com (مجلة كازيون)",
-   "color": "#6a1b9a",
-   "pdf": "pdf/kazyon.pdf"
   },
   {
    "id": "kheir-zaman",
