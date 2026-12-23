@@ -2,16 +2,6 @@
  "updated": "2026-12-23",
  "flyers": [
   {
-   "id": "al-morshedy",
-   "name": "المرشدي",
-   "title": "عروض المنزل",
-   "valid_from": "2026-12-16",
-   "valid_to": "2026-12-22",
-   "source": "ilofo.com (مجلة المرشدي)",
-   "color": "#33691e",
-   "pdf": "pdf/al-morshedy.pdf"
-  },
-  {
    "id": "al-rayah-market",
    "name": "الراية",
    "title": "عروض مرحبا بالشتاء",
