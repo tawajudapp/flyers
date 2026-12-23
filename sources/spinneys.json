@@ -1,17 +1,14 @@
 {
   "id": "spinneys",
   "name": "سبينس",
-  "title": "عرض الأسبوع الإضافي",
+  "title": "عروض الافتتاح - الدقي",
   "valid_from": "2026-12-16",
-  "valid_to": "2026-12-22",
+  "valid_to": "2026-12-25",
   "source": "ilofo.com (مجلة سبينس)",
   "color": "#2e7d32",
-  "ilofo_catalog": "90285",
+  "ilofo_catalog": "90225",
   "images": [
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90285/599cc3fba51d1c191797437958.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90285/477d05174b06fe321797437959.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90285/ad5a39277138f0b01797437960.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90285/4d90c3981c3ba2e71797437961.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90285/013fb184341e7f761797437962.jpg"
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90225/adef79a8f624cf191797414108.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90225/058c2b1f70b3111e1797414109.jpg"
   ]
 }
