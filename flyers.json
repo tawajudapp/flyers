@@ -24,8 +24,8 @@
   {
    "id": "carrefour",
    "name": "كارفور",
-   "title": "أسعار المشاركة",
-   "valid_from": "2026-12-01",
+   "title": "عروض آخر السنة",
+   "valid_from": "2026-12-23",
    "valid_to": "2026-12-31",
    "source": "ilofo.com (مجلة كارفور)",
    "color": "#0e4da1",
