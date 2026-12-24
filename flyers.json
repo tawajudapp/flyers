@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "flyers": [
   {
    "id": "al-rayah-market",
@@ -24,9 +24,9 @@
   {
    "id": "bim",
    "name": "بيم",
-   "title": "عروض الأسبوع",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-23",
+   "title": "عرض نهاية الأسبوع",
+   "valid_from": "2026-12-24",
+   "valid_to": "2026-12-26",
    "source": "ilofo.com (مجلة بيم)",
    "color": "#1565c0",
    "pdf": "pdf/bim.pdf"
