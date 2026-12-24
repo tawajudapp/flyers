@@ -32,6 +32,16 @@
    "pdf": "pdf/carrefour.pdf"
   },
   {
+   "id": "exception-market",
+   "name": "إكسبشن ماركت",
+   "title": "عروض الذكرى",
+   "valid_from": "2026-12-24",
+   "valid_to": "2027-01-07",
+   "source": "ilofo.com (مجلة إكسبشن ماركت)",
+   "color": "#01579b",
+   "pdf": "pdf/exception-market.pdf"
+  },
+  {
    "id": "fathalla-market",
    "name": "فتح الله",
    "title": "عروض ديسمبر",
