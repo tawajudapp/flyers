@@ -1,15 +1,15 @@
 {
   "id": "bim",
   "name": "بيم",
-  "title": "عروض الأسبوع",
-  "valid_from": "2026-12-17",
-  "valid_to": "2026-12-23",
+  "title": "عرض نهاية الأسبوع",
+  "valid_from": "2026-12-24",
+  "valid_to": "2026-12-26",
   "source": "ilofo.com (مجلة بيم)",
   "color": "#1565c0",
-  "ilofo_catalog": "90200",
+  "ilofo_catalog": "90768",
   "images": [
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90200/4dedbcf61c8093f01797410552.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90200/cbe6c4a0249ebef11797410553.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90200/8e51a575562e8d371797410554.jpg"
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90768/86e2cb0b86b9c62a1798093361.webp",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90768/35f477591875fc541798093362.webp",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90768/5549cf57023593591798093364.webp"
   ]
 }
