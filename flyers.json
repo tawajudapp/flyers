@@ -82,6 +82,16 @@
    "pdf": "pdf/gomla-market.pdf"
   },
   {
+   "id": "green-tree",
+   "name": "جرين تري",
+   "title": "عروض العام الجديد - سوهاج",
+   "valid_from": "2026-12-24",
+   "valid_to": "2027-01-09",
+   "source": "ilofo.com (مجلة جرين تري)",
+   "color": "#2e7d32",
+   "pdf": "pdf/green-tree.pdf"
+  },
+  {
    "id": "hyperone",
    "name": "هايبر وان",
    "title": "عروض الموبايل",
