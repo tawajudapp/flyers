@@ -1,0 +1,25 @@
+{
+  "id": "oscar",
+  "name": "أوسكار",
+  "title": "عروض نهاية الأسبوع",
+  "valid_from": "2026-12-24",
+  "valid_to": "2026-12-26",
+  "source": "ilofo.com (مجلة أوسكار)",
+  "color": "#c62828",
+  "ilofo_catalog": "90851",
+  "images": [
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90851/9c6d60855ca876591798130792.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90851/c896d8b0db4e79ff1798130793.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90851/0441eebb02a643621798130794.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90851/beb94870bdab36181798130796.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90851/6b7031c115c5a2c21798130797.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90851/a3d3dca4b7f5f1421798130798.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90851/4c035a1446d3d6961798130798.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90851/342404f3c7f3cc101798130800.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90851/69ece7ab526331aa1798130801.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90851/f095dc13561238131798130802.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90851/7ea99c73137be9241798130803.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90851/afa31780ebbe950f1798130804.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90851/d2cc257006042ba01798130805.jpg"
+  ]
+}
