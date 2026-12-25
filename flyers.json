@@ -74,9 +74,9 @@
   {
    "id": "fathalla-market",
    "name": "فتح الله",
-   "title": "عروض ديسمبر",
-   "valid_from": "2026-12-15",
-   "valid_to": "2026-12-31",
+   "title": "عروض الـ 100 جنيه",
+   "valid_from": "2026-12-25",
+   "valid_to": "2027-01-24",
    "source": "ilofo.com (مجلة فتح الله)",
    "color": "#b71c1c",
    "pdf": "pdf/fathalla-market.pdf"
