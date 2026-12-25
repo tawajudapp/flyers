@@ -44,9 +44,9 @@
   {
    "id": "carrefour",
    "name": "كارفور",
-   "title": "عروض آخر السنة",
-   "valid_from": "2026-12-23",
-   "valid_to": "2026-12-31",
+   "title": "عروض نهاية الأسبوع",
+   "valid_from": "2026-12-24",
+   "valid_to": "2026-12-27",
    "source": "ilofo.com (مجلة كارفور)",
    "color": "#0e4da1",
    "pdf": "pdf/carrefour.pdf"
