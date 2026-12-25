@@ -2,14 +2,12 @@
   "id": "bim",
   "name": "بيم",
   "title": "عرض نهاية الأسبوع",
-  "valid_from": "2026-12-24",
+  "valid_from": "2026-12-25",
   "valid_to": "2026-12-26",
   "source": "ilofo.com (مجلة بيم)",
   "color": "#1565c0",
-  "ilofo_catalog": "90768",
+  "ilofo_catalog": "90934",
   "images": [
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90768/86e2cb0b86b9c62a1798093361.webp",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90768/35f477591875fc541798093362.webp",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90768/5549cf57023593591798093364.webp"
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90934/cb342b922c30cc231798150682.jpg"
   ]
 }
