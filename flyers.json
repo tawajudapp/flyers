@@ -2,6 +2,16 @@
  "updated": "2026-12-25",
  "flyers": [
   {
+   "id": "al-kawas-markets",
+   "name": "القواس",
+   "title": "عروض وخصومات",
+   "valid_from": "2026-12-24",
+   "valid_to": "2026-12-31",
+   "source": "ilofo.com (مجلة القواس)",
+   "color": "#8e24aa",
+   "pdf": "pdf/al-kawas-markets.pdf"
+  },
+  {
    "id": "al-rayah-market",
    "name": "الراية",
    "title": "عرض نهاية الأسبوع",
