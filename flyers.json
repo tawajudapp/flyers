@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "flyers": [
   {
    "id": "al-rayah-market",
@@ -140,6 +140,16 @@
    "source": "ilofo.com (مجلة مترو)",
    "color": "#ef6c00",
    "pdf": "pdf/metro.pdf"
+  },
+  {
+   "id": "oscar",
+   "name": "أوسكار",
+   "title": "عروض نهاية الأسبوع",
+   "valid_from": "2026-12-24",
+   "valid_to": "2026-12-26",
+   "source": "ilofo.com (مجلة أوسكار)",
+   "color": "#c62828",
+   "pdf": "pdf/oscar.pdf"
   },
   {
    "id": "panda",
