@@ -1,24 +1,16 @@
 {
   "id": "fathalla-market",
   "name": "فتح الله",
-  "title": "عروض الـ 100 جنيه",
-  "valid_from": "2026-12-25",
-  "valid_to": "2027-01-24",
+  "title": "مهرجان السعادة",
+  "valid_from": "2026-12-26",
+  "valid_to": "2027-01-04",
   "source": "ilofo.com (مجلة فتح الله)",
   "color": "#b71c1c",
-  "ilofo_catalog": "90946",
+  "ilofo_catalog": "91091",
   "images": [
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90946/2846108d61ded7131798153066.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90946/465335b8f592440f1798153067.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90946/2e9d6b8f27fc04031798153068.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90946/6e59cdc63144f17d1798153069.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90946/132d65150e8036551798153070.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90946/2de102b033586e421798153071.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90946/daddcb17d37044a01798153072.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90946/310a6aa040b4dc641798153074.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90946/e0975830d20773ab1798153075.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90946/799424772355b6331798153076.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90946/4196f9f578f74a581798153077.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90946/528d29fda97cf2201798153078.jpg"
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91091/28079f1010baa58d1798299377.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91091/d2402fa50df16b4e1798299379.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91091/ac1571647ae52a0f1798299380.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91091/ab76d37dd10522ca1798299381.jpg"
   ]
 }
