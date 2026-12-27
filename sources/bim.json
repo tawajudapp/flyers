@@ -1,13 +1,15 @@
 {
   "id": "bim",
   "name": "بيم",
-  "title": "عرض نهاية الأسبوع",
-  "valid_from": "2026-12-25",
-  "valid_to": "2026-12-26",
+  "title": "عروض الأجهزة والأدوات المنزلية",
+  "valid_from": "2026-12-24",
+  "valid_to": "2026-12-30",
   "source": "ilofo.com (مجلة بيم)",
   "color": "#1565c0",
-  "ilofo_catalog": "90934",
+  "ilofo_catalog": "90822",
   "images": [
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90934/cb342b922c30cc231798150682.jpg"
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90822/8ec4620bf35b318e1798124039.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90822/774a154983d4a63d1798124040.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90822/bec27895af3bda0c1798124042.jpg"
   ]
 }
