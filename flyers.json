@@ -94,9 +94,9 @@
   {
    "id": "gomla-house",
    "name": "جملة هاوس",
-   "title": "عروض نهاية الأسبوع",
-   "valid_from": "2026-12-24",
-   "valid_to": "2026-12-26",
+   "title": "مهرجان الشوكولاتة",
+   "valid_from": "2026-12-25",
+   "valid_to": "2027-01-07",
    "source": "ilofo.com (مجلة جملة هاوس)",
    "color": "#795548",
    "pdf": "pdf/gomla-house.pdf"
