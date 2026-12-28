@@ -1,16 +1,16 @@
 {
   "id": "kazyon",
   "name": "كازيون",
-  "title": "Price smashing",
-  "valid_from": "2026-12-24",
-  "valid_to": "2026-12-28",
+  "title": "عروض السناكس",
+  "valid_from": "2026-12-28",
+  "valid_to": "2026-12-31",
   "source": "ilofo.com (مجلة كازيون)",
   "color": "#6a1b9a",
-  "ilofo_catalog": "90764",
+  "ilofo_catalog": "91195",
   "images": [
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90764/e0384b6e5a3912c71798093192.webp",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90764/bad3503313e00c1f1798093193.webp",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90764/a7cefafc463114b81798093194.webp",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90764/e729b81defd000801798093195.webp"
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91195/8af27a190a1a626e1798446948.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91195/44428895a4a1e1491798446949.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91195/900e944804ebfbf21798446951.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91195/654edeff689f1eb51798446953.jpg"
   ]
 }
