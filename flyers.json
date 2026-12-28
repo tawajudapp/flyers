@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "flyers": [
   {
    "id": "al-kawas-markets",
@@ -45,8 +45,8 @@
    "id": "carrefour",
    "name": "كارفور",
    "title": "عروض الافتتاح",
-   "valid_from": "2026-12-27",
-   "valid_to": "2027-01-02",
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-03",
    "source": "ilofo.com (مجلة كارفور)",
    "color": "#0e4da1",
    "pdf": "pdf/carrefour.pdf"
