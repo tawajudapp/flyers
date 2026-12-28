@@ -34,9 +34,9 @@
   {
    "id": "bim",
    "name": "بيم",
-   "title": "عروض الأجهزة والأدوات المنزلية",
-   "valid_from": "2026-12-24",
-   "valid_to": "2026-12-30",
+   "title": "عروض الأسبوع",
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-03",
    "source": "ilofo.com (مجلة بيم)",
    "color": "#1565c0",
    "pdf": "pdf/bim.pdf"
