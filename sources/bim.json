@@ -1,15 +1,22 @@
 {
   "id": "bim",
   "name": "بيم",
-  "title": "عروض الأجهزة والأدوات المنزلية",
-  "valid_from": "2026-12-24",
-  "valid_to": "2026-12-30",
+  "title": "عروض الأسبوع",
+  "valid_from": "2026-12-28",
+  "valid_to": "2027-01-03",
   "source": "ilofo.com (مجلة بيم)",
   "color": "#1565c0",
-  "ilofo_catalog": "90822",
+  "ilofo_catalog": "91196",
   "images": [
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90822/8ec4620bf35b318e1798124039.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90822/774a154983d4a63d1798124040.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90822/bec27895af3bda0c1798124042.jpg"
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91196/36febc709f85101c1798447030.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91196/6cd16c265b9f81d81798447031.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91196/e336e41c1096e6fd1798447033.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91196/e84dccb09e92a8fb1798447035.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91196/9f049c775eb1c7391798447036.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91196/8259fde527ccd4261798447038.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91196/f557134ab23c40ff1798447040.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91196/78fb382369bc922c1798447041.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91196/a181c604e8575dd21798447043.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91196/abd4214706879c001798447044.jpg"
   ]
 }
