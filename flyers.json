@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "flyers": [
   {
    "id": "al-kawas-markets",
@@ -124,9 +124,9 @@
   {
    "id": "kazyon",
    "name": "كازيون",
-   "title": "عروض السناكس",
-   "valid_from": "2026-12-28",
-   "valid_to": "2026-12-31",
+   "title": "عروض الثلاثاء",
+   "valid_from": "2026-12-29",
+   "valid_to": "2027-01-04",
    "source": "ilofo.com (مجلة كازيون)",
    "color": "#6a1b9a",
    "pdf": "pdf/kazyon.pdf"
