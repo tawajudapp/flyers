@@ -1,16 +1,16 @@
 {
   "id": "panda",
   "name": "بندا",
-  "title": "مهرجان الشوكولاتة",
-  "valid_from": "2026-12-27",
-  "valid_to": "2027-02-05",
+  "title": "مهرجان اللحوم",
+  "valid_from": "2026-12-28",
+  "valid_to": "2027-01-05",
   "source": "ilofo.com (مجلة بندا)",
   "color": "#ad1457",
-  "ilofo_catalog": "91119",
+  "ilofo_catalog": "91364",
   "images": [
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91119/2980c1d79a9dfe851798331053.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91119/f3add073e1855d6a1798331055.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91119/9a99daa9f7033b531798331057.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91119/918f6a0c171459161798331058.jpg"
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91364/c5300a354bc419bb1798591082.webp",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91364/0e41e1b7caf572b81798591083.webp",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91364/a8706548690d2da01798591084.webp",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91364/c6d79bfc428290de1798591085.webp"
   ]
 }
