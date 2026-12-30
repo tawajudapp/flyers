@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "flyers": [
   {
    "id": "al-kawas-markets",
@@ -170,6 +170,16 @@
    "source": "ilofo.com (مجلة بندا)",
    "color": "#ad1457",
    "pdf": "pdf/panda.pdf"
+  },
+  {
+   "id": "seoudi",
+   "name": "سعودي",
+   "title": "عروض العام الجديد",
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-09",
+   "source": "ilofo.com (مجلة سعودي)",
+   "color": "#bf360c",
+   "pdf": "pdf/seoudi.pdf"
   },
   {
    "id": "spinneys",
