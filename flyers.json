@@ -52,6 +52,16 @@
    "pdf": "pdf/carrefour.pdf"
   },
   {
+   "id": "dream-market",
+   "name": "دريم ماركت",
+   "title": "عروض العام الجديد",
+   "valid_from": "2026-12-29",
+   "valid_to": "2027-01-13",
+   "source": "ilofo.com (مجلة دريم ماركت)",
+   "color": "#5e35b1",
+   "pdf": "pdf/dream-market.pdf"
+  },
+  {
    "id": "el-mahlawy",
    "name": "المحلاوي ستورز",
    "title": "عروض آخر ديسمبر",
