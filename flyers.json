@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "flyers": [
   {
    "id": "al-kawas-markets",
@@ -144,8 +144,8 @@
   {
    "id": "kazyon",
    "name": "كازيون",
-   "title": "عروض الثلاثاء",
-   "valid_from": "2026-12-29",
+   "title": "Price smashing",
+   "valid_from": "2026-12-31",
    "valid_to": "2027-01-04",
    "source": "ilofo.com (مجلة كازيون)",
    "color": "#6a1b9a",
