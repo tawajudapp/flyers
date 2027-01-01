@@ -162,16 +162,6 @@
    "pdf": "pdf/lulu.pdf"
   },
   {
-   "id": "metro",
-   "name": "مترو",
-   "title": "عروض ديسمبر",
-   "valid_from": "2026-12-16",
-   "valid_to": "2026-12-31",
-   "source": "ilofo.com (مجلة مترو)",
-   "color": "#ef6c00",
-   "pdf": "pdf/metro.pdf"
-  },
-  {
    "id": "panda",
    "name": "بندا",
    "title": "مهرجان اللحوم",
