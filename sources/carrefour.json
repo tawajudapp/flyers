@@ -1,16 +1,18 @@
 {
   "id": "carrefour",
   "name": "كارفور",
-  "title": "عروض الافتتاح",
-  "valid_from": "2026-12-28",
-  "valid_to": "2027-01-03",
+  "title": "أسعار الشير",
+  "valid_from": "2027-01-01",
+  "valid_to": "2027-01-31",
   "source": "ilofo.com (مجلة كارفور)",
   "color": "#0e4da1",
-  "ilofo_catalog": "90973",
+  "ilofo_catalog": "91579",
   "images": [
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90973/0628de84e0c27b721798157053.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90973/339c2909f7d1e12a1798157054.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90973/c7da4b4ded8434a11798157056.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/90973/96130bacd364f4761798157057.jpg"
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91579/ce615935fe04ce221798770181.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91579/11d8e62465828e9c1798770183.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91579/a2789122aae07c3d1798770185.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91579/6409f15a672c3da11798770187.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91579/1180795a60241a841798770189.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91579/4ae96942f3aa32321798770191.jpg"
   ]
 }
