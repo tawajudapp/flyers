@@ -24,9 +24,9 @@
   {
    "id": "awlad-ragab",
    "name": "أولاد رجب",
-   "title": "عروض العام الجديد",
-   "valid_from": "2026-12-24",
-   "valid_to": "2027-01-10",
+   "title": "عروض الويك إند",
+   "valid_from": "2026-12-31",
+   "valid_to": "2027-01-02",
    "source": "ilofo.com (مجلة أولاد رجب)",
    "color": "#2e7d32",
    "pdf": "pdf/awlad-ragab.pdf"
