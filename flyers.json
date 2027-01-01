@@ -142,16 +142,6 @@
    "pdf": "pdf/kazyon.pdf"
   },
   {
-   "id": "kheir-zaman",
-   "name": "خير زمان",
-   "title": "عروض العام الجديد",
-   "valid_from": "2026-12-16",
-   "valid_to": "2026-12-31",
-   "source": "ilofo.com (مجلة خير زمان)",
-   "color": "#2e7d32",
-   "pdf": "pdf/kheir-zaman.pdf"
-  },
-  {
    "id": "lulu",
    "name": "لولو",
    "title": "عروض استقبال رمضان",
