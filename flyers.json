@@ -204,9 +204,9 @@
   {
    "id": "supeco",
    "name": "سوبيكو",
-   "title": "سوبر سيفر",
-   "valid_from": "2026-12-25",
-   "valid_to": "2026-12-31",
+   "title": "عروض الويك إند",
+   "valid_from": "2026-12-31",
+   "valid_to": "2027-01-03",
    "source": "ilofo.com (مجلة سوبيكو)",
    "color": "#00695c",
    "pdf": "pdf/supeco.pdf"
