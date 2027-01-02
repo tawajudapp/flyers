@@ -1,16 +1,18 @@
 {
   "id": "fathalla-market",
   "name": "فتح الله",
-  "title": "مهرجان السعادة",
-  "valid_from": "2026-12-26",
-  "valid_to": "2027-01-04",
+  "title": "عروض الكريسماس",
+  "valid_from": "2026-12-31",
+  "valid_to": "2027-01-08",
   "source": "ilofo.com (مجلة فتح الله)",
   "color": "#b71c1c",
-  "ilofo_catalog": "91091",
+  "ilofo_catalog": "91619",
   "images": [
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91091/28079f1010baa58d1798299377.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91091/d2402fa50df16b4e1798299379.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91091/ac1571647ae52a0f1798299380.jpg",
-    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91091/ab76d37dd10522ca1798299381.jpg"
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91619/0db74c609d70adc81798826668.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91619/28dfddb79e7cdedf1798826669.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91619/154cfeaa9de45a161798826670.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91619/e4962397ae08589f1798826671.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91619/977deb691bdddeda1798826672.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91619/116248b4899a23dd1798826673.jpg"
   ]
 }
