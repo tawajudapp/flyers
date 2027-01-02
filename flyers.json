@@ -2,6 +2,16 @@
  "updated": "2027-01-02",
  "flyers": [
   {
+   "id": "al-hussiny-super-market",
+   "name": "الحسيني سوبر ماركت",
+   "title": "سوبر سيل",
+   "valid_from": "2027-01-01",
+   "valid_to": "2027-01-10",
+   "source": "ilofo.com (مجلة الحسيني سوبر ماركت)",
+   "color": "#c2185b",
+   "pdf": "pdf/al-hussiny-super-market.pdf"
+  },
+  {
    "id": "al-kawas-markets",
    "name": "القواس",
    "title": "عروض الويك إند",
