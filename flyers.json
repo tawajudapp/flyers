@@ -212,6 +212,16 @@
    "pdf": "pdf/metro.pdf"
   },
   {
+   "id": "oscar",
+   "name": "أوسكار",
+   "title": "عروض العام الجديد",
+   "valid_from": "2026-12-31",
+   "valid_to": "2027-01-07",
+   "source": "ilofo.com (مجلة أوسكار)",
+   "color": "#c62828",
+   "pdf": "pdf/oscar.pdf"
+  },
+  {
    "id": "panda",
    "name": "بندا",
    "title": "مهرجان الموالح",
