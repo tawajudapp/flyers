@@ -192,6 +192,16 @@
    "pdf": "pdf/lulu.pdf"
   },
   {
+   "id": "metro",
+   "name": "مترو",
+   "title": "عروض العام الجديد",
+   "valid_from": "2027-01-01",
+   "valid_to": "2027-01-15",
+   "source": "ilofo.com (مجلة مترو)",
+   "color": "#ef6c00",
+   "pdf": "pdf/metro.pdf"
+  },
+  {
    "id": "panda",
    "name": "بندا",
    "title": "مهرجان الموالح",
