@@ -1,0 +1,32 @@
+{
+  "id": "kheir-zaman",
+  "name": "خير زمان",
+  "title": "سوبر سيفينج",
+  "valid_from": "2027-01-01",
+  "valid_to": "2027-01-15",
+  "source": "ilofo.com (مجلة خير زمان)",
+  "color": "#2e7d32",
+  "ilofo_catalog": "91637",
+  "images": [
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91637/c0113518aee376d31798832358.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91637/cad28caab1fc4bec1798832359.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91637/7df622ba61b357881798832360.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91637/0461b78310ca58ef1798832361.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91637/f4258a3eac2179cf1798832363.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91637/6796c17af0116a2b1798832364.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91637/9baf1afe447bf9c31798832365.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91637/8d23ab1a91808e951798832366.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91637/66641c8f9a2c9a581798832367.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91637/6d8306ffa13db03c1798832368.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91637/bbd8325b5cee4dc71798832370.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91637/7db966894fd1e4db1798832371.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91637/67dbb9c5b90f6b201798832372.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91637/70f054dd52436b671798832373.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91637/a796594f558f1d8f1798832374.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91637/dd3cabfda13d41d71798832375.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91637/0a4798b4f4b3295d1798832377.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91637/fa7cad453259a3051798832378.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91637/ba4ce4cf7f9a955d1798832379.jpg",
+    "https://cdn.ilofo.com/img/960x1280/storage/catalogs/img/91637/dfb6d958d03467951798832380.jpg"
+  ]
+}
