@@ -142,6 +142,16 @@
    "pdf": "pdf/kazyon.pdf"
   },
   {
+   "id": "kheir-zaman",
+   "name": "خير زمان",
+   "title": "سوبر سيفينج",
+   "valid_from": "2027-01-01",
+   "valid_to": "2027-01-15",
+   "source": "ilofo.com (مجلة خير زمان)",
+   "color": "#2e7d32",
+   "pdf": "pdf/kheir-zaman.pdf"
+  },
+  {
    "id": "lulu",
    "name": "لولو",
    "title": "عروض استقبال رمضان",
