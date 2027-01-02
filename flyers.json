@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "flyers": [
   {
    "id": "al-kawas-markets",
@@ -184,9 +184,9 @@
   {
    "id": "supeco",
    "name": "سوبيكو",
-   "title": "عروض الويك إند",
-   "valid_from": "2026-12-31",
-   "valid_to": "2027-01-03",
+   "title": "عروض رمضان كريم",
+   "valid_from": "2027-01-02",
+   "valid_to": "2027-01-08",
    "source": "ilofo.com (مجلة سوبيكو)",
    "color": "#00695c",
    "pdf": "pdf/supeco.pdf"
