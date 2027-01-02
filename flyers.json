@@ -22,6 +22,16 @@
    "pdf": "pdf/al-kawas-markets.pdf"
   },
   {
+   "id": "al-morshedy",
+   "name": "المرشدي",
+   "title": "مهرجان المرشدي مارتس",
+   "valid_from": "2027-01-01",
+   "valid_to": "2027-01-07",
+   "source": "ilofo.com (مجلة المرشدي)",
+   "color": "#33691e",
+   "pdf": "pdf/al-morshedy.pdf"
+  },
+  {
    "id": "al-rayah-market",
    "name": "الراية",
    "title": "عروض سعيدة",
