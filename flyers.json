@@ -12,16 +12,6 @@
    "pdf": "pdf/al-hussiny-super-market.pdf"
   },
   {
-   "id": "al-kawas-markets",
-   "name": "القواس",
-   "title": "عروض الويك إند",
-   "valid_from": "2026-12-30",
-   "valid_to": "2027-01-01",
-   "source": "ilofo.com (مجلة القواس)",
-   "color": "#8e24aa",
-   "pdf": "pdf/al-kawas-markets.pdf"
-  },
-  {
    "id": "al-morshedy",
    "name": "المرشدي",
    "title": "مهرجان المرشدي مارتس",
